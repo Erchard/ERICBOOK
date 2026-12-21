@@ -1,0 +1,4056 @@
+{
+  "version": "1.0",
+  "stage": "8.4а.2б.5в",
+  "status": "candidate_development_not_final_graph",
+  "family": "FAM-03",
+  "sources": [
+    "03_Граф/Підграф підземних Сходів IV.json",
+    "03_Граф/Реєстр ранніх кульмінацій.json",
+    "03_Граф/Передумови Сходів.json",
+    "03_Граф/Підграф внутрішньої зали I.json",
+    "03_Граф/Підграф ранніх Сходів.json"
+  ],
+  "rules": [
+    "Початкові source_exit — повні попередні стани. Нові positions+positionDays — останній підтверджений авторський зріз, не автоматичне знання/поточність. Усі переміщення й передача фізичні; за час > positionDays потрібен новий кадр, а не підвищення дати.",
+    "Пластина і короб: юридичний власник Талем незмінний; держатель, зона, підтверджений день, дозвіл, розкриття і закриття відтворюються. Передача Рута→Сейра дозволена лише для вивезення; два фактичні повернення Талемові в альтернативних історіях не означають втрату або створення другої пластини.",
+    "JX008: однаковий незалежний матеріальний ланцюг T15–16 у двох альтернативах: польовий огляд G/P/C, повернення полоненого W, фізичне просування з коробом до P, виклик форми, фактичний обвал G. Група знає лише те, що бачила/чула. Немає імпорту CA-A або ST-KX, магічної дії, осердя, налаштування чи підтвердження унікальності.",
+    "У ST-LX004 Орест реально звільнений з пут, вийшов O і досяг LOC-01. Контракт ST-C04 лише кандидатний: втрата саме доступу цієї експедиції, предмет не знищений, варта і Варек на внутрішньому боці останнього кадру. Не гарантувати відсутність майбутнього ремонту або інших часових шляхів. Формальна та літературна ревізія обов’язкова.",
+    "Кожен з трьох інших виходів має завершену локальну дію (повернення або звіт про втрату) та точний фізичний кандидатний пізній вхід X-06, не готове злиття. Дві події кінцевих точок з Талемом не взаємозамінні. Не відкривати Браму володінням предметом."
+  ],
+  "contract_review": [
+    {
+      "entry": "ST-JX005",
+      "status": "local_objective_completed_no_strategic_ending",
+      "routes": [
+        "ST-LX001: фактичний вихід трьох і повернення короба Рута→Талем T22",
+        "ST-LX002: аварійна передача Рута→Сейра на O, Рута затримана, Сейра→Талем T22"
+      ],
+      "closure": "За обома виходами повернення пластини доведено, але долі полонених відкриті, немає ST-C07 і жодної гарантії кінцевої поразки Варека. Довести X-06 або нову здійсненну спробу порятунку, не відновлювати попередній стан."
+    },
+    {
+      "entry": "ST-JX008",
+      "status": "one_open_one_conditional_local",
+      "routes": [
+        "ST-LX003: реальний звіт власникові; Орест не врятований, авторський обвал не відомий групі",
+        "ST-LX004: фактичний порятунок Ореста і втрата доступу до предмета в цій експедиції, ST-C04 кандидатний"
+      ],
+      "closure": "LX003 не фінал, а доступний пізній свідок. LX004 оцінювати в .5к.2 окремо від BX009: кандидатний матеріальний ланцюг повний для локального закінчення, але потрібна фізична/літературна ревізія і перевірка довжини; не затверджувати незворотність опори чи глобальний стан."
+    }
+  ],
+  "frontier_balance": {
+    "open_before": 67,
+    "original_open_developed": 2,
+    "original_open_remaining": 53,
+    "prior_new_open": 12,
+    "new_open": 3,
+    "open_frontier": 68,
+    "prior_conditional_local": 1,
+    "new_conditional_local": 1,
+    "conditional_local_total": 2
+  },
+  "entries": [
+    {
+      "id": "ST-JX005",
+      "start": "ST-L001",
+      "source_file": "03_Граф/Підграф підземних Сходів IV.json",
+      "source_exit": {
+        "id": "ST-JX005",
+        "entry": "ST-AX016",
+        "day": 14,
+        "focus": "CH-01",
+        "title": "Відступ із коробом, який уже бачили",
+        "price": "Отримано матеріальний огляд C і збережено предмет лише на межі цього кадру. Варек переслідує, Орест покинутий у C; шлях відступу може бути перерваним.",
+        "kind": "interface",
+        "candidate_ending": null,
+        "status": "pending_early_climax_review",
+        "state": {
+          "day": 14,
+          "focus": "CH-01",
+          "positions": {
+            "CH-01": "ST-O",
+            "CH-05": "ST-O",
+            "ST-PER-01": "ST-O",
+            "ANT-01": "ST-W",
+            "NPC-11": "ST-C",
+            "OP-WARDEN-01": "ST-C"
+          },
+          "positionDays": {
+            "CH-01": 14,
+            "CH-05": 14,
+            "ST-PER-01": 14,
+            "ANT-01": 14,
+            "NPC-11": 14,
+            "OP-WARDEN-01": 14
+          },
+          "offstage_last_seen": {},
+          "condition": {},
+          "source_knowledge_inherited": [
+            "SRC-01; MSG-01 T4 і передане попередження",
+            "справжня пластина оглянута T4, матеріальна передача Талем→Рута T5 у LOC-05; дозвіл лише на дослідження/безпечне повернення, не обмін",
+            "Орест живий T14; Варек цікавився знахідками, не підтвердив, що впізнав пластину"
+          ],
+          "known_orest_inherited": {
+            "day": 14,
+            "kind": "direct_identified_observation"
+          },
+          "knowledge_events": [
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Варек бачив предмет і заявив про подібність краю; Рута повернула його в короб, передачі не було.",
+              "source": "власний показ і слова Варека"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Предмет Варек побачив, Рута не віддала й не обіцяла вставляти.",
+              "source": "видимий показ"
+            },
+            {
+              "observer": "ST-PER-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Рута показала річ Варекові, обидві дослідниці пішли в W під наглядом; Орисі не відомий внутрішній стан.",
+              "source": "зовнішнє спостереження"
+            },
+            {
+              "observer": "ANT-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Рута фізично має пластину з видимим краєм, схожим на потрібну конфігурацію.",
+              "source": "власний огляд у руках Рути, не магічний тест"
+            },
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-G",
+              "fact": "G оглянута, стара тріщина не спричинила зсуву на цю мить; прохід фізично використано.",
+              "source": "огляд і рух"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-P",
+              "fact": "Варек руками відсунув звичайну камʼяну засувку за P, не відкривав магії.",
+              "source": "видима фізична дія"
+            },
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-C",
+              "fact": "Бачу заглиблення, дві борозни й окреме порожнє гніздо; відповідність і режими не перевірено. Орест живий, звʼязаний, підтвердив незавершеність тесту.",
+              "source": "фізичний огляд і слова Ореста"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-C",
+              "fact": "Можливі різні значення двох борозен; унікальність опори не доведена. Орест живий T14, не виконував повного тесту.",
+              "source": "власний огляд і пряма розмова"
+            },
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-C",
+              "fact": "Орест просив не класти предмет; останній прямий огляд — живий, звʼязаний під формою.",
+              "source": "пряме свідчення перед відходом"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-C",
+              "fact": "Орест і форма лишилися у C під час відступу, магічної дії не було.",
+              "source": "огляд перед відходом"
+            },
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Варек іде за нами у W, короб іще при мені; ми не вийшли з гори.",
+              "source": "видимий поріг та власне тримання"
+            },
+            {
+              "observer": "ST-PER-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Рута й Сейра фізично повернулися; Варек наближається за порогом, вони ще не в безпеці.",
+              "source": "особиста зустріч і видимий поріг"
+            }
+          ],
+          "orest_observations": [
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-C",
+              "kind": "direct_live_bound_orest_C"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-C",
+              "kind": "direct_live_bound_orest_C"
+            },
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-C",
+              "kind": "direct_live_bound_orest_C_last_before_retreat"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-C",
+              "kind": "direct_live_bound_orest_C_last_before_retreat"
+            }
+          ],
+          "plate_inherited": {
+            "holder": "CH-01",
+            "site": "LOC-09",
+            "verified": true,
+            "permission": "research_and_safe_withdrawal_only",
+            "scope": "continuous_expedition_custody",
+            "last_proven_day": 14
+          },
+          "plate": {
+            "holder": "CH-01",
+            "site": "LOC-09",
+            "verified": true,
+            "permission": "research_and_safe_withdrawal_only",
+            "scope": "continuous_expedition_custody",
+            "last_proven_day": 14,
+            "zone": "ST-O",
+            "box_holder": "CH-01",
+            "placement": "closed_box_in_custody",
+            "legal_owner": "BG-PER-01"
+          },
+          "plate_events": [
+            {
+              "kind": "display",
+              "actor": "CH-01",
+              "day": 14,
+              "site": "ST-O",
+              "after_moves": 1,
+              "reason": "Рута відкрила короб, тримає справжню пластину й не віддає Варекові"
+            },
+            {
+              "kind": "rebox",
+              "actor": "CH-01",
+              "day": 14,
+              "site": "ST-O",
+              "after_moves": 1,
+              "reason": "Рута сама повернула пластину в закритий короб до спуску"
+            }
+          ],
+          "kit_inherited": "archive_copy_and_basic_probe",
+          "access": {
+            "W": [
+              "CH-01",
+              "CH-05"
+            ],
+            "G": [
+              "CH-01",
+              "CH-05"
+            ],
+            "P": [
+              "CH-01",
+              "CH-05"
+            ],
+            "C": [
+              "CH-01",
+              "CH-05"
+            ]
+          },
+          "gate": "not_opened",
+          "inner_anchor": "candidate_visible_common_base_not_proven_unique",
+          "outer_anchor": "candidate_visible_frame_P_not_magically_verified",
+          "throat": "G_inspected_passed_now_old_crack_not_collapsed",
+          "physical_door_P_C": "ordinary_stone_latch_opened_and_crossed",
+          "core": "empty_recess_no_core_placed",
+          "practice": "not_demonstrated",
+          "orest": "captive_C_last_direct_T14_form_present",
+          "restraint": {
+            "CH-01": "free",
+            "CH-05": "free",
+            "ST-PER-01": "free",
+            "NPC-11": "bound_wrists"
+          },
+          "alert": "Varek_pursuing_seen_plate_not_seized",
+          "enemy_plate_awareness": "confirmed_seen_plate_chasing_Ruta",
+          "author_unknown": {
+            "isara": "not_established_after_T0",
+            "master_workers": "not_established_after_T0",
+            "other_forms": "not_established_after_T0"
+          }
+        },
+        "next": "Далі: Рута, Сейра й Орися на O T14, пластина ще у Рути; Варек за останнім фізичним зрізом W переслідує їх; Орест і форма C, не врятований. Ризик захоплення триває.",
+        "terminal": false,
+        "reader_instruction": "У фінальному графі — одна адреса без додаткового обліку читачем."
+      },
+      "source_manifest_sha256": "3c57e199a8b163602704539c8a400f92daba780a190b4ed0530c066eab733d04",
+      "audit_state_sha256": "3a640a3fc2c9c911ec2c403a19a623b1c95c77ba570f8edbb85fab8ba0b780bb",
+      "initial_state": {
+        "entry": "ST-JX005",
+        "day": 14,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "ST-O",
+          "CH-05": "ST-O",
+          "ST-PER-01": "ST-O",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-C",
+          "OP-WARDEN-01": "ST-C"
+        },
+        "positionDays": {
+          "CH-01": 14,
+          "CH-05": 14,
+          "ST-PER-01": 14,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists"
+        },
+        "plate": {
+          "holder": "CH-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "research_and_safe_withdrawal_only",
+          "scope": "continuous_expedition_custody",
+          "last_proven_day": 14,
+          "zone": "ST-O",
+          "box_holder": "CH-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [
+            "CH-01",
+            "CH-05"
+          ],
+          "P": [
+            "CH-01",
+            "CH-05"
+          ],
+          "C": [
+            "CH-01",
+            "CH-05"
+          ]
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_not_magically_verified",
+        "throat": "G_inspected_passed_now_old_crack_not_collapsed",
+        "physical_door_P_C": "ordinary_stone_latch_opened_and_crossed",
+        "core": "empty_recess_no_core_placed",
+        "practice": "not_demonstrated",
+        "orest": "captive_C_last_direct_T14_form_present",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_pursuing_seen_plate_not_seized",
+        "enemy_plate_awareness": "confirmed_seen_plate_chasing_Ruta",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "not_yet_created"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "plate_custody_events": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    },
+    {
+      "id": "ST-JX008",
+      "start": "ST-L002",
+      "source_file": "03_Граф/Підграф підземних Сходів IV.json",
+      "source_exit": {
+        "id": "ST-JX008",
+        "entry": "ST-AX016",
+        "day": 15,
+        "focus": "CH-01",
+        "title": "Ціна зупинки біля порога",
+        "price": "Група вижила й лишилася разом, але ворог здобув єдину відому пластину; Довірене тримання втрачено під примусом, не отримавши свободи Ореста. Це значна стратегічна втрата, не автоматична перемога Варека.",
+        "kind": "interface",
+        "candidate_ending": null,
+        "status": "pending_early_climax_review",
+        "state": {
+          "day": 15,
+          "focus": "CH-01",
+          "positions": {
+            "CH-01": "LOC-01",
+            "CH-05": "LOC-01",
+            "ST-PER-01": "LOC-01",
+            "ANT-01": "ST-W",
+            "NPC-11": "ST-W",
+            "OP-WARDEN-01": "ST-W"
+          },
+          "positionDays": {
+            "CH-01": 15,
+            "CH-05": 15,
+            "ST-PER-01": 15,
+            "ANT-01": 14,
+            "NPC-11": 14,
+            "OP-WARDEN-01": 14
+          },
+          "offstage_last_seen": {},
+          "condition": {},
+          "source_knowledge_inherited": [
+            "SRC-01; MSG-01 T4 і передане попередження",
+            "справжня пластина оглянута T4, матеріальна передача Талем→Рута T5 у LOC-05; дозвіл лише на дослідження/безпечне повернення, не обмін",
+            "Орест живий T14; Варек цікавився знахідками, не підтвердив, що впізнав пластину"
+          ],
+          "known_orest_inherited": {
+            "day": 14,
+            "kind": "direct_identified_observation"
+          },
+          "knowledge_events": [
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Варек бачить закритий короб, вимагає огляду; форма при ньому, нового огляду Ореста немає.",
+              "source": "безпосереднє спостереження"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Група не відкривала короб; Варек вимагає відповіді.",
+              "source": "прямий контакт"
+            },
+            {
+              "observer": "CH-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Варек під примусом забрав короб, відкрив і побачив справжню пластину; його форма відпустила Сейру, Варек із коробом пішов у W.",
+              "source": "власна втрата і огляд"
+            },
+            {
+              "observer": "CH-05",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Варек використав мене як важіль, забрав короб і звільнив від негайного утримання; Ореста не виведено.",
+              "source": "власний примус і спостереження"
+            },
+            {
+              "observer": "ST-PER-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Варек забрав короб і пішов у W, всі три жінки вільні, Ореста не бачили знову.",
+              "source": "видимий перебіг"
+            },
+            {
+              "observer": "ANT-01",
+              "day": 14,
+              "site": "ST-O",
+              "fact": "Фізично контролюю предмет, упізнаний за виглядом; він не налаштований і не вставлений.",
+              "source": "власне вилучення та огляд"
+            }
+          ],
+          "orest_observations": [],
+          "plate_inherited": {
+            "holder": "CH-01",
+            "site": "LOC-09",
+            "verified": true,
+            "permission": "research_and_safe_withdrawal_only",
+            "scope": "continuous_expedition_custody",
+            "last_proven_day": 14
+          },
+          "plate": {
+            "holder": "ANT-01",
+            "site": "LOC-09",
+            "verified": true,
+            "permission": "forcible_no_permission",
+            "scope": "enemy_physical_custody_no_ownership_transfer",
+            "last_proven_day": 14,
+            "zone": "ST-W",
+            "box_holder": "ANT-01",
+            "placement": "closed_box_in_custody",
+            "legal_owner": "BG-PER-01"
+          },
+          "plate_events": [
+            {
+              "kind": "seize_box",
+              "actor": "ANT-01",
+              "day": 14,
+              "site": "ST-O",
+              "after_moves": 0,
+              "reason": "Варек фізично взяв закритий короб у Рути під загрозою Сейрі, без дозволу Талема",
+              "from_actor": "CH-01"
+            },
+            {
+              "kind": "display",
+              "actor": "ANT-01",
+              "day": 14,
+              "site": "ST-O",
+              "after_moves": 0,
+              "reason": "Варек сам відкрив короб і побачив річ, без магічного тесту"
+            },
+            {
+              "kind": "rebox",
+              "actor": "ANT-01",
+              "day": 14,
+              "site": "ST-O",
+              "after_moves": 0,
+              "reason": "Варек повернув предмет у захоплений короб перед відходом"
+            }
+          ],
+          "kit_inherited": "archive_copy_and_basic_probe",
+          "access": {
+            "W": [],
+            "G": [],
+            "P": [],
+            "C": []
+          },
+          "gate": "not_opened",
+          "inner_anchor": "unverified",
+          "outer_anchor": "unverified",
+          "throat": "unverified",
+          "physical_door_P_C": "not_located_or_opened",
+          "core": "not_placed_or_verified",
+          "practice": "not_demonstrated",
+          "orest": "captive_fastened_W_author_after_seizure",
+          "restraint": {
+            "CH-01": "free",
+            "CH-05": "free",
+            "ST-PER-01": "free",
+            "NPC-11": "bound_wrists_fastened_to_post_W"
+          },
+          "alert": "Varek_has_box_with_plate_W_magical_test_not_done",
+          "enemy_plate_awareness": "physical_control_plate_closed_box",
+          "author_unknown": {
+            "isara": "not_established_after_T0",
+            "master_workers": "not_established_after_T0",
+            "other_forms": "not_established_after_T0"
+          }
+        },
+        "next": "Далі: Варек з коробом і справжньою пластиною у W, Орест там під вартою, форма при ньому; Рута, Сейра й Орися LOC-01 T15, не мають предмета, не бачили P/C.",
+        "terminal": false,
+        "reader_instruction": "У фінальному графі — одна адреса без додаткового обліку читачем."
+      },
+      "source_manifest_sha256": "e3d94f41f0d20fe571eeff8108fa4d7107fdd083d807bae6b025a3d71c342be1",
+      "audit_state_sha256": "cff6757b0cb2505e929fbdefa8f71e62f583aaf6a3ce9cea5c4c71135cf6acd6",
+      "initial_state": {
+        "entry": "ST-JX008",
+        "day": 15,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-01",
+          "CH-05": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-01": 15,
+          "CH-05": 15,
+          "ST-PER-01": 15,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists_fastened_to_post_W"
+        },
+        "plate": {
+          "holder": "ANT-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "forcible_no_permission",
+          "scope": "enemy_physical_custody_no_ownership_transfer",
+          "last_proven_day": 14,
+          "zone": "ST-W",
+          "box_holder": "ANT-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [],
+          "G": [],
+          "P": [],
+          "C": []
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "physical_door_P_C": "not_located_or_opened",
+        "core": "not_placed_or_verified",
+        "practice": "not_demonstrated",
+        "orest": "captive_fastened_W_author_after_seizure",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_has_box_with_plate_W_magical_test_not_done",
+        "enemy_plate_awareness": "physical_control_plate_closed_box",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "not_yet_created"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "plate_custody_events": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ST-L001",
+      "entry": "ST-JX005",
+      "day": 14,
+      "focus": "CH-01",
+      "title": "Той, хто йде за коробом",
+      "kind": "decision",
+      "scene": "Сейра і Рута вибігли з W на зовнішню терасу. Орися вже показує відому стежку вниз. За їхніми спинами чути кроки Варека; він на кілька кроків позаду, останній раз Рута бачила його у W, а Ореста й єдину форму — у C. На O видно край тераси над гірським проваллям: це небезпечна ділянка відомого майданчика, не новий вихід. Рута притискає короб до грудей. Вона пам’ятає, що Талем доручив їй дослідження і дозволив передати закритий короб Сейрі саме для безпечного вивезення. Якщо Варек наблизиться, погроза незворотно втратити річ може його спинити — але Рута не знає, чи він повірить. Сейра готова забрати короб, якщо Рута сама вирішить лишитися. Орися не погодиться вступати у бій.",
+      "state": {
+        "entry": "ST-JX005",
+        "day": 14,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "ST-O",
+          "CH-05": "ST-O",
+          "ST-PER-01": "ST-O",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-C",
+          "OP-WARDEN-01": "ST-C"
+        },
+        "positionDays": {
+          "CH-01": 14,
+          "CH-05": 14,
+          "ST-PER-01": 14,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists"
+        },
+        "plate": {
+          "holder": "CH-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "research_and_safe_withdrawal_only",
+          "scope": "continuous_expedition_custody",
+          "last_proven_day": 14,
+          "zone": "ST-O",
+          "box_holder": "CH-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [
+            "CH-01",
+            "CH-05"
+          ],
+          "P": [
+            "CH-01",
+            "CH-05"
+          ],
+          "C": [
+            "CH-01",
+            "CH-05"
+          ]
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_not_magically_verified",
+        "throat": "G_inspected_passed_now_old_crack_not_collapsed",
+        "physical_door_P_C": "ordinary_stone_latch_opened_and_crossed",
+        "core": "empty_recess_no_core_placed",
+        "practice": "not_demonstrated",
+        "orest": "captive_C_last_direct_T14_form_present",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_pursuing_seen_plate_not_seized",
+        "enemy_plate_awareness": "confirmed_seen_plate_chasing_Ruta",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "not_yet_created"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "plate_custody_events": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    },
+    {
+      "id": "ST-L002",
+      "entry": "ST-JX008",
+      "day": 15,
+      "focus": "CH-01",
+      "title": "У руках уже нічого",
+      "kind": "decision",
+      "scene": "У Рудній Брамі Рута не може відв’язатися від відчуття, що розтиснула руки сама. Сейра нагадує: вона не просила віддати короб, але відповідальність за примус лежить на Варекові. Орися не обіцяє другого спуску, проте знає стежку до O. Рута має повідомити Талемові про втрату — сім діб дороги — або повернутися до гори, не маючи пластини й не знаючи навіть внутрішніх проходів. Ореста після захоплення короба героїні не бачили. В окремому авторському кадрі читачеві можна показати дії Варека, але це не їхнє знання: свіжий стан W, фізичне вивчення посадкового місця і перша помітна небезпека старої горловини. Це відбудеться на обох розгалуженнях незалежно від вибору.",
+      "state": {
+        "entry": "ST-JX008",
+        "day": 15,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-01",
+          "CH-05": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-01": 15,
+          "CH-05": 15,
+          "ST-PER-01": 15,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists_fastened_to_post_W"
+        },
+        "plate": {
+          "holder": "ANT-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "forcible_no_permission",
+          "scope": "enemy_physical_custody_no_ownership_transfer",
+          "last_proven_day": 14,
+          "zone": "ST-W",
+          "box_holder": "ANT-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [],
+          "G": [],
+          "P": [],
+          "C": []
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "physical_door_P_C": "not_located_or_opened",
+        "core": "not_placed_or_verified",
+        "practice": "not_demonstrated",
+        "orest": "captive_fastened_W_author_after_seizure",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_has_box_with_plate_W_magical_test_not_done",
+        "enemy_plate_awareness": "physical_control_plate_closed_box",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "not_yet_created"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "plate_custody_events": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "ST-LE001",
+      "entry": "ST-JX005",
+      "from": "ST-L001",
+      "to": "ST-LX001",
+      "day": 22,
+      "focus": "CH-01",
+      "label": "Не віддавати короб і відступити всім разом",
+      "action": "Варек виходить на O сам. Рута не біжить навпростець і не шукає невідомого ходу: стає біля краю, тримає закритий короб над небезпечною ділянкою й каже, що не дозволить забрати його силою. Сейра просить її не кидати річ; Орися вже на початку стежки, не підходить до краю. Варек бачить, що ще один крок може коштувати йому єдиної відомої потрібної речі. Він не повірив у їхню правоту — він змінив оцінку ризику. Зупиняється, вимагає відступити від краю, погрожує наслідками для Ореста, але не хапає майстриню. Рута відходить до Сейри з коробом. Варек повертається у W, а згодом через відомий матеріальний прохід до C — зберегти полоненого й форму замість негайного ризикованого захоплення пластини. Рута, Сейра й Орися спускаються єдиною перевіреною стежкою, на T15 реально прибувають у Рудну Браму без переслідувача у цьому кадрі. Орися лишається у своєму поселенні; дослідниці з коробом ідуть до Олвіра. На T22 знаходять Талема у дворі його майстерні. Рута сама простягає закритий короб і каже, що використовувала можливість втратити його як важіль. Талем приймає річ, відкриває короб для матеріального впізнання, знову закриває й відмовляється дозволити нове винесення без іншого плану. Сейра і Рута чесно показують різницю між оглядом C та живим тестом, якого не було. Варек не дізнався про повернення предмета до Олвіра. Орест за останнім прямим оглядом героїнь живий у C T14; його доля не вирішена.",
+      "events": [
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-O",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек фізично виходить із W за героїнями; єдина форма лишається в C при Оресті."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 14,
+          "site": "ST-O",
+          "fact": "Варек зупинився, побачивши ризик втратити короб над краєм; погроза не була виконана.",
+          "source": "власна дія і прямий контакт",
+          "from_actor": "ANT-01"
+        },
+        {
+          "type": "knowledge",
+          "observer": "ANT-01",
+          "day": 14,
+          "site": "ST-O",
+          "fact": "Рута погрожує реально втратити потрібний предмет; форму лишено при Оресті, нового знання про маршрут групи немає.",
+          "source": "видима поведінка і слова Рути",
+          "from_actor": "CH-01"
+        },
+        {
+          "type": "evidence",
+          "day": 14,
+          "topic": "material_danger",
+          "fact": "Край тераси і справжній ризик падіння короба показані; річ не впала, умисного пошкодження немає."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-O",
+          "to": "ST-W",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек припиняє цю погоню, фізично повертається до полоненого C."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек припиняє цю погоню, фізично повертається до полоненого C."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек припиняє цю погоню, фізично повертається до полоненого C."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-P",
+          "to": "ST-C",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек припиняє цю погоню, фізично повертається до полоненого C."
+        },
+        {
+          "type": "enemy",
+          "day": 14,
+          "fact": "Варек обрав не ризикувати єдиною відомою пластиною через силове захоплення біля краю; повернувся контролювати Ореста й переоцінити план."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "captive_C_author_reconfirmed_T14",
+          "why": "Окремий авторський кадр: Варек знову бачить живого Ореста у C під наглядом форми."
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "site": "ST-C",
+          "day": 14,
+          "why": "Повторний авторський кадр у C, не повідомлення зовнішнім героїням."
+        },
+        {
+          "type": "change",
+          "path": "alert",
+          "value": "Varek_abandoned_immediate_pursuit_no_plate",
+          "why": "Негайну погоню припинено; віддалення групи не означає загальної безпеки або поразки Варека."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05",
+            "ST-PER-01"
+          ],
+          "from": "ST-O",
+          "to": "LOC-01",
+          "depart": 14,
+          "arrive": 15,
+          "why": "Усі троє фізично спустилися з коробом від тераси до поселення."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-01",
+          "day": 15,
+          "site": "LOC-01",
+          "fact": "Дісталися Рудної Брами разом; відмовляюся йти далі, але можу підтвердити зовнішню зустріч.",
+          "source": "власний шлях і рішення",
+          "from_actor": null
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-01",
+          "to": "LOC-02",
+          "depart": 15,
+          "arrive": 16,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-02",
+          "to": "LOC-03",
+          "depart": 16,
+          "arrive": 18,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-03",
+          "to": "LOC-04",
+          "depart": 18,
+          "arrive": 20,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-04",
+          "to": "LOC-05",
+          "depart": 20,
+          "arrive": 22,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "BG-PER-01"
+          ],
+          "site": "LOC-05",
+          "day": 22,
+          "why": "Нова фізична зустріч у дворі майстерні Талема в Олвірі; попередня зустріч T5 не гарантувала його присутності тепер."
+        },
+        {
+          "type": "plate_transfer",
+          "from": "CH-01",
+          "to": "BG-PER-01",
+          "site": "LOC-05",
+          "day": 22,
+          "permission": "owner_custody_after_return",
+          "scope": "returned_to_legal_owner_physical_custody",
+          "why": "Закритий короб зі справжньою пластиною фактично передано власникові Талему; не нове право користування для групи."
+        },
+        {
+          "type": "plate_view",
+          "actor": "BG-PER-01",
+          "site": "LOC-05",
+          "day": 22,
+          "action": "open",
+          "why": "Талем відкрив повернутий закритий короб, матеріально впізнав ту саму справжню пластину, не магічний тест."
+        },
+        {
+          "type": "plate_view",
+          "actor": "BG-PER-01",
+          "site": "LOC-05",
+          "day": 22,
+          "action": "close",
+          "why": "Талем знову закрив короб, лишив при собі."
+        },
+        {
+          "type": "knowledge",
+          "observer": "BG-PER-01",
+          "day": 22,
+          "site": "LOC-05",
+          "fact": "Рута повернула довірену справжню пластину; за словами дослідниць, бачили C, але не перевірили живий режим.",
+          "source": "фізичне повернення та особиста розповідь",
+          "from_actor": "CH-01"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 22,
+          "site": "LOC-05",
+          "fact": "Талем прийняв річ, не дав нового дозволу на винесення; Ореста після T14 C не бачили.",
+          "source": "безпосередня зустріч",
+          "from_actor": "BG-PER-01"
+        },
+        {
+          "type": "change",
+          "path": "resources.report",
+          "value": "Ruta_Seyra_dated_C_report_to_Talem",
+          "why": "Обидві особисто передали Талемові обмежений T14 огляд."
+        },
+        {
+          "type": "change",
+          "path": "possible_crossing",
+          "value": "X-06_candidate_late_source_with_owner",
+          "why": "Дослідниці фізично у Олвірі біля власника та матеріального джерела; потрібна окрема нова дія зі свідченням."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "entrusted_plate_return_completed_all_three_escaped",
+          "why": "Повернення довіреної речі та фактичний вихід трьох доведено; це не стратегічний фінал."
+        }
+      ],
+      "price": "Пластину фізично повернуто власникові, троє героїнь вийшли. Рута ризикувала єдиною відомою річчю й утратила можливість негайного повернення до Ореста, а Талем не дає нового дозволу.",
+      "terminal": false
+    },
+    {
+      "id": "ST-LE002",
+      "entry": "ST-JX005",
+      "from": "ST-L001",
+      "to": "ST-LX002",
+      "day": 22,
+      "focus": "CH-05",
+      "label": "Передати короб Сейрі для вивезення й затримати Варека",
+      "action": "Рута просить Сейру забрати закритий короб за дозволом Талема — лише для вивезення. Сейра приймає його, намагається переконати Руту піти разом. Рута лишається на майданчику: сподівається затримати Варека розмовою про побачене C, але не обіцяє йому знань або роботи. Варек встигає вийти і бачить, що короб віддаляється зі Сейрою й Орисею. Рута не воїн: коли стає йому на дорозі, він утримує її за передпліччя. Йому треба вибрати між погонею на небезпечній стежці, де річ можуть упустити, та полоненою, яку Сейра знає і може спробувати врятувати. Він тримає Руту: «Принесіть короб — тоді говоритимемо про її вихід». Не обіцяє звільнення Ореста. Рута не дає Сейрі обіцянки повернутися з пластиною. Сейра відповідає лише, що не віддасть річ за його словом, і з Орисею спускається: бачили, як Варек фізично повів Руту у W. Він веде Руту під наглядом до C, забирає звідти живого зв’язаного Ореста й форму, повертає обох полонених у W. Рута має нове пряме свідчення Ореста, Сейра цього не знає. На T15 Сейра з Орисею в LOC-01; Орися лишається, Сейра не примушує її ризикувати знову і сама проходить сім діб до Олвіра. На T22 знаходить Талема у дворі майстерні й фактично повертає закритий короб. Він упізнає матеріальну річ і відмовляється давати її як викуп. Сейра не приписує Руті геройства, якого та не вимагала, розповідає рівно те, що бачила: Руту повели в W T14, Орест був у C T14. Не знає, чи вони живі тепер.",
+      "events": [
+        {
+          "type": "plate_transfer",
+          "from": "CH-01",
+          "to": "CH-05",
+          "site": "ST-O",
+          "day": 14,
+          "permission": "safe_withdrawal_only",
+          "scope": "authorized_emergency_transport_no_ownership_transfer",
+          "why": "Талем T5 дозволив передати короб Сейрі тільки для безпечного вивезення; вона добровільно прийняла його на O."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-O",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек фізично виходить із W за героїнями; єдина форма лишається в C при Оресті."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ANT-01",
+          "day": 14,
+          "site": "ST-O",
+          "fact": "Сейра фізично віддаляється з коробом; Рута лишилася і не погодилася працювати.",
+          "source": "власне спостереження",
+          "from_actor": "CH-01"
+        },
+        {
+          "type": "change",
+          "path": "restraint.CH-01",
+          "value": "detained_by_Varek_at_O",
+          "why": "Варек фізично утримав Руту за руку, не дав піти."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-05",
+          "day": 14,
+          "site": "ST-O",
+          "fact": "Варек тримає Руту, вимагає повернення короба за можливість говорити про її вихід; не обіцяє звільнення Ореста.",
+          "source": "пряма розмова й видима подія",
+          "from_actor": "ANT-01"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 14,
+          "site": "ST-O",
+          "fact": "Сейра прийняла короб для вивезення; Варек бере мене як важіль, не отримав пластини.",
+          "source": "власна дія й контакт",
+          "from_actor": null
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "ANT-01"
+          ],
+          "from": "ST-O",
+          "to": "ST-W",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек після відходу Сейри веде Руту через матеріальний прохід до C."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "ANT-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек після відходу Сейри веде Руту через матеріальний прохід до C."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "ANT-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек після відходу Сейри веде Руту через матеріальний прохід до C."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "ANT-01"
+          ],
+          "from": "ST-P",
+          "to": "ST-C",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек після відходу Сейри веде Руту через матеріальний прохід до C."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 14,
+          "site": "ST-C",
+          "fact": "Орест живий, зв’язаний, форма при ньому; короб залишився у Сейри за останнім прямим станом O.",
+          "source": "власна зустріч",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-C",
+          "to": "ST-P",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек із формою переводить обох затриманих до W."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-P",
+          "to": "ST-G",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек із формою переводить обох затриманих до W."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-W",
+          "depart": 14,
+          "arrive": 14,
+          "why": "Варек із формою переводить обох затриманих до W."
+        },
+        {
+          "type": "change",
+          "path": "restraint.CH-01",
+          "value": "detained_W_by_Varek_and_form",
+          "why": "Рута фізично затримана у W."
+        },
+        {
+          "type": "change",
+          "path": "restraint.NPC-11",
+          "value": "bound_wrists_guarded_W",
+          "why": "Орест живий, під вартою у W."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "captive_W_with_Ruta_author_T14",
+          "why": "Авторський і Рутин прямий кадр W T14; Сейра знає лише попередній C."
+        },
+        {
+          "type": "change",
+          "path": "alert",
+          "value": "Varek_holds_Ruta_as_leverage_no_plate",
+          "why": "Варек змінив об’єкт примусу після законного аварійного перенесення короба."
+        },
+        {
+          "type": "enemy",
+          "day": 14,
+          "fact": "Варек свідомо утримав майстриню як важіль замість ризику втратити короб у погоні; живого налаштування не отримав."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-05",
+            "ST-PER-01"
+          ],
+          "from": "ST-O",
+          "to": "LOC-01",
+          "depart": 14,
+          "arrive": 15,
+          "why": "Сейра з коробом і Орися фактично покинули Сходи."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-01",
+          "day": 15,
+          "site": "LOC-01",
+          "fact": "Вийшли із Сейрою й коробом; Руту востаннє бачили, як Варек вів у W T14.",
+          "source": "власний шлях та спостереження",
+          "from_actor": null
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-05"
+          ],
+          "from": "LOC-01",
+          "to": "LOC-02",
+          "depart": 15,
+          "arrive": 16,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-05"
+          ],
+          "from": "LOC-02",
+          "to": "LOC-03",
+          "depart": 16,
+          "arrive": 18,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-05"
+          ],
+          "from": "LOC-03",
+          "to": "LOC-04",
+          "depart": 18,
+          "arrive": 20,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-05"
+          ],
+          "from": "LOC-04",
+          "to": "LOC-05",
+          "depart": 20,
+          "arrive": 22,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "BG-PER-01"
+          ],
+          "site": "LOC-05",
+          "day": 22,
+          "why": "Нова фізична зустріч у дворі майстерні Талема в Олвірі; попередня зустріч T5 не гарантувала його присутності тепер."
+        },
+        {
+          "type": "plate_transfer",
+          "from": "CH-05",
+          "to": "BG-PER-01",
+          "site": "LOC-05",
+          "day": 22,
+          "permission": "owner_custody_after_return",
+          "scope": "returned_to_legal_owner_physical_custody",
+          "why": "Закритий короб зі справжньою пластиною фактично передано власникові Талему; не нове право користування для групи."
+        },
+        {
+          "type": "plate_view",
+          "actor": "BG-PER-01",
+          "site": "LOC-05",
+          "day": 22,
+          "action": "open",
+          "why": "Талем фізично впізнав повернуту пластину у коробі."
+        },
+        {
+          "type": "plate_view",
+          "actor": "BG-PER-01",
+          "site": "LOC-05",
+          "day": 22,
+          "action": "close",
+          "why": "Талем закрив короб і не передав його назад."
+        },
+        {
+          "type": "knowledge",
+          "observer": "BG-PER-01",
+          "day": 22,
+          "site": "LOC-05",
+          "fact": "Сейра повернула річ із дозволеним аварійним зберіганням; за її прямим свідченням Руту повели у W T14, Орест останній раз бачений у C.",
+          "source": "повернення та датована розповідь",
+          "from_actor": "CH-05"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-05",
+          "day": 22,
+          "site": "LOC-05",
+          "fact": "Талем прийняв короб, відмовляється від викупу обіцянкою Варека; теперішнього стану Рути й Ореста не знаємо.",
+          "source": "особиста зустріч",
+          "from_actor": "BG-PER-01"
+        },
+        {
+          "type": "change",
+          "path": "resources.report",
+          "value": "Seyra_dated_captivity_and_C_report_to_Talem",
+          "why": "Сейра передала власний датований T14 опис, не знання Рути з W."
+        },
+        {
+          "type": "change",
+          "path": "possible_crossing",
+          "value": "X-06_candidate_late_source_with_captive_Ruta",
+          "why": "Фізичне прибуття до Талема, матеріальний доказ, нове розслідування; X-02 потребує поточного контакту та здійсненного плану."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "entrusted_plate_return_completed_Ruta_and_Orest_captive",
+          "why": "Довірена річ повернена, але порятунку двох людей не було."
+        }
+      ],
+      "price": "Предмет фізично повернувся до Талема через дозволене вивезення. Рута втратила свободу, Сейра мусить жити з рішенням залишити її, а Орест усе ще полонений.",
+      "terminal": false
+    },
+    {
+      "id": "ST-LE003",
+      "entry": "ST-JX008",
+      "from": "ST-L002",
+      "to": "ST-LX003",
+      "day": 22,
+      "focus": "CH-01",
+      "label": "Повернутися до Олвіра і чесно повідомити Талемові про викрадення",
+      "action": "Рута погоджується відповісти за довірену річ не перед Вареком, а перед тим, хто її довірив. Сейра йде з нею; Орися лишається у Рудній Брамі, бо не погодилася на далеку дорогу. На T22 обидві фізично прибувають у Олвір, знаходять Талема у дворі майстерні. Рута повідомляє, що короб вилучено під примусом на O T14, Сейра була загрожена і відпущена, Ореста не виведено; не бачила P/C і не знає, де тепер предмет. Талем не приймає слова «загубила»: просить розповісти, хто і як його забрав. Він впізнає точний власний короб за Рутиним описом, підтверджує попередній дозвіл, але не видає іншої пластини й не обіцяє готового контрзаходу. Він погоджується особисто засвідчити обмежений дозвіл і факт передачі дослідницям для нового зіставлення джерел; не може засвідчити сам напад, якого не бачив. Дослідниці отримують конкретного доступного свідка, а не відповідь.\nНезалежний кадр: на T15 Варек під наглядом проводить Ореста через G, де той показує стару тріщину й застерігає від роботи без перевірки. На P Варек фізично знаходить і відсуває звичайну засувку за швом, входить до C. Підносить пластину до виїмки, не встановлює, повертає у короб. Повертає Ореста і форму у W, прив’язує Ореста до стовпа. На T16 іде з коробом на P, зрушує важку звичайну раму; з G сиплеться каміння. Він голосом кличе форму підтримати підпертя, залишаючи Ореста під путами. Горловина завалюється: форма й Варек із коробом залишаються на внутрішньому боці, Орест живий, прив’язаний у W. Дослідниці вже в дорозі, не бачать і не чують цього. Його стан після T16 і до T22 не встановлений. Брама не відкривалася.",
+      "events": [
+        {
+          "type": "author_frame",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "site": "ST-W",
+          "day": 15,
+          "why": "Нова незалежна сцена T15: Варек з коробом, живий Орест прив’язаний до стовпа, форма поруч. T14 не підвищено автоматично."
+        },
+        {
+          "type": "change",
+          "path": "restraint.NPC-11",
+          "value": "bound_wrists_mobile_under_guard",
+          "why": "Варек відв’язує Ореста від стовпа для фізичного огляду, руки лишаються зв’язані."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Уперше в цій траєкторії показано реальне просування Варека, Ореста і форми у G. Короб при Варекові."
+        },
+        {
+          "type": "evidence",
+          "day": 15,
+          "topic": "hazard",
+          "fact": "Орест бачить стару тріщину G, на камені свіжий пил від проходу. Він попереджає Варека, що не може підтвердити безпеку горловини; цього героїні не бачили."
+        },
+        {
+          "type": "change",
+          "path": "throat",
+          "value": "G_old_crack_visible_author_T15_passed_not_certified_safe",
+          "why": "Варек і Орест бачать тріщину, фізично проходять цього дня; не заявлено обвал."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Реальний прохід до виступу; Орест і форма разом із Вареком, короб фізично там."
+        },
+        {
+          "type": "change",
+          "path": "outer_anchor",
+          "value": "candidate_visible_frame_P_author_T15_not_magically_verified",
+          "why": "Варек і Орест фізично бачать звичайну раму, живого тесту нема."
+        },
+        {
+          "type": "evidence",
+          "day": 15,
+          "topic": "door",
+          "fact": "Варек оглядає дальній кам’яний шов на P, знаходить видиму звичайну засувку і власноруч відсуває її; нова подія, не успадкована від JX005/006."
+        },
+        {
+          "type": "change",
+          "path": "physical_door_P_C",
+          "value": "ordinary_latch_discovered_opened_by_Varek_T15_author_only",
+          "why": "Знайдені й фізично відкриті двері, не Брама."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-P",
+          "to": "ST-C",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек і полонений з формою реально досягають C; жодна з героїнь там не була."
+        },
+        {
+          "type": "change",
+          "path": "inner_anchor",
+          "value": "candidate_visible_common_base_author_T15_not_proven_unique",
+          "why": "У C Варек і Орест бачать заглиблення, дві борозни і порожнє гніздо; унікальність і режими не підтверджені."
+        },
+        {
+          "type": "plate_view",
+          "actor": "ANT-01",
+          "site": "ST-C",
+          "day": 15,
+          "action": "open",
+          "why": "Варек відкрив короб і підніс пластину над виїмкою, не поклав, не закріпив і не зробив живого тесту."
+        },
+        {
+          "type": "knowledge",
+          "observer": "NPC-11",
+          "day": 15,
+          "site": "ST-C",
+          "fact": "Бачив справжню річ, що її Варек підніс до заглиблення, але не вставив; друге гніздо порожнє. Я не погоджуюся налаштовувати.",
+          "source": "прямий огляд і власне рішення",
+          "from_actor": "ANT-01"
+        },
+        {
+          "type": "plate_view",
+          "actor": "ANT-01",
+          "site": "ST-C",
+          "day": 15,
+          "action": "close",
+          "why": "Варек повернув пластину в захоплений короб і закрив; від геометричної схожості до роботи не перейшов."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-C",
+          "to": "ST-P",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек, не отримавши живої відповіді, повертає Ореста та форму у W на ніч. Короб при Варекові."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-P",
+          "to": "ST-G",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек, не отримавши живої відповіді, повертає Ореста та форму у W на ніч. Короб при Варекові."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-W",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек, не отримавши живої відповіді, повертає Ореста та форму у W на ніч. Короб при Варекові."
+        },
+        {
+          "type": "change",
+          "path": "restraint.NPC-11",
+          "value": "bound_wrists_fastened_to_post_W",
+          "why": "Варек повторно прив’язав Ореста до стовпа, форма лишається поруч."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "captive_W_author_T15_after_unverified_C_inspection",
+          "why": "Орест живий, повернений у W, зовнішніх нових свідчень нема."
+        },
+        {
+          "type": "change",
+          "path": "enemy_plate_awareness",
+          "value": "physical_C_comparison_only_closed_box",
+          "why": "Річ оглянута у C, не вставлена; Варек не має живої відповіді."
+        },
+        {
+          "type": "enemy",
+          "day": 15,
+          "fact": "Варек дістався C, побачив місце для пластини, але не виконав налаштування. Він ігнорує не відсутність знання, а реальне застереження про стан G, планує матеріальну підготовку наступного дня."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-01",
+          "to": "LOC-02",
+          "depart": 15,
+          "arrive": 16,
+          "why": "Рута і Сейра вирушили повідомити Талемові, Орися лишилась у поселенні."
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "site": "ST-W",
+          "day": 16,
+          "why": "Окремий авторський кадр T16: Варек із закритим коробом у W; Орест прив’язаний, форма охороняє."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Варек іде з коробом до P сам, залишаючи форму при прив’язаному Оресті; має намір підготувати звичайну раму."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Варек іде з коробом до P сам, залишаючи форму при прив’язаному Оресті; має намір підготувати звичайну раму."
+        },
+        {
+          "type": "evidence",
+          "day": 16,
+          "topic": "hazard",
+          "fact": "На P Варек зрушує важку стару раму, прагнучи побачити її посадкову поверхню; з горловини чути тріск, зі старої тріщини сиплеться каміння. Це видимий зв’язок із механічними роботами, не точний інженерний розрахунок."
+        },
+        {
+          "type": "enemy",
+          "day": 16,
+          "fact": "Варек відмовився спинити всю підготовку. З боку P біля G кличе єдину форму звичайним голосом підтримати похиле звичайне підпертя; Ореста вважає прив’язаним і безпечним для себе."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Форма фізично лишає W, проходить G до Варека на P. Орест залишається прив’язаним у W; немає другої форми."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Форма фізично лишає W, проходить G до Варека на P. Орест залишається прив’язаним у W; немає другої форми."
+        },
+        {
+          "type": "change",
+          "path": "alert",
+          "value": "Varek_and_form_stand_P_side_Orest_W_unwatched_bound",
+          "why": "Варек і форма на P, Орест під звичайним матеріальним обмеженням W, не вільний."
+        },
+        {
+          "type": "evidence",
+          "day": 16,
+          "topic": "rockfall",
+          "fact": "Стара тріщина G після матеріальної підготовки осипається великими блоками: весь видимий перевірений прохід W↔P завалений, пил і дрібні камені ще падають. Жодного другого підтвердженого проходу. Не доведено незворотність унікальної опори C."
+        },
+        {
+          "type": "change",
+          "path": "throat",
+          "value": "G_known_passage_blocked_by_rockfall_T16_no_immediate_safe_crossing",
+          "why": "Фактичний обвал у G, звичайний шлях заблоковано. Не магічна печать і не знищення C."
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "ANT-01",
+            "OP-WARDEN-01"
+          ],
+          "site": "ST-P",
+          "day": 16,
+          "why": "На внутрішньому боці після обвалу Варек живий, кашляє, тримає закритий короб; форма при ньому. Герої зовні цього не бачать."
+        },
+        {
+          "type": "enemy",
+          "day": 16,
+          "fact": "Власна поспішна матеріальна підготовка Варека втратила єдиний на цей момент перевірений прохід. Варек з пластиною на внутрішньому боці; не доведено ні загибелі, ні остаточного перекриття всіх можливостей. Живий тест відсутній."
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "NPC-11"
+          ],
+          "site": "ST-W",
+          "day": 16,
+          "why": "Окремий кадр після обвалу: Орест живий, прив’язаний до стовпа у W, прохід O не перекрито. Ніхто з героїнь тут не присутній."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "captive_W_fastened_author_T16_after_rockfall_fate_unknown_later",
+          "why": "Живий, матеріально зв’язаний W після обвалу, стан після T16 невідомий."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-02",
+          "to": "LOC-03",
+          "depart": 16,
+          "arrive": 18,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-03",
+          "to": "LOC-04",
+          "depart": 18,
+          "arrive": 20,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "LOC-04",
+          "to": "LOC-05",
+          "depart": 20,
+          "arrive": 22,
+          "why": "Фізичний рух, описаний у сцені"
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "BG-PER-01"
+          ],
+          "site": "LOC-05",
+          "day": 22,
+          "why": "Нова особиста зустріч із Талемом у дворі його майстерні, не припущення T5."
+        },
+        {
+          "type": "knowledge",
+          "observer": "BG-PER-01",
+          "day": 22,
+          "site": "LOC-05",
+          "fact": "Рута повідомила: Варек захопив короб на O T14 під примусом щодо Сейри; група не знає теперішнього місця предмета чи Ореста.",
+          "source": "особиста датована розповідь",
+          "from_actor": "CH-01"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 22,
+          "site": "LOC-05",
+          "fact": "Талем підтвердив обмежене доручення, готовий засвідчити фізичну передачу T5; іншої пластини не надав і не знає стану Брами.",
+          "source": "особиста зустріч",
+          "from_actor": "BG-PER-01"
+        },
+        {
+          "type": "change",
+          "path": "resources.report",
+          "value": "Talem_confirmed_T5_custody_and_heroines_T14_seizure_report_separate_sources",
+          "why": "Талем підтвердив лише власну передачу; дослідниці — власний досвід захоплення. Фізична річ не повернулась."
+        },
+        {
+          "type": "change",
+          "path": "possible_crossing",
+          "value": "X-06_candidate_late_source_after_seizure",
+          "why": "Є доступний свідок Талем та попередня копія; потрібне самостійне дослідження, не готовий висновок."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "loss_reported_to_owner_Orest_unrescued",
+          "why": "Звіт про втрату здійснено. Авторський кадр обвалу не є знанням героїнь."
+        }
+      ],
+      "price": "Рута чесно повідомила власникові про втрату, але пішла від гори. Орест живий, прив’язаний на зовнішньому боці обвалу T16; до T22 його доля невідома. Варек із річчю відрізаний від нього лише поточним завалом.",
+      "terminal": false
+    },
+    {
+      "id": "ST-LE004",
+      "entry": "ST-JX008",
+      "from": "ST-L002",
+      "to": "ST-LX004",
+      "day": 18,
+      "focus": "CH-01",
+      "label": "Повернутися за живим, навіть якщо вже не повернути довірену річ",
+      "action": "Рута не обіцяє знайти короб. Орися погоджується провести її і Сейру тільки до O; на T16 усі троє там.\nТим часом Варек на T15 реально пройшов із живим Орестом та формою через стару тріщину G. Орест попередив, що не може підтвердити її безпеку. Варек відсунув знайдену звичайну засувку на P, оглянув C, підніс пластину до виїмки, але не встановив, повернув її у короб і відвів Ореста у W, знову прив’язав до стовпа. На T16 Варек залишив форму й зв’язаного Ореста у W та сам з коробом пішов до P, зрушив важку стару раму для звичайного огляду. Посипалося каміння; він покликав форму підтримати підпертя. Вартовий фізично пішов із W через G до P. Він не зник, не телепортувався.\nНа O Рута і Сейра чують Вареків голос з глибини й бачать, як форма відходить від видимого порога W; знову чути тріск. У W видно живого Ореста біля стовпа. Орися лишається зовні; Сейра просить Ореста відповісти, чи хоче він вийти і чи може ступати. Він відповідає так, попереджає, що Варек з коробом пішов у глибину, а стара тріщина небезпечна. Рута і Сейра фізично входять W лише після відходу форми. Орест допомагає звільнити звичайні пута, руки болять, але він може йти. Рута бачить, як у G падають великі блоки, весь видимий отвір засипаний, хмара пилу не дозволяє наблизитися. На внутрішньому боці в окремому авторському кадрі Варек живий із коробом, форма при ньому; ніхто зовні цього не бачить. Рута могла б спробувати шукати шлях до пластини, але Орест слабкий і дрібне каміння ще сиплеться. Вона відмовляється від поточної експедиції: «Ми не залишимо тебе тут заради того, чого вже не дістанемо». Рута й Сейра виводять Ореста W→O, Орися бачить його живим і добровільно веде всіх єдиною стежкою. Через виснаження Ореста — один перепочинок на дорозі, дві доби замість однієї. На T18 четверо реально у Рудній Брамі. Орест відпочиває і передає власне датоване свідчення про C і короб, не знає долі Варека після падіння каменю, не був згодний виконувати живу дію. Рута не називає втрату пластини перемогою. Вона визнає, що річ не повернулась і шлях до неї зараз перекрито, проте жива людина вийшла. Сейра записує лише відомі факти. Ця спроба закінчилася; подальшу стратегічну загрозу ще належить вирішити.",
+      "events": [
+        {
+          "type": "author_frame",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "site": "ST-W",
+          "day": 15,
+          "why": "Нова незалежна сцена T15: Варек з коробом, живий Орест прив’язаний до стовпа, форма поруч. T14 не підвищено автоматично."
+        },
+        {
+          "type": "change",
+          "path": "restraint.NPC-11",
+          "value": "bound_wrists_mobile_under_guard",
+          "why": "Варек відв’язує Ореста від стовпа для фізичного огляду, руки лишаються зв’язані."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Уперше в цій траєкторії показано реальне просування Варека, Ореста і форми у G. Короб при Варекові."
+        },
+        {
+          "type": "evidence",
+          "day": 15,
+          "topic": "hazard",
+          "fact": "Орест бачить стару тріщину G, на камені свіжий пил від проходу. Він попереджає Варека, що не може підтвердити безпеку горловини; цього героїні не бачили."
+        },
+        {
+          "type": "change",
+          "path": "throat",
+          "value": "G_old_crack_visible_author_T15_passed_not_certified_safe",
+          "why": "Варек і Орест бачать тріщину, фізично проходять цього дня; не заявлено обвал."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Реальний прохід до виступу; Орест і форма разом із Вареком, короб фізично там."
+        },
+        {
+          "type": "change",
+          "path": "outer_anchor",
+          "value": "candidate_visible_frame_P_author_T15_not_magically_verified",
+          "why": "Варек і Орест фізично бачать звичайну раму, живого тесту нема."
+        },
+        {
+          "type": "evidence",
+          "day": 15,
+          "topic": "door",
+          "fact": "Варек оглядає дальній кам’яний шов на P, знаходить видиму звичайну засувку і власноруч відсуває її; нова подія, не успадкована від JX005/006."
+        },
+        {
+          "type": "change",
+          "path": "physical_door_P_C",
+          "value": "ordinary_latch_discovered_opened_by_Varek_T15_author_only",
+          "why": "Знайдені й фізично відкриті двері, не Брама."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-P",
+          "to": "ST-C",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек і полонений з формою реально досягають C; жодна з героїнь там не була."
+        },
+        {
+          "type": "change",
+          "path": "inner_anchor",
+          "value": "candidate_visible_common_base_author_T15_not_proven_unique",
+          "why": "У C Варек і Орест бачать заглиблення, дві борозни і порожнє гніздо; унікальність і режими не підтверджені."
+        },
+        {
+          "type": "plate_view",
+          "actor": "ANT-01",
+          "site": "ST-C",
+          "day": 15,
+          "action": "open",
+          "why": "Варек відкрив короб і підніс пластину над виїмкою, не поклав, не закріпив і не зробив живого тесту."
+        },
+        {
+          "type": "knowledge",
+          "observer": "NPC-11",
+          "day": 15,
+          "site": "ST-C",
+          "fact": "Бачив справжню річ, що її Варек підніс до заглиблення, але не вставив; друге гніздо порожнє. Я не погоджуюся налаштовувати.",
+          "source": "прямий огляд і власне рішення",
+          "from_actor": "ANT-01"
+        },
+        {
+          "type": "plate_view",
+          "actor": "ANT-01",
+          "site": "ST-C",
+          "day": 15,
+          "action": "close",
+          "why": "Варек повернув пластину в захоплений короб і закрив; від геометричної схожості до роботи не перейшов."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-C",
+          "to": "ST-P",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек, не отримавши живої відповіді, повертає Ореста та форму у W на ніч. Короб при Варекові."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-P",
+          "to": "ST-G",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек, не отримавши живої відповіді, повертає Ореста та форму у W на ніч. Короб при Варекові."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-W",
+          "depart": 15,
+          "arrive": 15,
+          "why": "Варек, не отримавши живої відповіді, повертає Ореста та форму у W на ніч. Короб при Варекові."
+        },
+        {
+          "type": "change",
+          "path": "restraint.NPC-11",
+          "value": "bound_wrists_fastened_to_post_W",
+          "why": "Варек повторно прив’язав Ореста до стовпа, форма лишається поруч."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "captive_W_author_T15_after_unverified_C_inspection",
+          "why": "Орест живий, повернений у W, зовнішніх нових свідчень нема."
+        },
+        {
+          "type": "change",
+          "path": "enemy_plate_awareness",
+          "value": "physical_C_comparison_only_closed_box",
+          "why": "Річ оглянута у C, не вставлена; Варек не має живої відповіді."
+        },
+        {
+          "type": "enemy",
+          "day": 15,
+          "fact": "Варек дістався C, побачив місце для пластини, але не виконав налаштування. Він ігнорує не відсутність знання, а реальне застереження про стан G, планує матеріальну підготовку наступного дня."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05",
+            "ST-PER-01"
+          ],
+          "from": "LOC-01",
+          "to": "ST-O",
+          "depart": 15,
+          "arrive": 16,
+          "why": "Група фізично повернулася на зовнішню терасу; Орися погодилася лише на зовнішню стежку."
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "site": "ST-W",
+          "day": 16,
+          "why": "Окремий авторський кадр T16: Варек із закритим коробом у W; Орест прив’язаний, форма охороняє."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Варек іде з коробом до P сам, залишаючи форму при прив’язаному Оресті; має намір підготувати звичайну раму."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Варек іде з коробом до P сам, залишаючи форму при прив’язаному Оресті; має намір підготувати звичайну раму."
+        },
+        {
+          "type": "evidence",
+          "day": 16,
+          "topic": "hazard",
+          "fact": "На P Варек зрушує важку стару раму, прагнучи побачити її посадкову поверхню; з горловини чути тріск, зі старої тріщини сиплеться каміння. Це видимий зв’язок із механічними роботами, не точний інженерний розрахунок."
+        },
+        {
+          "type": "enemy",
+          "day": 16,
+          "fact": "Варек відмовився спинити всю підготовку. З боку P біля G кличе єдину форму звичайним голосом підтримати похиле звичайне підпертя; Ореста вважає прив’язаним і безпечним для себе."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-W",
+          "to": "ST-G",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Форма фізично лишає W, проходить G до Варека на P. Орест залишається прив’язаним у W; немає другої форми."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "OP-WARDEN-01"
+          ],
+          "from": "ST-G",
+          "to": "ST-P",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Форма фізично лишає W, проходить G до Варека на P. Орест залишається прив’язаним у W; немає другої форми."
+        },
+        {
+          "type": "change",
+          "path": "alert",
+          "value": "Varek_and_form_stand_P_side_Orest_W_unwatched_bound",
+          "why": "Варек і форма на P, Орест під звичайним матеріальним обмеженням W, не вільний."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 16,
+          "site": "ST-O",
+          "fact": "З порога видно, як форма відходить від W у глибину; чую голос Варека й тріск, не бачу P/C.",
+          "source": "пряме зовнішнє спостереження",
+          "from_actor": null
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-05",
+          "day": 16,
+          "site": "ST-O",
+          "fact": "Форма покинула видимий поріг, у W видно прив’язаного живого чоловіка, він відповідає, хоче вийти.",
+          "source": "власні очі і голос через поріг",
+          "from_actor": null
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05"
+          ],
+          "from": "ST-O",
+          "to": "ST-W",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Рута і Сейра фізично увійшли W після відходу форми, не йдуть у G."
+        },
+        {
+          "type": "change",
+          "path": "access.W",
+          "value": [
+            "CH-01",
+            "CH-05"
+          ],
+          "why": "Обидві справді входять W; G/P/C лишаються не відвіданими героїнями."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 16,
+          "site": "ST-W",
+          "fact": "Орест живий, прив’язаний; каже, що Варек взяв короб до P, стара тріщина небезпечна, бажає йти.",
+          "source": "пряма розмова і фізичне спостереження",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-05",
+          "day": 16,
+          "site": "ST-W",
+          "fact": "Орест просить допомогти вийти; не погоджувався на живу магічну дію.",
+          "source": "пряма розмова",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "change",
+          "path": "restraint.NPC-11",
+          "value": "free_wrists_and_post_in_W",
+          "why": "Рута, Сейра й сам Орест фізично звільнили звичайні пута, форма відсутня."
+        },
+        {
+          "type": "change",
+          "path": "condition.NPC-11",
+          "value": "exhausted_sore_wrists_can_walk_with_support",
+          "why": "Орест живий, виснажений за тривалого полону, болять руки; може йти, потрібен перепочинок."
+        },
+        {
+          "type": "evidence",
+          "day": 16,
+          "topic": "rockfall",
+          "fact": "Стара тріщина G після матеріальної підготовки осипається великими блоками: весь видимий перевірений прохід W↔P завалений, пил і дрібні камені ще падають. Жодного другого підтвердженого проходу. Не доведено незворотність унікальної опори C."
+        },
+        {
+          "type": "change",
+          "path": "throat",
+          "value": "G_known_passage_blocked_by_rockfall_T16_no_immediate_safe_crossing",
+          "why": "Фактичний обвал у G, звичайний шлях заблоковано. Не магічна печать і не знищення C."
+        },
+        {
+          "type": "author_frame",
+          "actors": [
+            "ANT-01",
+            "OP-WARDEN-01"
+          ],
+          "site": "ST-P",
+          "day": 16,
+          "why": "На внутрішньому боці після обвалу Варек живий, кашляє, тримає закритий короб; форма при ньому. Герої зовні цього не бачать."
+        },
+        {
+          "type": "enemy",
+          "day": 16,
+          "fact": "Власна поспішна матеріальна підготовка Варека втратила єдиний на цей момент перевірений прохід. Варек з пластиною на внутрішньому боці; не доведено ні загибелі, ні остаточного перекриття всіх можливостей. Живий тест відсутній."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 16,
+          "site": "ST-W",
+          "fact": "Видимий хід G закрито великим осипом, каміння ще падає; не можу пройти за коробом. Не бачу Варека на іншому боці.",
+          "source": "пряме спостереження із W",
+          "from_actor": null
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-05",
+          "day": 16,
+          "site": "ST-W",
+          "fact": "Видимий прохід засипаний; Орест може йти, іншої дороги не встановлено.",
+          "source": "власний огляд і розмова",
+          "from_actor": null
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05",
+            "NPC-11"
+          ],
+          "from": "ST-W",
+          "to": "ST-O",
+          "depart": 16,
+          "arrive": 16,
+          "why": "Рута й Сейра реально вивели Ореста з W до O, без форми на зовнішньому боці."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "free_O_exited_W_not_yet_safe",
+          "why": "Орест вийшов W, ще потрібна дорога із гори."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-01",
+          "day": 16,
+          "site": "ST-O",
+          "fact": "Орест вийшов живий із Рутою і Сейрою; вони кажуть, що G засипано. Я можу вести їх від гори.",
+          "source": "власний огляд і особистий переказ",
+          "from_actor": "CH-01"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-01",
+            "CH-05",
+            "ST-PER-01",
+            "NPC-11"
+          ],
+          "from": "ST-O",
+          "to": "LOC-01",
+          "depart": 16,
+          "arrive": 18,
+          "why": "Дві доби через виснаження Ореста та один перепочинок на єдиній відомій стежці; фактичне прибуття."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "rescued_safe_LOC01_T18",
+          "why": "Орест фізично прибув до Рудної Брами з трьома рятівницями, живий."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-01",
+          "day": 18,
+          "site": "LOC-01",
+          "fact": "Орест особисто бачив C T15: пластина піднесена, не встановлена, друге гніздо порожнє; короб Варек поніс у P T16. Не знає долі Варека після завалу.",
+          "source": "особистий датований переказ Ореста",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-05",
+          "day": 18,
+          "site": "LOC-01",
+          "fact": "Орест підтвердив T15 матеріальний огляд, але не живе налаштування; не знає іншого доступу і долі Варека після T16.",
+          "source": "особистий датований переказ Ореста",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "change",
+          "path": "resources.report",
+          "value": "Seyra_bounded_T15_Orest_and_T16_W_report_T18",
+          "why": "Запис відділяє власний огляд W/G з боку W від Орестового досвіду C."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "conditional_END11_Orest_rescued_known_source_access_lost",
+          "why": "Врятований Орест, конкретний предмет і шлях до нього втрачено в цій експедиції; не доведено незворотність опори, не активувати фінал."
+        }
+      ],
+      "price": "Орест справді врятований. Група не повернула пластину й утратила перевірений гірський доступ до неї. Варек живий із річчю за останнім авторським кадром T16; немає остаточної стратегічної перемоги.",
+      "terminal": false
+    }
+  ],
+  "exits": [
+    {
+      "id": "ST-LX001",
+      "entry": "ST-JX005",
+      "day": 22,
+      "focus": "CH-01",
+      "title": "Повернення довіреного",
+      "price": "Рута й Сейра фізично в Олвірі після безпечного виходу, короб у Талема. Орися остання LOC-01 T15; Орест C у T14, сучасний стан невідомий.",
+      "objective": "Точний кандидатний пізній вхід X-06: власник, повернутий матеріальний доказ, дві прямі свідки C, відсутність нового дозволу.",
+      "development_target": "X-06_candidate_source_with_returned_plate",
+      "remaining_requirements": [
+        "Дістати актуальне свідчення про Ореста й Варека",
+        "Окреме рішення Талема про майбутній доступ, не повторювати попередній дозвіл",
+        "Не видавати повернення речі за ST-C07 або END-10"
+      ],
+      "kind": "interface",
+      "status": "candidate_continuation_not_terminal",
+      "candidate_ending": null,
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.2",
+      "reader_instruction": "У друкованому графі — однозначна адреса або визнаний фінал після перевірки; без обліку стану читачем.",
+      "state": {
+        "entry": "ST-JX005",
+        "day": 22,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-05",
+          "CH-05": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-C",
+          "NPC-11": "ST-C",
+          "OP-WARDEN-01": "ST-C",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-01": 22,
+          "CH-05": 22,
+          "ST-PER-01": 15,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14,
+          "BG-PER-01": 22
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists"
+        },
+        "plate": {
+          "holder": "BG-PER-01",
+          "site": "LOC-05",
+          "verified": true,
+          "permission": "owner_custody_after_return",
+          "scope": "returned_to_legal_owner_physical_custody",
+          "last_proven_day": 22,
+          "zone": "LOC-05",
+          "box_holder": "BG-PER-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [
+            "CH-01",
+            "CH-05"
+          ],
+          "P": [
+            "CH-01",
+            "CH-05"
+          ],
+          "C": [
+            "CH-01",
+            "CH-05"
+          ]
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_not_magically_verified",
+        "throat": "G_inspected_passed_now_old_crack_not_collapsed",
+        "physical_door_P_C": "ordinary_stone_latch_opened_and_crossed",
+        "core": "empty_recess_no_core_placed",
+        "practice": "not_demonstrated",
+        "orest": "captive_C_author_reconfirmed_T14",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_abandoned_immediate_pursuit_no_plate",
+        "enemy_plate_awareness": "confirmed_seen_plate_chasing_Ruta",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Ruta_Seyra_dated_C_report_to_Talem"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Варек зупинився, побачивши ризик втратити короб над краєм; погроза не була виконана.",
+            "source": "власна дія і прямий контакт",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ANT-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Рута погрожує реально втратити потрібний предмет; форму лишено при Оресті, нового знання про маршрут групи немає.",
+            "source": "видима поведінка і слова Рути",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 15,
+            "site": "LOC-01",
+            "fact": "Дісталися Рудної Брами разом; відмовляюся йти далі, але можу підтвердити зовнішню зустріч.",
+            "source": "власний шлях і рішення",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Рута повернула довірену справжню пластину; за словами дослідниць, бачили C, але не перевірили живий режим.",
+            "source": "фізичне повернення та особиста розповідь",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Талем прийняв річ, не дав нового дозволу на винесення; Ореста після T14 C не бачили.",
+            "source": "безпосередня зустріч",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 14,
+            "topic": "material_danger",
+            "fact": "Край тераси і справжній ризик падіння короба показані; річ не впала, умисного пошкодження немає."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 14,
+            "fact": "Варек обрав не ризикувати єдиною відомою пластиною через силове захоплення біля краю; повернувся контролювати Ореста й переоцінити план."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_transfer",
+            "from": "CH-01",
+            "to": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "permission": "owner_custody_after_return",
+            "scope": "returned_to_legal_owner_physical_custody",
+            "why": "Закритий короб зі справжньою пластиною фактично передано власникові Талему; не нове право користування для групи."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "open",
+            "why": "Талем відкрив повернутий закритий короб, матеріально впізнав ту саму справжню пластину, не магічний тест."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "close",
+            "why": "Талем знову закрив короб, лишив при собі."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE001",
+            "price": "Пластину фізично повернуто власникові, троє героїнь вийшли. Рута ризикувала єдиною відомою річчю й утратила можливість негайного повернення до Ореста, а Талем не дає нового дозволу."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_late_source_with_owner",
+        "local_outcome": "entrusted_plate_return_completed_all_three_escaped"
+      }
+    },
+    {
+      "id": "ST-LX002",
+      "entry": "ST-JX005",
+      "day": 22,
+      "focus": "CH-05",
+      "title": "Довіра, за яку лишилася людина",
+      "price": "Сейра в Олвірі, короб у Талема; Рута й Орест фізично затримані W за останнім авторським кадром T14, Сейра знає тільки Рутин вхід W і Орестів попередній C.",
+      "objective": "Вхід пізнього розслідування/пошуку рятування: фізично при власнику, отримати актуальний контакт і правдиву ціну допомоги.",
+      "development_target": "X-06_candidate_source_with_captive_Ruta",
+      "remaining_requirements": [
+        "Потрібен свіжий канал звістки про обох полонених",
+        "Не надавати Талемові знання про W з авторського кадру",
+        "X-02 лише після здійсненного плану; не вимагати викупу пластиною"
+      ],
+      "kind": "interface",
+      "status": "candidate_continuation_not_terminal",
+      "candidate_ending": null,
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.2",
+      "reader_instruction": "У друкованому графі — однозначна адреса або визнаний фінал після перевірки; без обліку стану читачем.",
+      "state": {
+        "entry": "ST-JX005",
+        "day": 22,
+        "focus": "CH-05",
+        "positions": {
+          "CH-01": "ST-W",
+          "CH-05": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-01": 14,
+          "CH-05": 22,
+          "ST-PER-01": 15,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14,
+          "BG-PER-01": 22
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "detained_W_by_Varek_and_form",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists_guarded_W"
+        },
+        "plate": {
+          "holder": "BG-PER-01",
+          "site": "LOC-05",
+          "verified": true,
+          "permission": "owner_custody_after_return",
+          "scope": "returned_to_legal_owner_physical_custody",
+          "last_proven_day": 22,
+          "zone": "LOC-05",
+          "box_holder": "BG-PER-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [
+            "CH-01",
+            "CH-05"
+          ],
+          "P": [
+            "CH-01",
+            "CH-05"
+          ],
+          "C": [
+            "CH-01",
+            "CH-05"
+          ]
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_not_magically_verified",
+        "throat": "G_inspected_passed_now_old_crack_not_collapsed",
+        "physical_door_P_C": "ordinary_stone_latch_opened_and_crossed",
+        "core": "empty_recess_no_core_placed",
+        "practice": "not_demonstrated",
+        "orest": "captive_W_with_Ruta_author_T14",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_holds_Ruta_as_leverage_no_plate",
+        "enemy_plate_awareness": "confirmed_seen_plate_chasing_Ruta",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Seyra_dated_captivity_and_C_report_to_Talem"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "ANT-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Сейра фізично віддаляється з коробом; Рута лишилася і не погодилася працювати.",
+            "source": "власне спостереження",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Варек тримає Руту, вимагає повернення короба за можливість говорити про її вихід; не обіцяє звільнення Ореста.",
+            "source": "пряма розмова й видима подія",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Сейра прийняла короб для вивезення; Варек бере мене як важіль, не отримав пластини.",
+            "source": "власна дія й контакт",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 14,
+            "site": "ST-C",
+            "fact": "Орест живий, зв’язаний, форма при ньому; короб залишився у Сейри за останнім прямим станом O.",
+            "source": "власна зустріч",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 15,
+            "site": "LOC-01",
+            "fact": "Вийшли із Сейрою й коробом; Руту востаннє бачили, як Варек вів у W T14.",
+            "source": "власний шлях та спостереження",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Сейра повернула річ із дозволеним аварійним зберіганням; за її прямим свідченням Руту повели у W T14, Орест останній раз бачений у C.",
+            "source": "повернення та датована розповідь",
+            "from_actor": "CH-05"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Талем прийняв короб, відмовляється від викупу обіцянкою Варека; теперішнього стану Рути й Ореста не знаємо.",
+            "source": "особиста зустріч",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 14,
+            "fact": "Варек свідомо утримав майстриню як важіль замість ризику втратити короб у погоні; живого налаштування не отримав."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_transfer",
+            "from": "CH-01",
+            "to": "CH-05",
+            "site": "ST-O",
+            "day": 14,
+            "permission": "safe_withdrawal_only",
+            "scope": "authorized_emergency_transport_no_ownership_transfer",
+            "why": "Талем T5 дозволив передати короб Сейрі тільки для безпечного вивезення; вона добровільно прийняла його на O."
+          },
+          {
+            "type": "plate_transfer",
+            "from": "CH-05",
+            "to": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "permission": "owner_custody_after_return",
+            "scope": "returned_to_legal_owner_physical_custody",
+            "why": "Закритий короб зі справжньою пластиною фактично передано власникові Талему; не нове право користування для групи."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "open",
+            "why": "Талем фізично впізнав повернуту пластину у коробі."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "close",
+            "why": "Талем закрив короб і не передав його назад."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE002",
+            "price": "Предмет фізично повернувся до Талема через дозволене вивезення. Рута втратила свободу, Сейра мусить жити з рішенням залишити її, а Орест усе ще полонений."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_late_source_with_captive_Ruta",
+        "local_outcome": "entrusted_plate_return_completed_Ruta_and_Orest_captive"
+      }
+    },
+    {
+      "id": "ST-LX003",
+      "entry": "ST-JX008",
+      "day": 22,
+      "focus": "CH-01",
+      "title": "Відповідальність без речі",
+      "price": "Обидві в Олвірі з особистим свідченням вилучення, не з пластиною. Орест живий і прив’язаний у W T16 за авторським кадром; Варек і форма P із коробом. Поточні стани після T16 невідомі.",
+      "objective": "Кандидатний пізній X-06 біля справжнього свідка передачі, потреба встановити актуальну долю людей і фізичний доступ.",
+      "development_target": "X-06_candidate_source_after_seizure",
+      "remaining_requirements": [
+        "Передати чи одержати свіжу звістку реальною дорогою",
+        "Талем не бачив вилучення і не має запасної пластини в цій історії",
+        "Не переносити авторський обвал у знання дослідниць; для END-12 відсутні живий цикл та наслідок"
+      ],
+      "kind": "interface",
+      "status": "candidate_continuation_not_terminal",
+      "candidate_ending": null,
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.2",
+      "reader_instruction": "У друкованому графі — однозначна адреса або визнаний фінал після перевірки; без обліку стану читачем.",
+      "state": {
+        "entry": "ST-JX008",
+        "day": 22,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-05",
+          "CH-05": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-P",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-P",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-01": 22,
+          "CH-05": 22,
+          "ST-PER-01": 15,
+          "ANT-01": 16,
+          "NPC-11": 16,
+          "OP-WARDEN-01": 16,
+          "BG-PER-01": 22
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists_fastened_to_post_W"
+        },
+        "plate": {
+          "holder": "ANT-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "forcible_no_permission",
+          "scope": "enemy_physical_custody_no_ownership_transfer",
+          "last_proven_day": 16,
+          "zone": "ST-P",
+          "box_holder": "ANT-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [],
+          "G": [],
+          "P": [],
+          "C": []
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_author_T15_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_author_T15_not_magically_verified",
+        "throat": "G_known_passage_blocked_by_rockfall_T16_no_immediate_safe_crossing",
+        "physical_door_P_C": "ordinary_latch_discovered_opened_by_Varek_T15_author_only",
+        "core": "not_placed_or_verified",
+        "practice": "not_demonstrated",
+        "orest": "captive_W_fastened_author_T16_after_rockfall_fate_unknown_later",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_and_form_stand_P_side_Orest_W_unwatched_bound",
+        "enemy_plate_awareness": "physical_C_comparison_only_closed_box",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Talem_confirmed_T5_custody_and_heroines_T14_seizure_report_separate_sources"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 15,
+            "site": "ST-C",
+            "fact": "Бачив справжню річ, що її Варек підніс до заглиблення, але не вставив; друге гніздо порожнє. Я не погоджуюся налаштовувати.",
+            "source": "прямий огляд і власне рішення",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Рута повідомила: Варек захопив короб на O T14 під примусом щодо Сейри; група не знає теперішнього місця предмета чи Ореста.",
+            "source": "особиста датована розповідь",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Талем підтвердив обмежене доручення, готовий засвідчити фізичну передачу T5; іншої пластини не надав і не знає стану Брами.",
+            "source": "особиста зустріч",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "hazard",
+            "fact": "Орест бачить стару тріщину G, на камені свіжий пил від проходу. Він попереджає Варека, що не може підтвердити безпеку горловини; цього героїні не бачили."
+          },
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "door",
+            "fact": "Варек оглядає дальній кам’яний шов на P, знаходить видиму звичайну засувку і власноруч відсуває її; нова подія, не успадкована від JX005/006."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "hazard",
+            "fact": "На P Варек зрушує важку стару раму, прагнучи побачити її посадкову поверхню; з горловини чути тріск, зі старої тріщини сиплеться каміння. Це видимий зв’язок із механічними роботами, не точний інженерний розрахунок."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "rockfall",
+            "fact": "Стара тріщина G після матеріальної підготовки осипається великими блоками: весь видимий перевірений прохід W↔P завалений, пил і дрібні камені ще падають. Жодного другого підтвердженого проходу. Не доведено незворотність унікальної опори C."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 15,
+            "fact": "Варек дістався C, побачив місце для пластини, але не виконав налаштування. Він ігнорує не відсутність знання, а реальне застереження про стан G, планує матеріальну підготовку наступного дня."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Варек відмовився спинити всю підготовку. З боку P біля G кличе єдину форму звичайним голосом підтримати похиле звичайне підпертя; Ореста вважає прив’язаним і безпечним для себе."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Власна поспішна матеріальна підготовка Варека втратила єдиний на цей момент перевірений прохід. Варек з пластиною на внутрішньому боці; не доведено ні загибелі, ні остаточного перекриття всіх можливостей. Живий тест відсутній."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "open",
+            "why": "Варек відкрив короб і підніс пластину над виїмкою, не поклав, не закріпив і не зробив живого тесту."
+          },
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "close",
+            "why": "Варек повернув пластину в захоплений короб і закрив; від геометричної схожості до роботи не перейшов."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE003",
+            "price": "Рута чесно повідомила власникові про втрату, але пішла від гори. Орест живий, прив’язаний на зовнішньому боці обвалу T16; до T22 його доля невідома. Варек із річчю відрізаний від нього лише поточним завалом."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_late_source_after_seizure",
+        "local_outcome": "loss_reported_to_owner_Orest_unrescued"
+      }
+    },
+    {
+      "id": "ST-LX004",
+      "entry": "ST-JX008",
+      "day": 18,
+      "focus": "CH-01",
+      "title": "Відлуння за завалом",
+      "price": "Орест реально врятований разом з трьома героїнями до LOC-01. Пластина у ворога на внутрішньому боці P T16; поточна експедиція втратила єдиний перевірений доступ G, не унікальну опору.",
+      "objective": "Окрема умовна локальна кандидатна END-11: ST-C04, перевірка матеріальної безальтернативності у цьому зрізі, літературного завершення та довжини.",
+      "development_target": "END-11_conditional_local_ST-C04",
+      "remaining_requirements": [
+        "Перевірити, що матеріальний завал справді робить повернення неможливим для цієї експедиції, а не короткою затримкою",
+        "Перевірити завершеність домінантної арки й обсяг повного маршруту, не активувати автоматично",
+        "Зберегти Варека живим за останнім T16 кадром, не оголошувати END-10, END-12 або глобальне зникнення часу"
+      ],
+      "kind": "conditional_local_ending",
+      "status": "conditional_pending_contract_and_length_review",
+      "candidate_ending": "END-11",
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.2",
+      "reader_instruction": "У друкованому графі — однозначна адреса або визнаний фінал після перевірки; без обліку стану читачем.",
+      "state": {
+        "entry": "ST-JX008",
+        "day": 18,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-01",
+          "CH-05": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-P",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-P"
+        },
+        "positionDays": {
+          "CH-01": 18,
+          "CH-05": 18,
+          "ST-PER-01": 18,
+          "ANT-01": 16,
+          "NPC-11": 18,
+          "OP-WARDEN-01": 16
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {
+          "NPC-11": "exhausted_sore_wrists_can_walk_with_support"
+        },
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "free_wrists_and_post_in_W"
+        },
+        "plate": {
+          "holder": "ANT-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "forcible_no_permission",
+          "scope": "enemy_physical_custody_no_ownership_transfer",
+          "last_proven_day": 16,
+          "zone": "ST-P",
+          "box_holder": "ANT-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [],
+          "P": [],
+          "C": []
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_author_T15_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_author_T15_not_magically_verified",
+        "throat": "G_known_passage_blocked_by_rockfall_T16_no_immediate_safe_crossing",
+        "physical_door_P_C": "ordinary_latch_discovered_opened_by_Varek_T15_author_only",
+        "core": "not_placed_or_verified",
+        "practice": "not_demonstrated",
+        "orest": "rescued_safe_LOC01_T18",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_and_form_stand_P_side_Orest_W_unwatched_bound",
+        "enemy_plate_awareness": "physical_C_comparison_only_closed_box",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Seyra_bounded_T15_Orest_and_T16_W_report_T18"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 15,
+            "site": "ST-C",
+            "fact": "Бачив справжню річ, що її Варек підніс до заглиблення, але не вставив; друге гніздо порожнє. Я не погоджуюся налаштовувати.",
+            "source": "прямий огляд і власне рішення",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 16,
+            "site": "ST-O",
+            "fact": "З порога видно, як форма відходить від W у глибину; чую голос Варека й тріск, не бачу P/C.",
+            "source": "пряме зовнішнє спостереження",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 16,
+            "site": "ST-O",
+            "fact": "Форма покинула видимий поріг, у W видно прив’язаного живого чоловіка, він відповідає, хоче вийти.",
+            "source": "власні очі і голос через поріг",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Орест живий, прив’язаний; каже, що Варек взяв короб до P, стара тріщина небезпечна, бажає йти.",
+            "source": "пряма розмова і фізичне спостереження",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Орест просить допомогти вийти; не погоджувався на живу магічну дію.",
+            "source": "пряма розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Видимий хід G закрито великим осипом, каміння ще падає; не можу пройти за коробом. Не бачу Варека на іншому боці.",
+            "source": "пряме спостереження із W",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Видимий прохід засипаний; Орест може йти, іншої дороги не встановлено.",
+            "source": "власний огляд і розмова",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 16,
+            "site": "ST-O",
+            "fact": "Орест вийшов живий із Рутою і Сейрою; вони кажуть, що G засипано. Я можу вести їх від гори.",
+            "source": "власний огляд і особистий переказ",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 18,
+            "site": "LOC-01",
+            "fact": "Орест особисто бачив C T15: пластина піднесена, не встановлена, друге гніздо порожнє; короб Варек поніс у P T16. Не знає долі Варека після завалу.",
+            "source": "особистий датований переказ Ореста",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 18,
+            "site": "LOC-01",
+            "fact": "Орест підтвердив T15 матеріальний огляд, але не живе налаштування; не знає іншого доступу і долі Варека після T16.",
+            "source": "особистий датований переказ Ореста",
+            "from_actor": "NPC-11"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "hazard",
+            "fact": "Орест бачить стару тріщину G, на камені свіжий пил від проходу. Він попереджає Варека, що не може підтвердити безпеку горловини; цього героїні не бачили."
+          },
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "door",
+            "fact": "Варек оглядає дальній кам’яний шов на P, знаходить видиму звичайну засувку і власноруч відсуває її; нова подія, не успадкована від JX005/006."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "hazard",
+            "fact": "На P Варек зрушує важку стару раму, прагнучи побачити її посадкову поверхню; з горловини чути тріск, зі старої тріщини сиплеться каміння. Це видимий зв’язок із механічними роботами, не точний інженерний розрахунок."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "rockfall",
+            "fact": "Стара тріщина G після матеріальної підготовки осипається великими блоками: весь видимий перевірений прохід W↔P завалений, пил і дрібні камені ще падають. Жодного другого підтвердженого проходу. Не доведено незворотність унікальної опори C."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 15,
+            "fact": "Варек дістався C, побачив місце для пластини, але не виконав налаштування. Він ігнорує не відсутність знання, а реальне застереження про стан G, планує матеріальну підготовку наступного дня."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Варек відмовився спинити всю підготовку. З боку P біля G кличе єдину форму звичайним голосом підтримати похиле звичайне підпертя; Ореста вважає прив’язаним і безпечним для себе."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Власна поспішна матеріальна підготовка Варека втратила єдиний на цей момент перевірений прохід. Варек з пластиною на внутрішньому боці; не доведено ні загибелі, ні остаточного перекриття всіх можливостей. Живий тест відсутній."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "open",
+            "why": "Варек відкрив короб і підніс пластину над виїмкою, не поклав, не закріпив і не зробив живого тесту."
+          },
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "close",
+            "why": "Варек повернув пластину в захоплений короб і закрив; від геометричної схожості до роботи не перейшов."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE004",
+            "price": "Орест справді врятований. Група не повернула пластину й утратила перевірений гірський доступ до неї. Варек живий із річчю за останнім авторським кадром T16; немає остаточної стратегічної перемоги."
+          }
+        ],
+        "possible_crossing": null,
+        "local_outcome": "conditional_END11_Orest_rescued_known_source_access_lost"
+      },
+      "contract": "ST-C04",
+      "proof": {
+        "expedition_source_identified": {
+          "status": "candidate_scene_demonstrated",
+          "evidence": "Талемова справжня пластина захоплена T14; Орест особисто бачив фізичний огляд у C T15 і короб при Варекові перед обвалом T16. Рута/Сейра C не бачили."
+        },
+        "material_danger_demonstrated": {
+          "status": "candidate_scene_demonstrated",
+          "evidence": "Стара тріщина G T15, новий осип T16 і фактичний обвал у єдиному перевіреному проході; пил і каміння ще падають."
+        },
+        "no_feasible_both_rescue_and_preserve": {
+          "status": "candidate_scene_demonstrated",
+          "evidence": "Орест прив’язаний у W, форма й Варек з коробом уже по внутрішній бік. Рута й Сейра можуть реально звільнити Ореста, але не пройти засипану горловину цієї миті; іншого встановленого шляху немає."
+        },
+        "people_actually_rescued": {
+          "status": "candidate_scene_demonstrated",
+          "evidence": "Рута й Сейра звільнили звичайні пута Ореста у W і разом з Орисею фізично вивели його до LOC-01 T18. Орест побажав іти, не був перенесений магією."
+        },
+        "specific_source_or_access_lost": {
+          "status": "candidate_scene_demonstrated_for_current_expedition",
+          "evidence": "Справжній короб у Варека на внутрішньому боці P після обвалу; відома експедиції горловина W↔P повністю закрита. Не доведено знищення речі, C чи всіх майбутніх доступів."
+        },
+        "no_immediate_retrievable_route": {
+          "status": "candidate_scene_demonstrated",
+          "evidence": "Рута бачить завал видимого отвору з W; Орест свідчить, що пройшов саме G; іншого підтвердженого входу немає. Поточне повернення за предметом не здійсненне, майбутнє розчищення не визначене."
+        },
+        "party_safe": {
+          "status": "candidate_scene_demonstrated",
+          "evidence": "Чотири учасники реально у Рудній Брамі T18, Орест виснажений, але живий; фізична небезпека горловини лишилася позаду."
+        },
+        "unfinished_knowledge_bounded": {
+          "status": "candidate_scene_demonstrated",
+          "evidence": "Рута й Сейра бачили тільки W і обвал; Орест передає власний T15 огляд C і T16 короб, не підтверджує налаштування, унікальність чи долю Варека після обвалу."
+        }
+      }
+    }
+  ],
+  "route_manifest": [
+    {
+      "route": "ST-LX001",
+      "entry": "ST-JX005",
+      "origin_manifest_sha256": "3c57e199a8b163602704539c8a400f92daba780a190b4ed0530c066eab733d04",
+      "origin_state_sha256": "3a640a3fc2c9c911ec2c403a19a623b1c95c77ba570f8edbb85fab8ba0b780bb",
+      "node_path": [
+        "ST-L001"
+      ],
+      "edge_path": [
+        "ST-LE001"
+      ],
+      "day": 22,
+      "state": {
+        "entry": "ST-JX005",
+        "day": 22,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-05",
+          "CH-05": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-C",
+          "NPC-11": "ST-C",
+          "OP-WARDEN-01": "ST-C",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-01": 22,
+          "CH-05": 22,
+          "ST-PER-01": 15,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14,
+          "BG-PER-01": 22
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists"
+        },
+        "plate": {
+          "holder": "BG-PER-01",
+          "site": "LOC-05",
+          "verified": true,
+          "permission": "owner_custody_after_return",
+          "scope": "returned_to_legal_owner_physical_custody",
+          "last_proven_day": 22,
+          "zone": "LOC-05",
+          "box_holder": "BG-PER-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [
+            "CH-01",
+            "CH-05"
+          ],
+          "P": [
+            "CH-01",
+            "CH-05"
+          ],
+          "C": [
+            "CH-01",
+            "CH-05"
+          ]
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_not_magically_verified",
+        "throat": "G_inspected_passed_now_old_crack_not_collapsed",
+        "physical_door_P_C": "ordinary_stone_latch_opened_and_crossed",
+        "core": "empty_recess_no_core_placed",
+        "practice": "not_demonstrated",
+        "orest": "captive_C_author_reconfirmed_T14",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_abandoned_immediate_pursuit_no_plate",
+        "enemy_plate_awareness": "confirmed_seen_plate_chasing_Ruta",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Ruta_Seyra_dated_C_report_to_Talem"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Варек зупинився, побачивши ризик втратити короб над краєм; погроза не була виконана.",
+            "source": "власна дія і прямий контакт",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ANT-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Рута погрожує реально втратити потрібний предмет; форму лишено при Оресті, нового знання про маршрут групи немає.",
+            "source": "видима поведінка і слова Рути",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 15,
+            "site": "LOC-01",
+            "fact": "Дісталися Рудної Брами разом; відмовляюся йти далі, але можу підтвердити зовнішню зустріч.",
+            "source": "власний шлях і рішення",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Рута повернула довірену справжню пластину; за словами дослідниць, бачили C, але не перевірили живий режим.",
+            "source": "фізичне повернення та особиста розповідь",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Талем прийняв річ, не дав нового дозволу на винесення; Ореста після T14 C не бачили.",
+            "source": "безпосередня зустріч",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 14,
+            "topic": "material_danger",
+            "fact": "Край тераси і справжній ризик падіння короба показані; річ не впала, умисного пошкодження немає."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 14,
+            "fact": "Варек обрав не ризикувати єдиною відомою пластиною через силове захоплення біля краю; повернувся контролювати Ореста й переоцінити план."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_transfer",
+            "from": "CH-01",
+            "to": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "permission": "owner_custody_after_return",
+            "scope": "returned_to_legal_owner_physical_custody",
+            "why": "Закритий короб зі справжньою пластиною фактично передано власникові Талему; не нове право користування для групи."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "open",
+            "why": "Талем відкрив повернутий закритий короб, матеріально впізнав ту саму справжню пластину, не магічний тест."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "close",
+            "why": "Талем знову закрив короб, лишив при собі."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE001",
+            "price": "Пластину фізично повернуто власникові, троє героїнь вийшли. Рута ризикувала єдиною відомою річчю й утратила можливість негайного повернення до Ореста, а Талем не дає нового дозволу."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_late_source_with_owner",
+        "local_outcome": "entrusted_plate_return_completed_all_three_escaped"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-LX002",
+      "entry": "ST-JX005",
+      "origin_manifest_sha256": "3c57e199a8b163602704539c8a400f92daba780a190b4ed0530c066eab733d04",
+      "origin_state_sha256": "3a640a3fc2c9c911ec2c403a19a623b1c95c77ba570f8edbb85fab8ba0b780bb",
+      "node_path": [
+        "ST-L001"
+      ],
+      "edge_path": [
+        "ST-LE002"
+      ],
+      "day": 22,
+      "state": {
+        "entry": "ST-JX005",
+        "day": 22,
+        "focus": "CH-05",
+        "positions": {
+          "CH-01": "ST-W",
+          "CH-05": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-01": 14,
+          "CH-05": 22,
+          "ST-PER-01": 15,
+          "ANT-01": 14,
+          "NPC-11": 14,
+          "OP-WARDEN-01": 14,
+          "BG-PER-01": 22
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "detained_W_by_Varek_and_form",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists_guarded_W"
+        },
+        "plate": {
+          "holder": "BG-PER-01",
+          "site": "LOC-05",
+          "verified": true,
+          "permission": "owner_custody_after_return",
+          "scope": "returned_to_legal_owner_physical_custody",
+          "last_proven_day": 22,
+          "zone": "LOC-05",
+          "box_holder": "BG-PER-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [
+            "CH-01",
+            "CH-05"
+          ],
+          "P": [
+            "CH-01",
+            "CH-05"
+          ],
+          "C": [
+            "CH-01",
+            "CH-05"
+          ]
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_not_magically_verified",
+        "throat": "G_inspected_passed_now_old_crack_not_collapsed",
+        "physical_door_P_C": "ordinary_stone_latch_opened_and_crossed",
+        "core": "empty_recess_no_core_placed",
+        "practice": "not_demonstrated",
+        "orest": "captive_W_with_Ruta_author_T14",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_holds_Ruta_as_leverage_no_plate",
+        "enemy_plate_awareness": "confirmed_seen_plate_chasing_Ruta",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Seyra_dated_captivity_and_C_report_to_Talem"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "ANT-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Сейра фізично віддаляється з коробом; Рута лишилася і не погодилася працювати.",
+            "source": "власне спостереження",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Варек тримає Руту, вимагає повернення короба за можливість говорити про її вихід; не обіцяє звільнення Ореста.",
+            "source": "пряма розмова й видима подія",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 14,
+            "site": "ST-O",
+            "fact": "Сейра прийняла короб для вивезення; Варек бере мене як важіль, не отримав пластини.",
+            "source": "власна дія й контакт",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 14,
+            "site": "ST-C",
+            "fact": "Орест живий, зв’язаний, форма при ньому; короб залишився у Сейри за останнім прямим станом O.",
+            "source": "власна зустріч",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 15,
+            "site": "LOC-01",
+            "fact": "Вийшли із Сейрою й коробом; Руту востаннє бачили, як Варек вів у W T14.",
+            "source": "власний шлях та спостереження",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Сейра повернула річ із дозволеним аварійним зберіганням; за її прямим свідченням Руту повели у W T14, Орест останній раз бачений у C.",
+            "source": "повернення та датована розповідь",
+            "from_actor": "CH-05"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Талем прийняв короб, відмовляється від викупу обіцянкою Варека; теперішнього стану Рути й Ореста не знаємо.",
+            "source": "особиста зустріч",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 14,
+            "fact": "Варек свідомо утримав майстриню як важіль замість ризику втратити короб у погоні; живого налаштування не отримав."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_transfer",
+            "from": "CH-01",
+            "to": "CH-05",
+            "site": "ST-O",
+            "day": 14,
+            "permission": "safe_withdrawal_only",
+            "scope": "authorized_emergency_transport_no_ownership_transfer",
+            "why": "Талем T5 дозволив передати короб Сейрі тільки для безпечного вивезення; вона добровільно прийняла його на O."
+          },
+          {
+            "type": "plate_transfer",
+            "from": "CH-05",
+            "to": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "permission": "owner_custody_after_return",
+            "scope": "returned_to_legal_owner_physical_custody",
+            "why": "Закритий короб зі справжньою пластиною фактично передано власникові Талему; не нове право користування для групи."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "open",
+            "why": "Талем фізично впізнав повернуту пластину у коробі."
+          },
+          {
+            "type": "plate_view",
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "day": 22,
+            "action": "close",
+            "why": "Талем закрив короб і не передав його назад."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE002",
+            "price": "Предмет фізично повернувся до Талема через дозволене вивезення. Рута втратила свободу, Сейра мусить жити з рішенням залишити її, а Орест усе ще полонений."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_late_source_with_captive_Ruta",
+        "local_outcome": "entrusted_plate_return_completed_Ruta_and_Orest_captive"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-LX003",
+      "entry": "ST-JX008",
+      "origin_manifest_sha256": "e3d94f41f0d20fe571eeff8108fa4d7107fdd083d807bae6b025a3d71c342be1",
+      "origin_state_sha256": "cff6757b0cb2505e929fbdefa8f71e62f583aaf6a3ce9cea5c4c71135cf6acd6",
+      "node_path": [
+        "ST-L002"
+      ],
+      "edge_path": [
+        "ST-LE003"
+      ],
+      "day": 22,
+      "state": {
+        "entry": "ST-JX008",
+        "day": 22,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-05",
+          "CH-05": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-P",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-P",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-01": 22,
+          "CH-05": 22,
+          "ST-PER-01": 15,
+          "ANT-01": 16,
+          "NPC-11": 16,
+          "OP-WARDEN-01": 16,
+          "BG-PER-01": 22
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {},
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "bound_wrists_fastened_to_post_W"
+        },
+        "plate": {
+          "holder": "ANT-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "forcible_no_permission",
+          "scope": "enemy_physical_custody_no_ownership_transfer",
+          "last_proven_day": 16,
+          "zone": "ST-P",
+          "box_holder": "ANT-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [],
+          "G": [],
+          "P": [],
+          "C": []
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_author_T15_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_author_T15_not_magically_verified",
+        "throat": "G_known_passage_blocked_by_rockfall_T16_no_immediate_safe_crossing",
+        "physical_door_P_C": "ordinary_latch_discovered_opened_by_Varek_T15_author_only",
+        "core": "not_placed_or_verified",
+        "practice": "not_demonstrated",
+        "orest": "captive_W_fastened_author_T16_after_rockfall_fate_unknown_later",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_and_form_stand_P_side_Orest_W_unwatched_bound",
+        "enemy_plate_awareness": "physical_C_comparison_only_closed_box",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Talem_confirmed_T5_custody_and_heroines_T14_seizure_report_separate_sources"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 15,
+            "site": "ST-C",
+            "fact": "Бачив справжню річ, що її Варек підніс до заглиблення, але не вставив; друге гніздо порожнє. Я не погоджуюся налаштовувати.",
+            "source": "прямий огляд і власне рішення",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Рута повідомила: Варек захопив короб на O T14 під примусом щодо Сейри; група не знає теперішнього місця предмета чи Ореста.",
+            "source": "особиста датована розповідь",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 22,
+            "site": "LOC-05",
+            "fact": "Талем підтвердив обмежене доручення, готовий засвідчити фізичну передачу T5; іншої пластини не надав і не знає стану Брами.",
+            "source": "особиста зустріч",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "hazard",
+            "fact": "Орест бачить стару тріщину G, на камені свіжий пил від проходу. Він попереджає Варека, що не може підтвердити безпеку горловини; цього героїні не бачили."
+          },
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "door",
+            "fact": "Варек оглядає дальній кам’яний шов на P, знаходить видиму звичайну засувку і власноруч відсуває її; нова подія, не успадкована від JX005/006."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "hazard",
+            "fact": "На P Варек зрушує важку стару раму, прагнучи побачити її посадкову поверхню; з горловини чути тріск, зі старої тріщини сиплеться каміння. Це видимий зв’язок із механічними роботами, не точний інженерний розрахунок."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "rockfall",
+            "fact": "Стара тріщина G після матеріальної підготовки осипається великими блоками: весь видимий перевірений прохід W↔P завалений, пил і дрібні камені ще падають. Жодного другого підтвердженого проходу. Не доведено незворотність унікальної опори C."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 15,
+            "fact": "Варек дістався C, побачив місце для пластини, але не виконав налаштування. Він ігнорує не відсутність знання, а реальне застереження про стан G, планує матеріальну підготовку наступного дня."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Варек відмовився спинити всю підготовку. З боку P біля G кличе єдину форму звичайним голосом підтримати похиле звичайне підпертя; Ореста вважає прив’язаним і безпечним для себе."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Власна поспішна матеріальна підготовка Варека втратила єдиний на цей момент перевірений прохід. Варек з пластиною на внутрішньому боці; не доведено ні загибелі, ні остаточного перекриття всіх можливостей. Живий тест відсутній."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "open",
+            "why": "Варек відкрив короб і підніс пластину над виїмкою, не поклав, не закріпив і не зробив живого тесту."
+          },
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "close",
+            "why": "Варек повернув пластину в захоплений короб і закрив; від геометричної схожості до роботи не перейшов."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE003",
+            "price": "Рута чесно повідомила власникові про втрату, але пішла від гори. Орест живий, прив’язаний на зовнішньому боці обвалу T16; до T22 його доля невідома. Варек із річчю відрізаний від нього лише поточним завалом."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_late_source_after_seizure",
+        "local_outcome": "loss_reported_to_owner_Orest_unrescued"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-LX004",
+      "entry": "ST-JX008",
+      "origin_manifest_sha256": "e3d94f41f0d20fe571eeff8108fa4d7107fdd083d807bae6b025a3d71c342be1",
+      "origin_state_sha256": "cff6757b0cb2505e929fbdefa8f71e62f583aaf6a3ce9cea5c4c71135cf6acd6",
+      "node_path": [
+        "ST-L002"
+      ],
+      "edge_path": [
+        "ST-LE004"
+      ],
+      "day": 18,
+      "state": {
+        "entry": "ST-JX008",
+        "day": 18,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "LOC-01",
+          "CH-05": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-P",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-P"
+        },
+        "positionDays": {
+          "CH-01": 18,
+          "CH-05": 18,
+          "ST-PER-01": 18,
+          "ANT-01": 16,
+          "NPC-11": 18,
+          "OP-WARDEN-01": 16
+        },
+        "prior_last_seen": {
+          "BG-PER-01": {
+            "site": "LOC-05",
+            "day": 5,
+            "source": "успадкована фізична передача Талем→Рута T5 у LOC-05"
+          }
+        },
+        "condition": {
+          "NPC-11": "exhausted_sore_wrists_can_walk_with_support"
+        },
+        "restraint": {
+          "CH-01": "free",
+          "CH-05": "free",
+          "ST-PER-01": "free",
+          "NPC-11": "free_wrists_and_post_in_W"
+        },
+        "plate": {
+          "holder": "ANT-01",
+          "site": "LOC-09",
+          "verified": true,
+          "permission": "forcible_no_permission",
+          "scope": "enemy_physical_custody_no_ownership_transfer",
+          "last_proven_day": 16,
+          "zone": "ST-P",
+          "box_holder": "ANT-01",
+          "placement": "closed_box_in_custody",
+          "legal_owner": "BG-PER-01"
+        },
+        "access": {
+          "W": [
+            "CH-01",
+            "CH-05"
+          ],
+          "G": [],
+          "P": [],
+          "C": []
+        },
+        "gate": "not_opened",
+        "inner_anchor": "candidate_visible_common_base_author_T15_not_proven_unique",
+        "outer_anchor": "candidate_visible_frame_P_author_T15_not_magically_verified",
+        "throat": "G_known_passage_blocked_by_rockfall_T16_no_immediate_safe_crossing",
+        "physical_door_P_C": "ordinary_latch_discovered_opened_by_Varek_T15_author_only",
+        "core": "not_placed_or_verified",
+        "practice": "not_demonstrated",
+        "orest": "rescued_safe_LOC01_T18",
+        "kit_inherited": "archive_copy_and_basic_probe",
+        "alert": "Varek_and_form_stand_P_side_Orest_W_unwatched_bound",
+        "enemy_plate_awareness": "physical_C_comparison_only_closed_box",
+        "resources": {
+          "archive_copy": "with_expedition_kit_no_new_transfer",
+          "probe": "with_expedition_kit_no_new_transfer",
+          "report": "Seyra_bounded_T15_Orest_and_T16_W_report_T18"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 15,
+            "site": "ST-C",
+            "fact": "Бачив справжню річ, що її Варек підніс до заглиблення, але не вставив; друге гніздо порожнє. Я не погоджуюся налаштовувати.",
+            "source": "прямий огляд і власне рішення",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 16,
+            "site": "ST-O",
+            "fact": "З порога видно, як форма відходить від W у глибину; чую голос Варека й тріск, не бачу P/C.",
+            "source": "пряме зовнішнє спостереження",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 16,
+            "site": "ST-O",
+            "fact": "Форма покинула видимий поріг, у W видно прив’язаного живого чоловіка, він відповідає, хоче вийти.",
+            "source": "власні очі і голос через поріг",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Орест живий, прив’язаний; каже, що Варек взяв короб до P, стара тріщина небезпечна, бажає йти.",
+            "source": "пряма розмова і фізичне спостереження",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Орест просить допомогти вийти; не погоджувався на живу магічну дію.",
+            "source": "пряма розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Видимий хід G закрито великим осипом, каміння ще падає; не можу пройти за коробом. Не бачу Варека на іншому боці.",
+            "source": "пряме спостереження із W",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 16,
+            "site": "ST-W",
+            "fact": "Видимий прохід засипаний; Орест може йти, іншої дороги не встановлено.",
+            "source": "власний огляд і розмова",
+            "from_actor": null
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 16,
+            "site": "ST-O",
+            "fact": "Орест вийшов живий із Рутою і Сейрою; вони кажуть, що G засипано. Я можу вести їх від гори.",
+            "source": "власний огляд і особистий переказ",
+            "from_actor": "CH-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-01",
+            "day": 18,
+            "site": "LOC-01",
+            "fact": "Орест особисто бачив C T15: пластина піднесена, не встановлена, друге гніздо порожнє; короб Варек поніс у P T16. Не знає долі Варека після завалу.",
+            "source": "особистий датований переказ Ореста",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-05",
+            "day": 18,
+            "site": "LOC-01",
+            "fact": "Орест підтвердив T15 матеріальний огляд, але не живе налаштування; не знає іншого доступу і долі Варека після T16.",
+            "source": "особистий датований переказ Ореста",
+            "from_actor": "NPC-11"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "hazard",
+            "fact": "Орест бачить стару тріщину G, на камені свіжий пил від проходу. Він попереджає Варека, що не може підтвердити безпеку горловини; цього героїні не бачили."
+          },
+          {
+            "type": "evidence",
+            "day": 15,
+            "topic": "door",
+            "fact": "Варек оглядає дальній кам’яний шов на P, знаходить видиму звичайну засувку і власноруч відсуває її; нова подія, не успадкована від JX005/006."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "hazard",
+            "fact": "На P Варек зрушує важку стару раму, прагнучи побачити її посадкову поверхню; з горловини чути тріск, зі старої тріщини сиплеться каміння. Це видимий зв’язок із механічними роботами, не точний інженерний розрахунок."
+          },
+          {
+            "type": "evidence",
+            "day": 16,
+            "topic": "rockfall",
+            "fact": "Стара тріщина G після матеріальної підготовки осипається великими блоками: весь видимий перевірений прохід W↔P завалений, пил і дрібні камені ще падають. Жодного другого підтвердженого проходу. Не доведено незворотність унікальної опори C."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 15,
+            "fact": "Варек дістався C, побачив місце для пластини, але не виконав налаштування. Він ігнорує не відсутність знання, а реальне застереження про стан G, планує матеріальну підготовку наступного дня."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Варек відмовився спинити всю підготовку. З боку P біля G кличе єдину форму звичайним голосом підтримати похиле звичайне підпертя; Ореста вважає прив’язаним і безпечним для себе."
+          },
+          {
+            "type": "enemy",
+            "day": 16,
+            "fact": "Власна поспішна матеріальна підготовка Варека втратила єдиний на цей момент перевірений прохід. Варек з пластиною на внутрішньому боці; не доведено ні загибелі, ні остаточного перекриття всіх можливостей. Живий тест відсутній."
+          }
+        ],
+        "plate_custody_events": [
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "open",
+            "why": "Варек відкрив короб і підніс пластину над виїмкою, не поклав, не закріпив і не зробив живого тесту."
+          },
+          {
+            "type": "plate_view",
+            "actor": "ANT-01",
+            "site": "ST-C",
+            "day": 15,
+            "action": "close",
+            "why": "Варек повернув пластину в захоплений короб і закрив; від геометричної схожості до роботи не перейшов."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-LE004",
+            "price": "Орест справді врятований. Група не повернула пластину й утратила перевірений гірський доступ до неї. Варек живий із річчю за останнім авторським кадром T16; немає остаточної стратегічної перемоги."
+          }
+        ],
+        "possible_crossing": null,
+        "local_outcome": "conditional_END11_Orest_rescued_known_source_access_lost"
+      },
+      "terminal": false,
+      "candidate_ending": "END-11"
+    }
+  ],
+  "stats": {
+    "entries": 2,
+    "nodes": 2,
+    "edges": 4,
+    "exits": 4,
+    "open_interfaces": 3,
+    "conditional_local": 1,
+    "activated_endings": 0,
+    "activated_crossings": 0,
+    "canon_facts": 61
+  }
+}
