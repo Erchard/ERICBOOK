@@ -1,0 +1,2655 @@
+{
+  "version": "1.0",
+  "stage": "8.4а.2б.5г.1",
+  "status": "candidate_macrograph_not_terminal",
+  "family": "FAM-03",
+  "sources": [
+    "03_Граф/Підграф підземних Сходів I.json",
+    "03_Граф/Реєстр ранніх кульмінацій.json",
+    "03_Граф/Передумови Сходів.json",
+    "03_Граф/Передумови макрографа.json",
+    "03_Граф/Підграф боротьби за пластину.json",
+    "01_Канон/Карта локацій.md",
+    "02_Драматургія/Нова модель подій.json"
+  ],
+  "rules": [
+    "Два точні upstream-виходи; ST-BX008/ST-EX010 окремо у .5г.2. Повні source_exit та хеші аудиту не змінювати. Позиції — останні підтверджені зрізи, не теперішнє всезнання.",
+    "Звільнений Орест сам вирішує, чи залишитися в безпеці, чи бути свідком, чи повернутися в полон. Звільнення від пут, перетин порога, досягнення безпеки та стратегічна перемога — різні дії.",
+    "Джерело X-06 — спостереження про відмову підтвердити незрозумілу насічку/опору, а не доведена схема. Два різні фізичні контакти з Талемом; без нового доступу до пластини, компетентності чи нового магічного знання. Побутовий ескіз не контрвзор.",
+    "LX та FAM-01 не імпортувати. Одна встановлена форма. Варек зберігає інструменти, цінує живого фахівця; не бачить переказів у поселеннях. Добровільне рішення Ореста повернутися не означає добровільність полону або запуску.",
+    "ST-PER-03 — кандидатний неназваний місцевий вартовий Кленового Броду, введений лише фактичним контактом у MX003. Не імпортувати стан інших гілок; готовий супровід не готовий напад. X-02 ще потребує актуального місця полоненого й здійсненного плану визволення.",
+    "Не створювати END-11 без втрати конкретного доведеного джерела; не вводити END-09 без усіх компонентів. Усі 4 виходи нетермінальні, без активних перетинів і без читацького обліку."
+  ],
+  "contract_review": [
+    {
+      "entry": "ST-BX001",
+      "review": "Два реально досягнуті джерельні контакти для X-06; різний стан свідка й тип доступного доказу. В обох немає ST-C02 або підстави END-09."
+    },
+    {
+      "entry": "ST-BX007",
+      "review": "MX003: Орест реально в безпеці, отримав одного супровідника; Терен останній T6 W. MX004: Терен реально в безпеці, Орест свідомо повернувся й знову утримується W T5. X-02 потребує окремого здійсненного плану; ST-C04 відсутня."
+    }
+  ],
+  "frontier_balance": {
+    "open_before": 68,
+    "original_open_developed": 2,
+    "original_open_remaining": 51,
+    "prior_new_open": 15,
+    "new_open": 4,
+    "open_frontier": 70,
+    "prior_conditional_local": 2,
+    "new_conditional_local": 0,
+    "conditional_local_total": 2
+  },
+  "entities": [
+    {
+      "id": "ST-PER-03",
+      "role": "місцевий вартовий у Кленовому Броді",
+      "status": "branch_local_candidate_not_canon",
+      "scope": [
+        "ST-MX003"
+      ],
+      "limit": "супровід до Рудної Брами; не обіцяв бій і не знає внутрішніх зон"
+    }
+  ],
+  "entries": [
+    {
+      "id": "ST-BX001",
+      "start": "ST-M001",
+      "source_file": "03_Граф/Підграф підземних Сходів I.json",
+      "source_exit": {
+        "id": "ST-BX001",
+        "entry": "ST-AX001",
+        "day": 5,
+        "title": "Розв'язати Ореста й вийти разом",
+        "price": "Орест врятований, але загроза не усунена. Варек знає, що полоненого вивели; Терен не має карти глибини і не може вважати втечу перемогою над Брамою.",
+        "focus": "CH-02",
+        "kind": "interface",
+        "ending": null,
+        "status": "pending_deep_continuation",
+        "terminal": false,
+        "state": {
+          "day": 5,
+          "positions": {
+            "CH-02": "LOC-01",
+            "ST-PER-01": "LOC-01",
+            "ANT-01": "ST-W",
+            "NPC-11": "LOC-01",
+            "OP-WARDEN-01": "ST-W"
+          },
+          "condition": {
+            "NPC-11": "exhausted_walks_with_support"
+          },
+          "offstage_last_seen": {},
+          "focus": "CH-02",
+          "plate": {
+            "holder": "unverified",
+            "site": "unverified",
+            "verified": false,
+            "permission": "none",
+            "scope": "unverified"
+          },
+          "kit": "ordinary_road_kit",
+          "known_orest_inherited": {
+            "day": 4,
+            "kind": "direct_identified_observation"
+          },
+          "source_knowledge_inherited": [
+            "власне свідчення T0; MSG-02 лише відправлено",
+            "Орися показала безпечну стежку від Рудної Брами",
+            "особисто бачили Ореста живим T4, форма зайшла W; доступ усередину невідомий"
+          ],
+          "knowledge_events": [
+            {
+              "observer": "CH-02",
+              "day": 4,
+              "fact": "Орест живий, фізично прив'язаний у W; Варек і єдина встановлена форма пішли через вузьку горловину."
+            },
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "fact": "Орест фізично звільнений і разом із Тереном та Орисею у Рудній Брамі; Варека востаннє бачили на O під час переслідування, про його наступне повернення до W герої не знають."
+            }
+          ],
+          "author_unknown": {
+            "isara": "not_established_after_T0",
+            "master_workers": "not_established_after_T0",
+            "other_forms": "not_established_after_T0"
+          },
+          "gate": "not_opened",
+          "inner_anchor": "unverified",
+          "practice": "not_demonstrated",
+          "C_access": "not_established",
+          "source": "not_found",
+          "outer_anchor": "unverified",
+          "throat": "unverified",
+          "orest": "free_with_party",
+          "teren": "free_if_present",
+          "ruta": "free_if_present",
+          "seyra": "free_if_present",
+          "guide": "LOC01_with_party",
+          "arms": "inherited_not_specified",
+          "alert": "recognizes_rescue_and_group",
+          "access": {
+            "W": "entered_then_left",
+            "G": "visible_threshold_only",
+            "P": "unverified"
+          },
+          "last_seen_positions": {},
+          "next": "liberated_expert_reassessment",
+          "orest_observations": [
+            {
+              "observer": "CH-02",
+              "day": 4,
+              "kind": "inherited_direct_identified_observation"
+            },
+            {
+              "observer": "CH-02",
+              "day": 4,
+              "kind": "direct_live_captive"
+            },
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "kind": "direct_rescued_safe_LOC01"
+            }
+          ]
+        },
+        "next": "8.4а.2б.5",
+        "reader_instruction": "Однозначна адреса після побудови наступного підграфа; не перевірка предметів читачем."
+      },
+      "source_manifest_sha256": "4405cca07c9d99eb359ec10f8ebdb20a4892ace177cb821ba43f2215b6bc9fd2",
+      "audit_state_sha256": "b2afa20becf357a578f328b68fff7a3ee2f35e8c74661a7214ded95a64793e85",
+      "initial_state": {
+        "entry": "ST-BX001",
+        "day": 5,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "condition": {
+          "NPC-11": "exhausted_walks_with_support"
+        },
+        "restraint": {
+          "CH-02": "free",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "entered_then_left",
+          "G": "visible_threshold_only",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_with_party",
+        "teren": "free_if_present",
+        "guide": "LOC01_with_party",
+        "alert": "recognizes_rescue_and_group",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": "none_new",
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    },
+    {
+      "id": "ST-BX007",
+      "start": "ST-M002",
+      "source_file": "03_Граф/Підграф підземних Сходів I.json",
+      "source_exit": {
+        "id": "ST-BX007",
+        "entry": "ST-AX002",
+        "day": 5,
+        "title": "Стати між формою й Орестом, дати другові вийти",
+        "price": "Орест вийшов з W, Терен затриманий і травмований. Це не завершений порятунок до безпеки; Орися за добу дороги і не має миттєвої звістки.",
+        "focus": "CH-02",
+        "kind": "interface",
+        "ending": null,
+        "status": "pending_deep_continuation",
+        "terminal": false,
+        "state": {
+          "day": 5,
+          "positions": {
+            "CH-02": "ST-W",
+            "ST-PER-01": "LOC-01",
+            "ANT-01": "ST-W",
+            "NPC-11": "ST-O",
+            "OP-WARDEN-01": "ST-W"
+          },
+          "condition": {
+            "CH-02": "rib_contusion"
+          },
+          "offstage_last_seen": {},
+          "focus": "CH-02",
+          "plate": {
+            "holder": "unverified",
+            "site": "unverified",
+            "verified": false,
+            "permission": "none",
+            "scope": "unverified"
+          },
+          "kit": "ordinary_road_kit",
+          "known_orest_inherited": {
+            "day": 4,
+            "kind": "direct_identified_observation"
+          },
+          "source_knowledge_inherited": [
+            "власне свідчення T0; MSG-02 лише відправлено",
+            "Орися показала безпечну стежку від Рудної Брами",
+            "Орест живий T4, Варек просить розпізнати місцеву опору; відповідь не почута"
+          ],
+          "knowledge_events": [
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "fact": "Ореста фізично звільнено від прив'язі, але форма займає поріг W; Варек пішов G і може повернутись."
+            },
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "fact": "Орест своїми ногами вийшов у O; далі невідомо. Терен лишився під контролем Варека у W."
+            }
+          ],
+          "author_unknown": {
+            "isara": "not_established_after_T0",
+            "master_workers": "not_established_after_T0",
+            "other_forms": "not_established_after_T0"
+          },
+          "gate": "not_opened",
+          "inner_anchor": "unverified",
+          "practice": "not_demonstrated",
+          "C_access": "not_established",
+          "source": "not_found",
+          "outer_anchor": "unverified",
+          "throat": "unverified",
+          "orest": "free_in_O_not_yet_safe",
+          "teren": "detained_bruised",
+          "ruta": "free_if_present",
+          "seyra": "free_if_present",
+          "guide": "LOC-01",
+          "arms": "inherited_not_specified",
+          "alert": "detains_Teren_orest_outside",
+          "access": {
+            "W": "detained",
+            "G": "unverified",
+            "P": "unverified"
+          },
+          "last_seen_positions": {},
+          "next": "split_rescue_focus_choice",
+          "orest_observations": [
+            {
+              "observer": "CH-02",
+              "day": 4,
+              "kind": "inherited_direct_identified_observation"
+            },
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "kind": "direct_live_unbound_but_blocked"
+            },
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "kind": "direct_exit_to_O_fate_beyond_unknown"
+            }
+          ]
+        },
+        "next": "8.4а.2б.5",
+        "reader_instruction": "Однозначна адреса після побудови наступного підграфа; не перевірка предметів читачем."
+      },
+      "source_manifest_sha256": "d79e2b64bdea26434e32959ad0d5b9e733313a196cf04da66e54f386f4e327b3",
+      "audit_state_sha256": "83500fc0a7657ba519af983dfbc60719452cc761a6eef7e68c63beb88a911ed9",
+      "initial_state": {
+        "entry": "ST-BX007",
+        "day": 5,
+        "focus": "NPC-11",
+        "positions": {
+          "CH-02": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-O",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "condition": {
+          "CH-02": "rib_contusion",
+          "NPC-11": "exhausted_can_walk_source_ST-B008"
+        },
+        "restraint": {
+          "CH-02": "detained_under_guard_not_bound_confirmed",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_in_O_not_yet_safe",
+        "teren": "detained_bruised",
+        "guide": "LOC-01",
+        "alert": "detains_Teren_orest_outside",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": "none_new",
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ST-M001",
+      "entry": "ST-BX001",
+      "day": 5,
+      "focus": "CH-02",
+      "title": "Той, кого вже врятували",
+      "kind": "decision",
+      "scene": "У Рудній Брамі T5 Орест не може розтиснути пальці після втечі. Орися надає місце біля вогню у власному житлі, де вони перепочинуть; не обіцяє охороняти від Варека. Терен хоче негайно повернутися до Сходів, але Орест нагадує, як колись захистив Терена перед тими, хто звинувачував його за відступ від наказу: тоді він говорив про наслідки вчинку, а не про готовність гинути. Він згоден пояснити, чого домагався Варек від нього, але не торкатися опори сьогодні. Орест мусить вирішити, чи довірити другу власне свідчення й лишитися під дахом, чи після відпочинку піти разом до майстрів Олвіра, щоб самому відповісти за слова. Терен не має права вирішити це замість нього. Обидва шляхи потребують часу; Варек залишився живим.",
+      "state": {
+        "entry": "ST-BX001",
+        "day": 5,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "condition": {
+          "NPC-11": "exhausted_walks_with_support"
+        },
+        "restraint": {
+          "CH-02": "free",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "entered_then_left",
+          "G": "visible_threshold_only",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_with_party",
+        "teren": "free_if_present",
+        "guide": "LOC01_with_party",
+        "alert": "recognizes_rescue_and_group",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": "none_new",
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    },
+    {
+      "id": "ST-M002",
+      "entry": "ST-BX007",
+      "day": 5,
+      "focus": "NPC-11",
+      "title": "За спиною лишився друг",
+      "kind": "decision",
+      "scene": "Того ж T5, але в іншій історії, Орест стоїть на O поза порогом W, спершись на холодний камінь. Терен лишився в кімнаті, де його притиснула форма. Орест бачив його в останню мить перед виходом, не знає ступеня травми й не бачить подальших дій Варека. Єдина видима стежка веде до Рудної Брами: Орест пам’ятає напрям дороги, якою його привели в гори, і може шукати допомоги; Орест пам’ятає, що Терен пожертвував своїм шансом на втечу. З W долинає голос Варека, який кличе його назад: полоненого Терена відпустить, якщо віхар повернеться. Це лише слова ворога. Орест знає, що Варек потребує його живої компетентності: він може вийти на дорогу шукати підмоги або сам запропонувати обмін, не погоджуючись допомагати з Брамою.",
+      "state": {
+        "entry": "ST-BX007",
+        "day": 5,
+        "focus": "NPC-11",
+        "positions": {
+          "CH-02": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-O",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "condition": {
+          "CH-02": "rib_contusion",
+          "NPC-11": "exhausted_can_walk_source_ST-B008"
+        },
+        "restraint": {
+          "CH-02": "detained_under_guard_not_bound_confirmed",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_in_O_not_yet_safe",
+        "teren": "detained_bruised",
+        "guide": "LOC-01",
+        "alert": "detains_Teren_orest_outside",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": "none_new",
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [],
+        "evidence": [],
+        "enemy_progress": [],
+        "choices": [],
+        "possible_crossing": null,
+        "local_outcome": null
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "ST-ME001",
+      "entry": "ST-BX001",
+      "from": "ST-M001",
+      "to": "ST-MX001",
+      "day": 14,
+      "focus": "CH-02",
+      "label": "Поважати відмову Ореста і вирушити з його свідченням",
+      "action": "Орест тремтить, коли Терен знову вимовляє назву Сходів. На T6 він показує старому другу грубий ескіз видимої насічки: Варек хотів підтвердження, якого не отримав. Орест не видає пам’ять за діючу схему. Він не обіцяє більше повертатися в гори і сам передає ескіз Теренові, коли той погоджується не везти його до Сходів. Орися погоджується дати дах і воду, не давати бойових обіцянок. На T7 Терен розлучається з ними й іде відомим трактом: Кленів T8, Стара Віха T10, наступна переправа T12, Олвір T14. Серед майстрів дізнається, до кого звернутися за історією контрвзору. У дворі Талем особисто приймає його та бачить ескіз. Терен пояснює межу переказу і не приховує, що Ореста залишив у Рудній Брамі. Талем визнає потребу звірити з джерелом, але не видає жодної речі. Орест останній підтверджений при прощанні T7; Варек окремо підтверджений W T6, його рішення невідоме Теренові.",
+      "events": [
+        {
+          "type": "frame",
+          "day": 6,
+          "site": "ST-W",
+          "actors": [
+            "ANT-01",
+            "OP-WARDEN-01"
+          ],
+          "why": "Варек і єдина встановлена форма на світанку у W біля покинутої прив’язі та речей."
+        },
+        {
+          "type": "enemy",
+          "day": 6,
+          "fact": "Варек повертається до питання насічки, але лишився без того, хто відмовився її підтверджувати. Він зберігає знаряддя й осердя, наказує формі лишитися на порозі W; не кидає все заради сліпого пошуку в горах."
+        },
+        {
+          "type": "change",
+          "path": "alert",
+          "value": "Varek_guards_worksite_no_expert_T6",
+          "why": "Варек не вважає Ореста підконтрольним і зберігає робоче місце; пізніший стан невідомий."
+        },
+        {
+          "type": "frame",
+          "day": 6,
+          "site": "LOC-01",
+          "actors": [
+            "NPC-11",
+            "CH-02",
+            "ST-PER-01"
+          ],
+          "why": "Після нічного перепочинку у житлі Орисі троє фізично разом; Орест ще слабкий."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 6,
+          "site": "LOC-01",
+          "fact": "Орест пояснив відмову підтвердити незрозумілу насічку: Варек шукав опору за горловиною, готовності Орест не засвідчив. Це не його повна схема.",
+          "source": "особиста розмова зі звільненим свідком",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "evidence",
+          "day": 6,
+          "topic": "limited_source",
+          "fact": "Орест відтворює на клаптику паперу, який дала Орися, лише видиму насічку зі своєї пам’яті; власноруч додає, що не перевірив відповіді. Не перевірена копія і не справжня пластина."
+        },
+        {
+          "type": "change",
+          "path": "resources.witness_sketch",
+          "value": {
+            "holder": "NPC-11",
+            "kind": "partial_memory_mark_not_working_plate",
+            "day": 6,
+            "origin": "Orest_remembered_mark_in_W"
+          },
+          "why": "Орест матеріально робить обмежений ескіз; Орися дала звичайний папір, не архівний документ."
+        },
+        {
+          "type": "change",
+          "path": "condition.NPC-11",
+          "value": "still_exhausted_after_one_night",
+          "why": "Один нічний відпочинок не відновлює сили; Орися бачить, що він потребує турботи."
+        },
+        {
+          "type": "frame",
+          "day": 7,
+          "site": "LOC-01",
+          "actors": [
+            "NPC-11",
+            "CH-02",
+            "ST-PER-01"
+          ],
+          "why": "На T7 Орест фізично при Орисі, яка погодилася на прихисток; Терен прощається."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 7,
+          "site": "LOC-01",
+          "fact": "Орест просить не тягти його у нову експедицію. Дозволяє переказ свідчення й передачу ескізу лише як непевної ознаки.",
+          "source": "пряма добровільна розмова",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-01",
+          "day": 7,
+          "site": "LOC-01",
+          "fact": "Орест свідомо лишається під моїм дахом; я допоможу з відпочинком, але не обіцяю охорони від Варека.",
+          "source": "власна згода і розмова",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "evidence",
+          "day": 7,
+          "topic": "sketch_transfer",
+          "fact": "Орест фізично дає Теренові клаптик з ескізом; інших частин знань або пластини не передає."
+        },
+        {
+          "type": "change",
+          "path": "resources.witness_sketch",
+          "value": {
+            "holder": "CH-02",
+            "kind": "partial_memory_mark_not_working_plate",
+            "day": 7,
+            "origin": "Orest_remembered_mark_in_W"
+          },
+          "why": "Фізична передача ескізу Орест→Терен у LOC-01 T7."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "safe_LOC01_last_T7_declined_expedition",
+          "why": "Орест добровільно відмовився від наступної експедиції, в останньому кадрі має дах і воду."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02"
+          ],
+          "from": "LOC-01",
+          "to": "LOC-02",
+          "depart": 7,
+          "arrive": 8,
+          "why": "Терен пішки проходить відомий гірський тракт після прощання."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02"
+          ],
+          "from": "LOC-02",
+          "to": "LOC-03",
+          "depart": 8,
+          "arrive": 10,
+          "why": "Терен проходить передгірний тракт до Старої Віхи."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02"
+          ],
+          "from": "LOC-03",
+          "to": "LOC-04",
+          "depart": 10,
+          "arrive": 12,
+          "why": "Терен йде через берегові дороги до наступної переправи."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02"
+          ],
+          "from": "LOC-04",
+          "to": "LOC-05",
+          "depart": 12,
+          "arrive": 14,
+          "why": "Терен фізично доходить до Олвіра, питає про майстра контрвзору."
+        },
+        {
+          "type": "appear",
+          "actor": "BG-PER-01",
+          "day": 14,
+          "site": "LOC-05",
+          "why": "Майстри вказують Теренові на двір Талема, той знаходить його живим і готовим вислухати."
+        },
+        {
+          "type": "knowledge",
+          "observer": "BG-PER-01",
+          "day": 14,
+          "site": "LOC-05",
+          "fact": "Терен переказав Орестові слова T6 і фізично показав неповний ескіз у власних руках; сам не свідок готовності опори.",
+          "source": "опосередкована розповідь і видимий ескіз",
+          "from_actor": "CH-02"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 14,
+          "site": "LOC-05",
+          "fact": "Талем бачив ескіз і вважає за потрібне звірити ознаку; не видав пластини і не підтвердив режиму.",
+          "source": "пряма зустріч з Талемом",
+          "from_actor": "BG-PER-01"
+        },
+        {
+          "type": "change",
+          "path": "resources.report",
+          "value": "indirect_Orest_T6_testimony_and_sketch_presented_Talem_T14",
+          "why": "Терен реально показав ескіз і передав межі знання, ескіз лишив у себе."
+        },
+        {
+          "type": "change",
+          "path": "possible_crossing",
+          "value": "X-06_candidate_indirect_witness_and_physical_sketch",
+          "why": "Досягнуто релевантного джерельного контакту без завершеного перетину."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "safe_rescued_expert_chose_rest_dated_report_delivered",
+          "why": "Порятунок уже доведено на BX001; тут завершено незалежне рішення і фізичну доставку свідчення."
+        }
+      ],
+      "price": "Орест сам обрав прихисток, а Терен мусить відповідати за чужі слова без самого свідка. У разі сумніву шлях назад коштуватиме часу.",
+      "terminal": false
+    },
+    {
+      "id": "ST-ME002",
+      "entry": "ST-BX001",
+      "from": "ST-M001",
+      "to": "ST-MX002",
+      "day": 16,
+      "focus": "CH-02",
+      "label": "Почекати на Ореста й вислухати джерело разом",
+      "action": "Орест не хоче, щоб Терен знову сам платив за його рішення. На T6 створює той самий обмежений ескіз, але лишає його при собі. Він погоджується лише на шлях до Олвіра й розмову; не на повернення до Сходів, не на налаштування. Терен лишається ще до T7, Орися допомагає з відпочинком і проводжає до початку дороги. Вони рухаються повільно: через слабкість Ореста дві доби до Кленова T9, далі до Старої Віхи T11, наступної переправи T13, до Олвіра T16 з додатковим перепочинком. Терен вчиться йти темпом друга, а не підганяти його. У майстерні Талем на T16 бачить Ореста особисто та його ескіз; Орест уточнює, що за горловиною шукав Варек і що він не підтверджував насічку. Талем пропонує звірити ознаку, не видає пластину й не називає її придатною. Орест лишається слабшим після дороги, але говорить за себе.",
+      "events": [
+        {
+          "type": "frame",
+          "day": 6,
+          "site": "ST-W",
+          "actors": [
+            "ANT-01",
+            "OP-WARDEN-01"
+          ],
+          "why": "Варек і єдина встановлена форма на світанку у W біля покинутої прив’язі та речей."
+        },
+        {
+          "type": "enemy",
+          "day": 6,
+          "fact": "Варек повертається до питання насічки, але лишився без того, хто відмовився її підтверджувати. Він зберігає знаряддя й осердя, наказує формі лишитися на порозі W; не кидає все заради сліпого пошуку в горах."
+        },
+        {
+          "type": "change",
+          "path": "alert",
+          "value": "Varek_guards_worksite_no_expert_T6",
+          "why": "Варек не вважає Ореста підконтрольним і зберігає робоче місце; пізніший стан невідомий."
+        },
+        {
+          "type": "frame",
+          "day": 6,
+          "site": "LOC-01",
+          "actors": [
+            "NPC-11",
+            "CH-02",
+            "ST-PER-01"
+          ],
+          "why": "Після нічного перепочинку у житлі Орисі троє фізично разом; Орест ще слабкий."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 6,
+          "site": "LOC-01",
+          "fact": "Орест пояснив відмову підтвердити незрозумілу насічку: Варек шукав опору за горловиною, готовності Орест не засвідчив. Це не його повна схема.",
+          "source": "особиста розмова зі звільненим свідком",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "evidence",
+          "day": 6,
+          "topic": "limited_source",
+          "fact": "Орест відтворює на клаптику паперу, який дала Орися, лише видиму насічку зі своєї пам’яті; власноруч додає, що не перевірив відповіді. Не перевірена копія і не справжня пластина."
+        },
+        {
+          "type": "change",
+          "path": "resources.witness_sketch",
+          "value": {
+            "holder": "NPC-11",
+            "kind": "partial_memory_mark_not_working_plate",
+            "day": 6,
+            "origin": "Orest_remembered_mark_in_W"
+          },
+          "why": "Орест матеріально робить обмежений ескіз; Орися дала звичайний папір, не архівний документ."
+        },
+        {
+          "type": "change",
+          "path": "condition.NPC-11",
+          "value": "still_exhausted_after_one_night",
+          "why": "Один нічний відпочинок не відновлює сили; Орися бачить, що він потребує турботи."
+        },
+        {
+          "type": "frame",
+          "day": 7,
+          "site": "LOC-01",
+          "actors": [
+            "NPC-11",
+            "CH-02",
+            "ST-PER-01"
+          ],
+          "why": "На T7 Орест здатний неквапно вирушити після звичайного відпочинку, потребує зупинок."
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 7,
+          "site": "LOC-01",
+          "fact": "Орест сам обирає їхати до Олвіра лише для розмови, не обіцяє повернення чи налаштування.",
+          "source": "пряма згода після відпочинку",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "free_voluntary_witness_trip_only",
+          "why": "Орест сам зберігає ескіз і погоджується лише на розмову в безпечнішому місці."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02",
+            "NPC-11"
+          ],
+          "from": "LOC-01",
+          "to": "LOC-02",
+          "depart": 7,
+          "arrive": 9,
+          "why": "Дві доби до Кленова з паузами через виснаження Ореста."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02",
+            "NPC-11"
+          ],
+          "from": "LOC-02",
+          "to": "LOC-03",
+          "depart": 9,
+          "arrive": 11,
+          "why": "Разом доходять до Старої Віхи звичайною дорогою."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02",
+            "NPC-11"
+          ],
+          "from": "LOC-03",
+          "to": "LOC-04",
+          "depart": 11,
+          "arrive": 13,
+          "why": "Вони йдуть до наступної переправи, не скорочують шлях."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02",
+            "NPC-11"
+          ],
+          "from": "LOC-04",
+          "to": "LOC-05",
+          "depart": 13,
+          "arrive": 16,
+          "why": "Три доби через додатковий відпочинок Ореста; фізично прибули в Олвір."
+        },
+        {
+          "type": "appear",
+          "actor": "BG-PER-01",
+          "day": 16,
+          "site": "LOC-05",
+          "why": "Після розпитування майстрів Терен і Орест приходять до майстерні Талема; його бачать і чують особисто."
+        },
+        {
+          "type": "knowledge",
+          "observer": "BG-PER-01",
+          "day": 16,
+          "site": "LOC-05",
+          "fact": "Орест особисто показав свій обмежений ескіз і пояснив, що відмовився підтвердити насічку; не встановлював дієвого режиму.",
+          "source": "безпосереднє свідчення і видимий ескіз",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "knowledge",
+          "observer": "NPC-11",
+          "day": 16,
+          "site": "LOC-05",
+          "fact": "Талем почув уточнення і згоден лише звірити ознаку з джерелом; не дав нового предмета.",
+          "source": "власна розмова з майстром",
+          "from_actor": "BG-PER-01"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 16,
+          "site": "LOC-05",
+          "fact": "Орест сам розповів про межу відомого; Талем не дав пластини чи доказу налаштування.",
+          "source": "особисте спостереження розмови",
+          "from_actor": "BG-PER-01"
+        },
+        {
+          "type": "change",
+          "path": "condition.NPC-11",
+          "value": "fatigued_after_slow_journey_can_speak",
+          "why": "Дорога не вилікувала виснаження, Орест може говорити, але потребує спокою."
+        },
+        {
+          "type": "change",
+          "path": "resources.report",
+          "value": "direct_Orest_witness_and_sketch_presented_Talem_T16",
+          "why": "Орест фізично показав ескіз і зберіг його у власному триманні."
+        },
+        {
+          "type": "change",
+          "path": "possible_crossing",
+          "value": "X-06_candidate_direct_voluntary_witness",
+          "why": "Доступний живий свідок і обмежений ескіз; не готовий перетин."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "safe_expert_voluntary_source_meeting_completed",
+          "why": "Завершено фізичний шлях і розмову за власною згодою Ореста."
+        }
+      ],
+      "price": "Живий свідок може уточнити помилку, але дорога довша й виснажує його. Згода на розмову не є згодою на подальший ризик.",
+      "terminal": false
+    },
+    {
+      "id": "ST-ME003",
+      "entry": "ST-BX007",
+      "from": "ST-M002",
+      "to": "ST-MX003",
+      "day": 11,
+      "focus": "NPC-11",
+      "label": "Іти по допомогу, не повертатися самому до пастки",
+      "action": "Орест не відповідає Варекові. Він не знає, чи той дотримається слів, а Терен уже віддав йому вихід. Орест іде відомою стежкою від O, уникаючи нового бою; ворог вирішує втримати Терена як важіль і не посилає єдину форму навздогін. Окремий авторський кадр T6: Варек питає Терена, де ховатиметься віхар. Терен не відповідає, тримаючись за забиті ребра. Варек не дізнається маршруту й залишає полоненого під наглядом у W. На T7 Орест доходить до Рудної Брами, виснажений; Орися тільки тепер чує про полон Терена, дає прихисток, згідна показувати підхід, але не боротися. Орест відпочиває до T8 і йде до Кленового Броду, T9 знаходить місцевого Вартового шляхів; не вимагає від нього кинути всіх і бігти. Показує на собі слід прив’язі й особисто розповідає, де бачив Терена. Вартовий погоджується фізично супроводити Ореста назад, зустріти Орисю і спершу розвідати відому зовнішню ділянку; на T11 вони обоє в Рудній Брамі, де з Орисею домовляються про межу безпечної допомоги. Це реальна підтримка, не готовий штурм; про Терена немає свіжої звістки.",
+      "events": [
+        {
+          "type": "move",
+          "actors": [
+            "NPC-11"
+          ],
+          "from": "ST-O",
+          "to": "LOC-01",
+          "depart": 5,
+          "arrive": 7,
+          "why": "Виснажений Орест рухається відомим зовнішнім шляхом дві доби, не новим ходом."
+        },
+        {
+          "type": "frame",
+          "day": 7,
+          "site": "LOC-01",
+          "actors": [
+            "NPC-11",
+            "ST-PER-01"
+          ],
+          "why": "Орест фактично прибув T7, Орися зустріла його біля свого прихистку; до цього не знала долі Терена."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-01",
+          "day": 7,
+          "site": "LOC-01",
+          "fact": "Орест живий, Терен лишився у W за свідченням Ореста T5; подальшої долі не знають.",
+          "source": "розповідь Ореста після його прибуття",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "free_safe_LOC01_T7_seeks_help",
+          "why": "Орест реально вийшов з небезпеки і одержав дах, може вирішувати сам."
+        },
+        {
+          "type": "change",
+          "path": "guide",
+          "value": "agreed_external_guidance_only_T7",
+          "why": "Орися погодилася допомогти надворі, не вступати у бій."
+        },
+        {
+          "type": "change",
+          "path": "condition.NPC-11",
+          "value": "exhausted_needs_rest_after_descent",
+          "why": "Фізичний шлях не вилікував виснаження; перепочинок до T8."
+        },
+        {
+          "type": "frame",
+          "day": 8,
+          "site": "LOC-01",
+          "actors": [
+            "NPC-11",
+            "ST-PER-01"
+          ],
+          "why": "Після нічного відпочинку фізично разом; Орест сам виходить по допомогу."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "NPC-11"
+          ],
+          "from": "LOC-01",
+          "to": "LOC-02",
+          "depart": 8,
+          "arrive": 9,
+          "why": "Повільним темпом після перепочинку йде перевіреним трактом до Кленова."
+        },
+        {
+          "type": "appear",
+          "actor": "ST-PER-03",
+          "day": 9,
+          "site": "LOC-02",
+          "why": "Орест фізично знаходить місцевого Вартового шляхів біля переправи, той вислуховує його."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-03",
+          "day": 9,
+          "site": "LOC-02",
+          "fact": "Орест власними словами повідомив про живого Терена, якого бачив у W T5, і про єдину форму; не має пізнішого підтвердження.",
+          "source": "розмова з безпосереднім свідком",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "knowledge",
+          "observer": "NPC-11",
+          "day": 9,
+          "site": "LOC-02",
+          "fact": "Вартовий погодився супроводити до Рудної Брами й оцінити можливість нового підходу; не обіцяв нападати без розвідки.",
+          "source": "пряма домовленість",
+          "from_actor": "ST-PER-03"
+        },
+        {
+          "type": "move",
+          "actors": [
+            "NPC-11",
+            "ST-PER-03"
+          ],
+          "from": "LOC-02",
+          "to": "LOC-01",
+          "depart": 9,
+          "arrive": 11,
+          "why": "Йдуть разом дві доби з перепочинком Ореста; фізично повертаються до Рудної Брами."
+        },
+        {
+          "type": "frame",
+          "day": 11,
+          "site": "LOC-01",
+          "actors": [
+            "NPC-11",
+            "ST-PER-03",
+            "ST-PER-01"
+          ],
+          "why": "Троє фізично в одному місці на T11; Орися показує напрям відомого підходу."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-03",
+          "day": 11,
+          "site": "LOC-01",
+          "fact": "Орися знає дорогу лише до O та погоджується вести тільки зовнішнім підходом; з W/G/P незнайома.",
+          "source": "пряма розмова з Орисею",
+          "from_actor": "ST-PER-01"
+        },
+        {
+          "type": "knowledge",
+          "observer": "NPC-11",
+          "day": 11,
+          "site": "LOC-01",
+          "fact": "Є підтримка вартового і провідниці, але актуального місця Терена ніхто не підтвердив.",
+          "source": "спільне узгодження меж",
+          "from_actor": "ST-PER-03"
+        },
+        {
+          "type": "change",
+          "path": "resources.support",
+          "value": {
+            "actors": [
+              "ST-PER-03",
+              "ST-PER-01"
+            ],
+            "site": "LOC-01",
+            "day": 11,
+            "scope": "escort_and_external_recon_only"
+          },
+          "why": "Фактичний супровід до LOC-01 та згода лише на зовнішнє вивчення."
+        },
+        {
+          "type": "change",
+          "path": "possible_crossing",
+          "value": "X-02_candidate_new_rescue_support_plan_incomplete",
+          "why": "Дійшли до безпеки, отримали фізично присутню підтримку; потрібне окреме встановлення здійсненності порятунку."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "Orest_safe_actual_support_rejoined_LOC01_T11",
+          "why": "Реальний вихід Ореста і нова підтримка доведені, не порятунок Терена."
+        }
+      ],
+      "price": "Орест вийшов живим і здобув допомогу, проте Терен лишився в руках Варека. Втрачений час має значення, а Орест не знає, що сталося з другом після T5.",
+      "terminal": false,
+      "parallel_frames": [
+        {
+          "day": 6,
+          "site": "ST-W",
+          "actors": [
+            "CH-02",
+            "ANT-01",
+            "OP-WARDEN-01"
+          ],
+          "fact": "Варек допитує Терена про можливий притулок Ореста. Терен не відповідає; забій ребер болить, він лишається під вартою. Варек утримує заручника, не посилає єдину форму на пошук і не знає маршруту Ореста."
+        }
+      ]
+    },
+    {
+      "id": "ST-ME004",
+      "entry": "ST-BX007",
+      "from": "ST-M002",
+      "to": "ST-MX004",
+      "day": 7,
+      "focus": "CH-02",
+      "label": "Запропонувати обмін собою, але домогтися дії",
+      "action": "Орест підходить до порога W, не заходить до кімнати, доки Терен не вийде із затиску. Він говорить, що повернеться саме за Терена, але не підтверджуватиме опору. Варек, якому потрібний живий віхар, не хоче втратити його знову через силовий прорив. Він виводить Терена до самого порога і наказує формі пропустити його назовні; не з жалю, а щоб обмін був видимим. Орест фізично бачить, що Терен на O, і лише тоді входить W. Терен намагається відмовитися; Орест встигає сказати, що це його власний вибір і він хоче, щоб друг жив і шукав інших. Терен відступає до початку зовнішньої стежки за поворот тераси: єдина форма знову заблокувала поріг, повернення зараз означає втратити обох. Варек знову прив’язує Ореста до лави, не погоджується на його свободу і не отримує згоди на налаштування. Терен не бачить цього з дороги. З болем у ребрах він іде дві доби до Рудної Брами, T7 фізично зустрічає Орисю. Вона дає звичайний прихисток, дізнається про обмін, погоджується не йти в W, але показати зовнішній шлях майбутній групі. Терен каже, що не вертатиметься один у ту ж пастку; потрібна підмога й нова розвідка.",
+      "events": [
+        {
+          "type": "move",
+          "actors": [
+            "ANT-01",
+            "CH-02"
+          ],
+          "from": "ST-W",
+          "to": "ST-O",
+          "depart": 5,
+          "arrive": 5,
+          "why": "Варек особисто виводить затриманого Терена до зовнішнього боку порога для видимого обміну."
+        },
+        {
+          "type": "knowledge",
+          "observer": "NPC-11",
+          "day": 5,
+          "site": "ST-O",
+          "fact": "Терен вийшов з W живим, Варек вимагає мого повернення; я не погоджуюся підтверджувати опору.",
+          "source": "пряме спостереження й переговори",
+          "from_actor": "ANT-01"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 5,
+          "site": "ST-O",
+          "fact": "Орест добровільно обирає обмін, просить мене піти й шукати допомоги. Він не погоджувався допомагати Вареку з опорою.",
+          "source": "пряма коротка розмова",
+          "from_actor": "NPC-11"
+        },
+        {
+          "type": "change",
+          "path": "restraint.CH-02",
+          "value": "free_after_actual_exchange",
+          "why": "Терена реально пропустили на O; не лише обіцянка."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "NPC-11",
+            "ANT-01"
+          ],
+          "from": "ST-O",
+          "to": "ST-W",
+          "depart": 5,
+          "arrive": 5,
+          "why": "Після того як Терен фактично вийшов, Орест сам ішов до W, Варек повернувся за ним."
+        },
+        {
+          "type": "evidence",
+          "day": 5,
+          "topic": "retether",
+          "fact": "Варек фізично знову прив’язує Ореста до тієї ж лави у W; єдина форма на порозі. Терен уже відступив у межах O за поворот тераси, не бачить цього."
+        },
+        {
+          "type": "change",
+          "path": "restraint.NPC-11",
+          "value": "bound_to_bench_W",
+          "why": "Орест погоджувався на обмін, не на подальше утримання чи магічну дію."
+        },
+        {
+          "type": "change",
+          "path": "orest",
+          "value": "captive_bound_W_last_T5_voluntary_exchange_not_consent_to_magic",
+          "why": "Авторський кадр: Орест знову полонений, Терен знає лише його вхід."
+        },
+        {
+          "type": "enemy",
+          "day": 5,
+          "fact": "Варек повернув потрібного живого фахівця, пожертвував менш цінним заручником, відновив контроль над W. Полон не означає налаштування, а Тереновий наступний маршрут невідомий."
+        },
+        {
+          "type": "change",
+          "path": "alert",
+          "value": "Varek_retains_Orest_lost_Teren_T5",
+          "why": "Варек контролює Ореста і робочу кімнату, не отримав пластини або готової навички."
+        },
+        {
+          "type": "move",
+          "actors": [
+            "CH-02"
+          ],
+          "from": "ST-O",
+          "to": "LOC-01",
+          "depart": 5,
+          "arrive": 7,
+          "why": "Терен долає шлях дві доби через забиті ребра, з паузами; не повертається в W."
+        },
+        {
+          "type": "frame",
+          "day": 7,
+          "site": "LOC-01",
+          "actors": [
+            "CH-02",
+            "ST-PER-01"
+          ],
+          "why": "На T7 Терен реально зустрів Орисю в Рудній Брамі й отримав звичайний прихисток."
+        },
+        {
+          "type": "knowledge",
+          "observer": "ST-PER-01",
+          "day": 7,
+          "site": "LOC-01",
+          "fact": "Терен живий, Орест сам повернувся у W на обмін T5; його стан після входу Терен не бачив.",
+          "source": "безпосередня розповідь Терена",
+          "from_actor": "CH-02"
+        },
+        {
+          "type": "knowledge",
+          "observer": "CH-02",
+          "day": 7,
+          "site": "LOC-01",
+          "fact": "Орися допоможе з зовнішнім підходом, але не йтиме під землю; для визволення потрібна інша підтримка.",
+          "source": "пряма розмова з провідницею",
+          "from_actor": "ST-PER-01"
+        },
+        {
+          "type": "change",
+          "path": "teren",
+          "value": "free_safe_LOC01_T7_rib_contusion",
+          "why": "Терен вийшов із зони безпосередньої загрози й реально досяг прихистку, травма лишається."
+        },
+        {
+          "type": "change",
+          "path": "guide",
+          "value": "agreed_external_guidance_only_T7",
+          "why": "Орися дала дах і згоду допомогти зовнішнім шляхом, не в W."
+        },
+        {
+          "type": "change",
+          "path": "resources.support",
+          "value": {
+            "actors": [
+              "ST-PER-01"
+            ],
+            "site": "LOC-01",
+            "day": 7,
+            "scope": "shelter_and_external_guidance_only"
+          },
+          "why": "Провідниця фізично зустрілась з Тереном, не з Орестом."
+        },
+        {
+          "type": "change",
+          "path": "possible_crossing",
+          "value": "X-02_candidate_Orest_recaptured_Teren_safe",
+          "why": "Пізніше може бути нова спроба визволення Ореста; ще немає здійсненного плану."
+        },
+        {
+          "type": "change",
+          "path": "local_outcome",
+          "value": "Teren_safe_after_Orest_exchange_Orest_captive",
+          "why": "Фізичний порятунок Терена завершено, свобода Ореста втрачена."
+        }
+      ],
+      "price": "Терен урятований, Орест знову в неволі. Його вибір не є перемогою, а Варек відновив контроль над потрібним фахівцем.",
+      "terminal": false
+    }
+  ],
+  "exits": [
+    {
+      "id": "ST-MX001",
+      "entry": "ST-BX001",
+      "day": 14,
+      "focus": "CH-02",
+      "title": "Захистити людину, не забирати її волю",
+      "price": "Орест сам обрав прихисток, а Терен мусить відповідати за чужі слова без самого свідка. У разі сумніву шлях назад коштуватиме часу.",
+      "objective": "Датований переказ Ореста та власноручний ескіз фізично у Талема на огляді; Орест останній у безпеці LOC-01 T7.",
+      "development_target": "X-06_candidate_indirect_witness_and_physical_sketch",
+      "remaining_requirements": [
+        "Встановити, чи Талем має релевантне джерело і чи погодиться показати його",
+        "Довести конкретний пізній блок FAM-05; немає автоматичного доступу до справжньої пластини",
+        "Встановити свіжий стан Сходів і окрему добровільну згоду на будь-яку небезпечну дію"
+      ],
+      "kind": "interface",
+      "status": "candidate_continuation_not_terminal",
+      "candidate_ending": null,
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.3",
+      "reader_instruction": "У фінальному виданні — одна адреса наступного блоку, без підрахунків та позначок читачем.",
+      "state": {
+        "entry": "ST-BX001",
+        "day": 14,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-W",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-02": 14,
+          "ST-PER-01": 7,
+          "ANT-01": 6,
+          "NPC-11": 7,
+          "OP-WARDEN-01": 6,
+          "BG-PER-01": 14
+        },
+        "condition": {
+          "NPC-11": "still_exhausted_after_one_night"
+        },
+        "restraint": {
+          "CH-02": "free",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "entered_then_left",
+          "G": "visible_threshold_only",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "safe_LOC01_last_T7_declined_expedition",
+        "teren": "free_if_present",
+        "guide": "LOC01_with_party",
+        "alert": "Varek_guards_worksite_no_expert_T6",
+        "resources": {
+          "witness_sketch": {
+            "holder": "CH-02",
+            "kind": "partial_memory_mark_not_working_plate",
+            "day": 7,
+            "origin": "Orest_remembered_mark_in_W"
+          },
+          "support": "none_new",
+          "report": "indirect_Orest_T6_testimony_and_sketch_presented_Talem_T14"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 6,
+            "site": "LOC-01",
+            "fact": "Орест пояснив відмову підтвердити незрозумілу насічку: Варек шукав опору за горловиною, готовності Орест не засвідчив. Це не його повна схема.",
+            "source": "особиста розмова зі звільненим свідком",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест просить не тягти його у нову експедицію. Дозволяє переказ свідчення й передачу ескізу лише як непевної ознаки.",
+            "source": "пряма добровільна розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест свідомо лишається під моїм дахом; я допоможу з відпочинком, але не обіцяю охорони від Варека.",
+            "source": "власна згода і розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 14,
+            "site": "LOC-05",
+            "fact": "Терен переказав Орестові слова T6 і фізично показав неповний ескіз у власних руках; сам не свідок готовності опори.",
+            "source": "опосередкована розповідь і видимий ескіз",
+            "from_actor": "CH-02"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 14,
+            "site": "LOC-05",
+            "fact": "Талем бачив ескіз і вважає за потрібне звірити ознаку; не видав пластини і не підтвердив режиму.",
+            "source": "пряма зустріч з Талемом",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 6,
+            "topic": "limited_source",
+            "fact": "Орест відтворює на клаптику паперу, який дала Орися, лише видиму насічку зі своєї пам’яті; власноруч додає, що не перевірив відповіді. Не перевірена копія і не справжня пластина."
+          },
+          {
+            "type": "evidence",
+            "day": 7,
+            "topic": "sketch_transfer",
+            "fact": "Орест фізично дає Теренові клаптик з ескізом; інших частин знань або пластини не передає."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 6,
+            "fact": "Варек повертається до питання насічки, але лишився без того, хто відмовився її підтверджувати. Він зберігає знаряддя й осердя, наказує формі лишитися на порозі W; не кидає все заради сліпого пошуку в горах."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME001",
+            "price": "Орест сам обрав прихисток, а Терен мусить відповідати за чужі слова без самого свідка. У разі сумніву шлях назад коштуватиме часу."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_indirect_witness_and_physical_sketch",
+        "local_outcome": "safe_rescued_expert_chose_rest_dated_report_delivered"
+      }
+    },
+    {
+      "id": "ST-MX002",
+      "entry": "ST-BX001",
+      "day": 16,
+      "focus": "CH-02",
+      "title": "Дати свідку право говорити самому",
+      "price": "Живий свідок може уточнити помилку, але дорога довша й виснажує його. Згода на розмову не є згодою на подальший ризик.",
+      "objective": "Орест фізично у Олвірі T16, сам відповів на питання Талема; відрізняється від переказу без свідка.",
+      "development_target": "X-06_candidate_direct_voluntary_witness",
+      "remaining_requirements": [
+        "Встановити, чи Талем має релевантне джерело і чи погодиться показати його",
+        "Довести конкретний пізній блок FAM-05; немає автоматичного доступу до справжньої пластини",
+        "Встановити свіжий стан Сходів і окрему добровільну згоду на будь-яку небезпечну дію"
+      ],
+      "kind": "interface",
+      "status": "candidate_continuation_not_terminal",
+      "candidate_ending": null,
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.3",
+      "reader_instruction": "У фінальному виданні — одна адреса наступного блоку, без підрахунків та позначок читачем.",
+      "state": {
+        "entry": "ST-BX001",
+        "day": 16,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-05",
+          "OP-WARDEN-01": "ST-W",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-02": 16,
+          "ST-PER-01": 7,
+          "ANT-01": 6,
+          "NPC-11": 16,
+          "OP-WARDEN-01": 6,
+          "BG-PER-01": 16
+        },
+        "condition": {
+          "NPC-11": "fatigued_after_slow_journey_can_speak"
+        },
+        "restraint": {
+          "CH-02": "free",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "entered_then_left",
+          "G": "visible_threshold_only",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_voluntary_witness_trip_only",
+        "teren": "free_if_present",
+        "guide": "LOC01_with_party",
+        "alert": "Varek_guards_worksite_no_expert_T6",
+        "resources": {
+          "witness_sketch": {
+            "holder": "NPC-11",
+            "kind": "partial_memory_mark_not_working_plate",
+            "day": 6,
+            "origin": "Orest_remembered_mark_in_W"
+          },
+          "support": "none_new",
+          "report": "direct_Orest_witness_and_sketch_presented_Talem_T16"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 6,
+            "site": "LOC-01",
+            "fact": "Орест пояснив відмову підтвердити незрозумілу насічку: Варек шукав опору за горловиною, готовності Орест не засвідчив. Це не його повна схема.",
+            "source": "особиста розмова зі звільненим свідком",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест сам обирає їхати до Олвіра лише для розмови, не обіцяє повернення чи налаштування.",
+            "source": "пряма згода після відпочинку",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 16,
+            "site": "LOC-05",
+            "fact": "Орест особисто показав свій обмежений ескіз і пояснив, що відмовився підтвердити насічку; не встановлював дієвого режиму.",
+            "source": "безпосереднє свідчення і видимий ескіз",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 16,
+            "site": "LOC-05",
+            "fact": "Талем почув уточнення і згоден лише звірити ознаку з джерелом; не дав нового предмета.",
+            "source": "власна розмова з майстром",
+            "from_actor": "BG-PER-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 16,
+            "site": "LOC-05",
+            "fact": "Орест сам розповів про межу відомого; Талем не дав пластини чи доказу налаштування.",
+            "source": "особисте спостереження розмови",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 6,
+            "topic": "limited_source",
+            "fact": "Орест відтворює на клаптику паперу, який дала Орися, лише видиму насічку зі своєї пам’яті; власноруч додає, що не перевірив відповіді. Не перевірена копія і не справжня пластина."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 6,
+            "fact": "Варек повертається до питання насічки, але лишився без того, хто відмовився її підтверджувати. Він зберігає знаряддя й осердя, наказує формі лишитися на порозі W; не кидає все заради сліпого пошуку в горах."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME002",
+            "price": "Живий свідок може уточнити помилку, але дорога довша й виснажує його. Згода на розмову не є згодою на подальший ризик."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_direct_voluntary_witness",
+        "local_outcome": "safe_expert_voluntary_source_meeting_completed"
+      }
+    },
+    {
+      "id": "ST-MX003",
+      "entry": "ST-BX007",
+      "day": 11,
+      "focus": "NPC-11",
+      "title": "Довірити другові час",
+      "price": "Орест вийшов живим і здобув допомогу, проте Терен лишився в руках Варека. Втрачений час має значення, а Орест не знає, що сталося з другом після T5.",
+      "objective": "Орест фізично з підтримкою у LOC-01 T11, Терен у полоні за останнім авторським T6 кадром.",
+      "development_target": "X-02_candidate_new_rescue_support_plan_incomplete",
+      "remaining_requirements": [
+        "Відновити актуальне місце й стан Терена через фізичне свідчення",
+        "Окремо довести підхід, доступ та здійсненність визволення; вартовий не обіцяв штурму",
+        "Зберегти виснаження Ореста і межу Орисі"
+      ],
+      "kind": "interface",
+      "status": "candidate_continuation_not_terminal",
+      "candidate_ending": null,
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.3",
+      "reader_instruction": "У фінальному виданні — одна адреса наступного блоку, без підрахунків та позначок читачем.",
+      "state": {
+        "entry": "ST-BX007",
+        "day": 11,
+        "focus": "NPC-11",
+        "positions": {
+          "CH-02": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-W",
+          "ST-PER-03": "LOC-01"
+        },
+        "positionDays": {
+          "CH-02": 6,
+          "ST-PER-01": 11,
+          "ANT-01": 6,
+          "NPC-11": 11,
+          "OP-WARDEN-01": 6,
+          "ST-PER-03": 11
+        },
+        "condition": {
+          "CH-02": "rib_contusion",
+          "NPC-11": "exhausted_needs_rest_after_descent"
+        },
+        "restraint": {
+          "CH-02": "detained_under_guard_not_bound_confirmed",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_safe_LOC01_T7_seeks_help",
+        "teren": "detained_bruised",
+        "guide": "agreed_external_guidance_only_T7",
+        "alert": "Varek_holds_Teren_as_leverage_last_T6",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": {
+            "actors": [
+              "ST-PER-03",
+              "ST-PER-01"
+            ],
+            "site": "LOC-01",
+            "day": 11,
+            "scope": "escort_and_external_recon_only"
+          },
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест живий, Терен лишився у W за свідченням Ореста T5; подальшої долі не знають.",
+            "source": "розповідь Ореста після його прибуття",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-03",
+            "day": 9,
+            "site": "LOC-02",
+            "fact": "Орест власними словами повідомив про живого Терена, якого бачив у W T5, і про єдину форму; не має пізнішого підтвердження.",
+            "source": "розмова з безпосереднім свідком",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 9,
+            "site": "LOC-02",
+            "fact": "Вартовий погодився супроводити до Рудної Брами й оцінити можливість нового підходу; не обіцяв нападати без розвідки.",
+            "source": "пряма домовленість",
+            "from_actor": "ST-PER-03"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-03",
+            "day": 11,
+            "site": "LOC-01",
+            "fact": "Орися знає дорогу лише до O та погоджується вести тільки зовнішнім підходом; з W/G/P незнайома.",
+            "source": "пряма розмова з Орисею",
+            "from_actor": "ST-PER-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 11,
+            "site": "LOC-01",
+            "fact": "Є підтримка вартового і провідниці, але актуального місця Терена ніхто не підтвердив.",
+            "source": "спільне узгодження меж",
+            "from_actor": "ST-PER-03"
+          }
+        ],
+        "evidence": [],
+        "enemy_progress": [
+          {
+            "type": "parallel_frame",
+            "day": 6,
+            "site": "ST-W",
+            "actors": [
+              "CH-02",
+              "ANT-01",
+              "OP-WARDEN-01"
+            ],
+            "fact": "Варек допитує Терена про можливий притулок Ореста. Терен не відповідає; забій ребер болить, він лишається під вартою. Варек утримує заручника, не посилає єдину форму на пошук і не знає маршруту Ореста."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME003",
+            "price": "Орест вийшов живим і здобув допомогу, проте Терен лишився в руках Варека. Втрачений час має значення, а Орест не знає, що сталося з другом після T5."
+          }
+        ],
+        "possible_crossing": "X-02_candidate_new_rescue_support_plan_incomplete",
+        "local_outcome": "Orest_safe_actual_support_rejoined_LOC01_T11"
+      }
+    },
+    {
+      "id": "ST-MX004",
+      "entry": "ST-BX007",
+      "day": 7,
+      "focus": "CH-02",
+      "title": "Орест повертається з власної волі",
+      "price": "Терен урятований, Орест знову в неволі. Його вибір не є перемогою, а Варек відновив контроль над потрібним фахівцем.",
+      "objective": "Терен реально в LOC-01 T7; Орест у W під вартою за останнім окремим T5 кадром.",
+      "development_target": "X-02_candidate_Orest_recaptured_Teren_safe",
+      "remaining_requirements": [
+        "Знайти підтримку, що реально може забезпечити новий відхід після визволення",
+        "Підтвердити актуальне місце Ореста: Терен бачив тільки вхід W T5, не повторну прив’язь",
+        "Не обнуляти травму, провину Терена, попередній обмін чи згоду Ореста"
+      ],
+      "kind": "interface",
+      "status": "candidate_continuation_not_terminal",
+      "candidate_ending": null,
+      "terminal": false,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.3",
+      "reader_instruction": "У фінальному виданні — одна адреса наступного блоку, без підрахунків та позначок читачем.",
+      "state": {
+        "entry": "ST-BX007",
+        "day": 7,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-02": 7,
+          "ST-PER-01": 7,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "condition": {
+          "CH-02": "rib_contusion",
+          "NPC-11": "exhausted_can_walk_source_ST-B008"
+        },
+        "restraint": {
+          "CH-02": "free_after_actual_exchange",
+          "NPC-11": "bound_to_bench_W",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "captive_bound_W_last_T5_voluntary_exchange_not_consent_to_magic",
+        "teren": "free_safe_LOC01_T7_rib_contusion",
+        "guide": "agreed_external_guidance_only_T7",
+        "alert": "Varek_retains_Orest_lost_Teren_T5",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": {
+            "actors": [
+              "ST-PER-01"
+            ],
+            "site": "LOC-01",
+            "day": 7,
+            "scope": "shelter_and_external_guidance_only"
+          },
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 5,
+            "site": "ST-O",
+            "fact": "Терен вийшов з W живим, Варек вимагає мого повернення; я не погоджуюся підтверджувати опору.",
+            "source": "пряме спостереження й переговори",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-O",
+            "fact": "Орест добровільно обирає обмін, просить мене піти й шукати допомоги. Він не погоджувався допомагати Вареку з опорою.",
+            "source": "пряма коротка розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Терен живий, Орест сам повернувся у W на обмін T5; його стан після входу Терен не бачив.",
+            "source": "безпосередня розповідь Терена",
+            "from_actor": "CH-02"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орися допоможе з зовнішнім підходом, але не йтиме під землю; для визволення потрібна інша підтримка.",
+            "source": "пряма розмова з провідницею",
+            "from_actor": "ST-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 5,
+            "topic": "retether",
+            "fact": "Варек фізично знову прив’язує Ореста до тієї ж лави у W; єдина форма на порозі. Терен уже відступив у межах O за поворот тераси, не бачить цього."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 5,
+            "fact": "Варек повернув потрібного живого фахівця, пожертвував менш цінним заручником, відновив контроль над W. Полон не означає налаштування, а Тереновий наступний маршрут невідомий."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME004",
+            "price": "Терен урятований, Орест знову в неволі. Його вибір не є перемогою, а Варек відновив контроль над потрібним фахівцем."
+          }
+        ],
+        "possible_crossing": "X-02_candidate_Orest_recaptured_Teren_safe",
+        "local_outcome": "Teren_safe_after_Orest_exchange_Orest_captive"
+      }
+    }
+  ],
+  "route_manifest": [
+    {
+      "route": "ST-MX001",
+      "entry": "ST-BX001",
+      "origin_manifest_sha256": "4405cca07c9d99eb359ec10f8ebdb20a4892ace177cb821ba43f2215b6bc9fd2",
+      "origin_state_sha256": "b2afa20becf357a578f328b68fff7a3ee2f35e8c74661a7214ded95a64793e85",
+      "node_path": [
+        "ST-M001"
+      ],
+      "edge_path": [
+        "ST-ME001"
+      ],
+      "day": 14,
+      "state": {
+        "entry": "ST-BX001",
+        "day": 14,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-W",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-02": 14,
+          "ST-PER-01": 7,
+          "ANT-01": 6,
+          "NPC-11": 7,
+          "OP-WARDEN-01": 6,
+          "BG-PER-01": 14
+        },
+        "condition": {
+          "NPC-11": "still_exhausted_after_one_night"
+        },
+        "restraint": {
+          "CH-02": "free",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "entered_then_left",
+          "G": "visible_threshold_only",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "safe_LOC01_last_T7_declined_expedition",
+        "teren": "free_if_present",
+        "guide": "LOC01_with_party",
+        "alert": "Varek_guards_worksite_no_expert_T6",
+        "resources": {
+          "witness_sketch": {
+            "holder": "CH-02",
+            "kind": "partial_memory_mark_not_working_plate",
+            "day": 7,
+            "origin": "Orest_remembered_mark_in_W"
+          },
+          "support": "none_new",
+          "report": "indirect_Orest_T6_testimony_and_sketch_presented_Talem_T14"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 6,
+            "site": "LOC-01",
+            "fact": "Орест пояснив відмову підтвердити незрозумілу насічку: Варек шукав опору за горловиною, готовності Орест не засвідчив. Це не його повна схема.",
+            "source": "особиста розмова зі звільненим свідком",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест просить не тягти його у нову експедицію. Дозволяє переказ свідчення й передачу ескізу лише як непевної ознаки.",
+            "source": "пряма добровільна розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест свідомо лишається під моїм дахом; я допоможу з відпочинком, але не обіцяю охорони від Варека.",
+            "source": "власна згода і розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 14,
+            "site": "LOC-05",
+            "fact": "Терен переказав Орестові слова T6 і фізично показав неповний ескіз у власних руках; сам не свідок готовності опори.",
+            "source": "опосередкована розповідь і видимий ескіз",
+            "from_actor": "CH-02"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 14,
+            "site": "LOC-05",
+            "fact": "Талем бачив ескіз і вважає за потрібне звірити ознаку; не видав пластини і не підтвердив режиму.",
+            "source": "пряма зустріч з Талемом",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 6,
+            "topic": "limited_source",
+            "fact": "Орест відтворює на клаптику паперу, який дала Орися, лише видиму насічку зі своєї пам’яті; власноруч додає, що не перевірив відповіді. Не перевірена копія і не справжня пластина."
+          },
+          {
+            "type": "evidence",
+            "day": 7,
+            "topic": "sketch_transfer",
+            "fact": "Орест фізично дає Теренові клаптик з ескізом; інших частин знань або пластини не передає."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 6,
+            "fact": "Варек повертається до питання насічки, але лишився без того, хто відмовився її підтверджувати. Він зберігає знаряддя й осердя, наказує формі лишитися на порозі W; не кидає все заради сліпого пошуку в горах."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME001",
+            "price": "Орест сам обрав прихисток, а Терен мусить відповідати за чужі слова без самого свідка. У разі сумніву шлях назад коштуватиме часу."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_indirect_witness_and_physical_sketch",
+        "local_outcome": "safe_rescued_expert_chose_rest_dated_report_delivered"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-MX002",
+      "entry": "ST-BX001",
+      "origin_manifest_sha256": "4405cca07c9d99eb359ec10f8ebdb20a4892ace177cb821ba43f2215b6bc9fd2",
+      "origin_state_sha256": "b2afa20becf357a578f328b68fff7a3ee2f35e8c74661a7214ded95a64793e85",
+      "node_path": [
+        "ST-M001"
+      ],
+      "edge_path": [
+        "ST-ME002"
+      ],
+      "day": 16,
+      "state": {
+        "entry": "ST-BX001",
+        "day": 16,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-05",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-05",
+          "OP-WARDEN-01": "ST-W",
+          "BG-PER-01": "LOC-05"
+        },
+        "positionDays": {
+          "CH-02": 16,
+          "ST-PER-01": 7,
+          "ANT-01": 6,
+          "NPC-11": 16,
+          "OP-WARDEN-01": 6,
+          "BG-PER-01": 16
+        },
+        "condition": {
+          "NPC-11": "fatigued_after_slow_journey_can_speak"
+        },
+        "restraint": {
+          "CH-02": "free",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "entered_then_left",
+          "G": "visible_threshold_only",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_voluntary_witness_trip_only",
+        "teren": "free_if_present",
+        "guide": "LOC01_with_party",
+        "alert": "Varek_guards_worksite_no_expert_T6",
+        "resources": {
+          "witness_sketch": {
+            "holder": "NPC-11",
+            "kind": "partial_memory_mark_not_working_plate",
+            "day": 6,
+            "origin": "Orest_remembered_mark_in_W"
+          },
+          "support": "none_new",
+          "report": "direct_Orest_witness_and_sketch_presented_Talem_T16"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 6,
+            "site": "LOC-01",
+            "fact": "Орест пояснив відмову підтвердити незрозумілу насічку: Варек шукав опору за горловиною, готовності Орест не засвідчив. Це не його повна схема.",
+            "source": "особиста розмова зі звільненим свідком",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест сам обирає їхати до Олвіра лише для розмови, не обіцяє повернення чи налаштування.",
+            "source": "пряма згода після відпочинку",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "BG-PER-01",
+            "day": 16,
+            "site": "LOC-05",
+            "fact": "Орест особисто показав свій обмежений ескіз і пояснив, що відмовився підтвердити насічку; не встановлював дієвого режиму.",
+            "source": "безпосереднє свідчення і видимий ескіз",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 16,
+            "site": "LOC-05",
+            "fact": "Талем почув уточнення і згоден лише звірити ознаку з джерелом; не дав нового предмета.",
+            "source": "власна розмова з майстром",
+            "from_actor": "BG-PER-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 16,
+            "site": "LOC-05",
+            "fact": "Орест сам розповів про межу відомого; Талем не дав пластини чи доказу налаштування.",
+            "source": "особисте спостереження розмови",
+            "from_actor": "BG-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 6,
+            "topic": "limited_source",
+            "fact": "Орест відтворює на клаптику паперу, який дала Орися, лише видиму насічку зі своєї пам’яті; власноруч додає, що не перевірив відповіді. Не перевірена копія і не справжня пластина."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 6,
+            "fact": "Варек повертається до питання насічки, але лишився без того, хто відмовився її підтверджувати. Він зберігає знаряддя й осердя, наказує формі лишитися на порозі W; не кидає все заради сліпого пошуку в горах."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME002",
+            "price": "Живий свідок може уточнити помилку, але дорога довша й виснажує його. Згода на розмову не є згодою на подальший ризик."
+          }
+        ],
+        "possible_crossing": "X-06_candidate_direct_voluntary_witness",
+        "local_outcome": "safe_expert_voluntary_source_meeting_completed"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-MX003",
+      "entry": "ST-BX007",
+      "origin_manifest_sha256": "d79e2b64bdea26434e32959ad0d5b9e733313a196cf04da66e54f386f4e327b3",
+      "origin_state_sha256": "83500fc0a7657ba519af983dfbc60719452cc761a6eef7e68c63beb88a911ed9",
+      "node_path": [
+        "ST-M002"
+      ],
+      "edge_path": [
+        "ST-ME003"
+      ],
+      "day": 11,
+      "state": {
+        "entry": "ST-BX007",
+        "day": 11,
+        "focus": "NPC-11",
+        "positions": {
+          "CH-02": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "LOC-01",
+          "OP-WARDEN-01": "ST-W",
+          "ST-PER-03": "LOC-01"
+        },
+        "positionDays": {
+          "CH-02": 6,
+          "ST-PER-01": 11,
+          "ANT-01": 6,
+          "NPC-11": 11,
+          "OP-WARDEN-01": 6,
+          "ST-PER-03": 11
+        },
+        "condition": {
+          "CH-02": "rib_contusion",
+          "NPC-11": "exhausted_needs_rest_after_descent"
+        },
+        "restraint": {
+          "CH-02": "detained_under_guard_not_bound_confirmed",
+          "NPC-11": "free_from_prior_tether",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "free_safe_LOC01_T7_seeks_help",
+        "teren": "detained_bruised",
+        "guide": "agreed_external_guidance_only_T7",
+        "alert": "Varek_holds_Teren_as_leverage_last_T6",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": {
+            "actors": [
+              "ST-PER-03",
+              "ST-PER-01"
+            ],
+            "site": "LOC-01",
+            "day": 11,
+            "scope": "escort_and_external_recon_only"
+          },
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орест живий, Терен лишився у W за свідченням Ореста T5; подальшої долі не знають.",
+            "source": "розповідь Ореста після його прибуття",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-03",
+            "day": 9,
+            "site": "LOC-02",
+            "fact": "Орест власними словами повідомив про живого Терена, якого бачив у W T5, і про єдину форму; не має пізнішого підтвердження.",
+            "source": "розмова з безпосереднім свідком",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 9,
+            "site": "LOC-02",
+            "fact": "Вартовий погодився супроводити до Рудної Брами й оцінити можливість нового підходу; не обіцяв нападати без розвідки.",
+            "source": "пряма домовленість",
+            "from_actor": "ST-PER-03"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-03",
+            "day": 11,
+            "site": "LOC-01",
+            "fact": "Орися знає дорогу лише до O та погоджується вести тільки зовнішнім підходом; з W/G/P незнайома.",
+            "source": "пряма розмова з Орисею",
+            "from_actor": "ST-PER-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 11,
+            "site": "LOC-01",
+            "fact": "Є підтримка вартового і провідниці, але актуального місця Терена ніхто не підтвердив.",
+            "source": "спільне узгодження меж",
+            "from_actor": "ST-PER-03"
+          }
+        ],
+        "evidence": [],
+        "enemy_progress": [
+          {
+            "type": "parallel_frame",
+            "day": 6,
+            "site": "ST-W",
+            "actors": [
+              "CH-02",
+              "ANT-01",
+              "OP-WARDEN-01"
+            ],
+            "fact": "Варек допитує Терена про можливий притулок Ореста. Терен не відповідає; забій ребер болить, він лишається під вартою. Варек утримує заручника, не посилає єдину форму на пошук і не знає маршруту Ореста."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME003",
+            "price": "Орест вийшов живим і здобув допомогу, проте Терен лишився в руках Варека. Втрачений час має значення, а Орест не знає, що сталося з другом після T5."
+          }
+        ],
+        "possible_crossing": "X-02_candidate_new_rescue_support_plan_incomplete",
+        "local_outcome": "Orest_safe_actual_support_rejoined_LOC01_T11"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-MX004",
+      "entry": "ST-BX007",
+      "origin_manifest_sha256": "d79e2b64bdea26434e32959ad0d5b9e733313a196cf04da66e54f386f4e327b3",
+      "origin_state_sha256": "83500fc0a7657ba519af983dfbc60719452cc761a6eef7e68c63beb88a911ed9",
+      "node_path": [
+        "ST-M002"
+      ],
+      "edge_path": [
+        "ST-ME004"
+      ],
+      "day": 7,
+      "state": {
+        "entry": "ST-BX007",
+        "day": 7,
+        "focus": "CH-02",
+        "positions": {
+          "CH-02": "LOC-01",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-02": 7,
+          "ST-PER-01": 7,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "condition": {
+          "CH-02": "rib_contusion",
+          "NPC-11": "exhausted_can_walk_source_ST-B008"
+        },
+        "restraint": {
+          "CH-02": "free_after_actual_exchange",
+          "NPC-11": "bound_to_bench_W",
+          "ST-PER-01": "free"
+        },
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "kit_inherited": "ordinary_road_kit",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "orest": "captive_bound_W_last_T5_voluntary_exchange_not_consent_to_magic",
+        "teren": "free_safe_LOC01_T7_rib_contusion",
+        "guide": "agreed_external_guidance_only_T7",
+        "alert": "Varek_retains_Orest_lost_Teren_T5",
+        "resources": {
+          "witness_sketch": "not_created",
+          "support": {
+            "actors": [
+              "ST-PER-01"
+            ],
+            "site": "LOC-01",
+            "day": 7,
+            "scope": "shelter_and_external_guidance_only"
+          },
+          "report": "not_delivered"
+        },
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "knowledge_events": [
+          {
+            "type": "knowledge",
+            "observer": "NPC-11",
+            "day": 5,
+            "site": "ST-O",
+            "fact": "Терен вийшов з W живим, Варек вимагає мого повернення; я не погоджуюся підтверджувати опору.",
+            "source": "пряме спостереження й переговори",
+            "from_actor": "ANT-01"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-O",
+            "fact": "Орест добровільно обирає обмін, просить мене піти й шукати допомоги. Він не погоджувався допомагати Вареку з опорою.",
+            "source": "пряма коротка розмова",
+            "from_actor": "NPC-11"
+          },
+          {
+            "type": "knowledge",
+            "observer": "ST-PER-01",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Терен живий, Орест сам повернувся у W на обмін T5; його стан після входу Терен не бачив.",
+            "source": "безпосередня розповідь Терена",
+            "from_actor": "CH-02"
+          },
+          {
+            "type": "knowledge",
+            "observer": "CH-02",
+            "day": 7,
+            "site": "LOC-01",
+            "fact": "Орися допоможе з зовнішнім підходом, але не йтиме під землю; для визволення потрібна інша підтримка.",
+            "source": "пряма розмова з провідницею",
+            "from_actor": "ST-PER-01"
+          }
+        ],
+        "evidence": [
+          {
+            "type": "evidence",
+            "day": 5,
+            "topic": "retether",
+            "fact": "Варек фізично знову прив’язує Ореста до тієї ж лави у W; єдина форма на порозі. Терен уже відступив у межах O за поворот тераси, не бачить цього."
+          }
+        ],
+        "enemy_progress": [
+          {
+            "type": "enemy",
+            "day": 5,
+            "fact": "Варек повернув потрібного живого фахівця, пожертвував менш цінним заручником, відновив контроль над W. Полон не означає налаштування, а Тереновий наступний маршрут невідомий."
+          }
+        ],
+        "choices": [
+          {
+            "edge": "ST-ME004",
+            "price": "Терен урятований, Орест знову в неволі. Його вибір не є перемогою, а Варек відновив контроль над потрібним фахівцем."
+          }
+        ],
+        "possible_crossing": "X-02_candidate_Orest_recaptured_Teren_safe",
+        "local_outcome": "Teren_safe_after_Orest_exchange_Orest_captive"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    }
+  ],
+  "stats": {
+    "entries": 2,
+    "nodes": 2,
+    "edges": 4,
+    "exits": 4,
+    "open_interfaces": 4,
+    "conditional_local": 0,
+    "activated_endings": 0,
+    "activated_crossings": 0,
+    "canon_facts": 61
+  }
+}
