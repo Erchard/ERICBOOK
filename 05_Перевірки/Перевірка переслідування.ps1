@@ -36,7 +36,7 @@ function Move-Actors($moves,$pos,$last,$tracked,$minDay,$maxDay) {
 $ids=@($g.nodes.id)+@($g.edges.id)+@($g.exits.id)+@($g.candidate_entities.id)
 Assert (($ids | Sort-Object -Unique).Count -eq $ids.Count) 'unique IDs'
 Assert ($g.family -eq 'FAM-01' -and $g.nodes.Count -eq 9 -and $g.exits.Count -eq 12 -and $g.edges.Count -eq 18) 'counts'
-Assert ($f.facts.Count -eq 60) 'canon count including MAG-011'
+Assert ($f.facts.Count -eq 61) 'canon count including MAG-011'
 Assert (($g.entries.exit | Sort-Object) -join ',' -eq 'EX-001,EX-002,EX-004') 'three exact entry IDs'
 $nodeIndex=@{};$exitIndex=@{};foreach($n in $g.nodes){$nodeIndex[$n.id]=$n};foreach($x in $g.exits){$exitIndex[$x.id]=$x;Assert (-not $x.terminal -and $x.status -eq 'pending_8.3a-2') "exit $($x.id) partial"}
 foreach($n in $g.nodes){

@@ -39,7 +39,7 @@ function Location-At($actor,[int]$day,$moves){
  }
  return $site
 }
-Assert ($canon.facts.Count -eq 60 -and @($canon.facts|Where-Object {$_.id -eq 'MAG-011' -and $_.status -eq 'approved'}).Count -eq 1) 'approved canon not expanded'
+Assert ($canon.facts.Count -eq 61 -and @($canon.facts|Where-Object {$_.id -eq 'MAG-011' -and $_.status -eq 'approved'}).Count -eq 1) 'current approved canon count'
 Assert ($g.status -eq 'candidate_macrograph_8.3b.2' -and $g.family -eq 'FAM-02') 'candidate packet'
 Assert ($g.nodes.Count -eq 12 -and $g.edges.Count -eq 24 -and $g.outcomes.Count -eq 15 -and $g.entries.Count -eq 3) 'graph size'
 Assert ($end.endings.Count -eq 25 -and $end.coverage_check.count -eq 25 -and $audit.end_audit.Count -eq 25) 'catalog and audit revised'

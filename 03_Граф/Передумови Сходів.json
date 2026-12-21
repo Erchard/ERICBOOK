@@ -1,0 +1,3132 @@
+{
+  "version": "1.0",
+  "status": "candidate_foundation_8.4a.1",
+  "family": "FAM-03",
+  "canon_facts": 61,
+  "approval": {
+    "approved": [
+      "MAG-011",
+      "DEC-029",
+      "MAG-012",
+      "DEC-034"
+    ],
+    "pending": [
+      "OPEN-013 exact implementation",
+      "OPEN-012"
+    ],
+    "mode": "approved_core_candidate_procedures",
+    "note": "Автор прямо погодив спільні фізичні ресурси, два режими, фактичне утримування Варека в межі до замикання, незворотне знищення унікальної внутрішньої опори як альтернативу; точну геометрію, тести, тривалості, ресурси, способи перешкоджання і дії у відкритому стані розробляємо як кандидатні. Немає автоматичного досягнення END-09—12."
+  },
+  "focus_note": "Для EX фокус успадковано від джерела; для BX та OD-X фокус у цьому паспорті — робоча режисерська пропозиція наступного епізоду, не доданий факт попереднього підграфа.",
+  "entries": [
+    {
+      "id": "EX-005",
+      "kind": "early",
+      "package": "8.4а.2",
+      "day": 0,
+      "site": "LOC-03",
+      "focus": "CH-02",
+      "source_manifest": {
+        "exit": "EX-005",
+        "port": "IN-03",
+        "block_path": [
+          "OP-001",
+          "OP-002",
+          "OP-005"
+        ],
+        "edge_path": [
+          "OE-001",
+          "OE-005",
+          "OE-012"
+        ],
+        "state_tags": [
+          "EXPEDITION_GOAL_TEREN",
+          "I_WITNESSED_CAPTURE",
+          "LOCAL_ALTERNATE_HELP_AVAILABLE",
+          "LOCAL_DANGER_OBSERVED",
+          "MSG02_SENT",
+          "T_CAPTIVE_SEEN",
+          "T_CHOICE_REPORT_TRACE",
+          "T_CHOICE_SHADOW",
+          "T_NAME_HEARD",
+          "T_PLATE_QUERY_HEARD",
+          "T_PREPARATION_SEEN",
+          "T_REPORTED_STAIRS",
+          "T_SHADOW_LOST",
+          "T_STAIRS_WORD_HEARD",
+          "T_THREE_FORMS_OBSERVED",
+          "T_TRACK_WINDOW"
+        ],
+        "status": "interface_only"
+      },
+      "party": "Терен при Старій Вісі; Ісара бачила напад, її подальший вибір не встановлено.",
+      "knowledge": "Терен, фактичний свідок T0; чув назву Сходів, побачив підготовку й захоплення, втратив слід. MSG-02 надіслано фізично на південь; він не отримав відповідь і не знає, що саме знає Орест.",
+      "goal": "Шукати провідника/джерело про гору, повернути довіру вартового реальним обов'язком; коротка північна дорога без пластини, або свідомий довший шлях за фахівцем. Не обіцяти обох.",
+      "author_enemy": "На T0 Варек і Орест останній раз бачені біля віхи; три форми, одна з полоненим; індивідуальні стани після цього не встановлені.",
+      "orest_known_day": 0,
+      "master_workers": "not_established_after_T0",
+      "isara_site": "not_established_after_T0",
+      "practice": "unknown_after_T0",
+      "plate_status": "unverified_no_custody",
+      "plate_detail": "Немає пластини в групі, місце матеріального предмета не підтверджене; лише питання ворога.",
+      "gate": "not_opened",
+      "throat": "not_established",
+      "anchor": "not_verified",
+      "stabilizer": "not_verified_in_entry",
+      "source_boundary": "Не імпортувати FAM-01 захоплення майстрів/обвал чи OD успіх оборони без окремо розгорнутого перебігу."
+    },
+    {
+      "id": "EX-011",
+      "kind": "early",
+      "package": "8.4а.2",
+      "day": 0,
+      "site": "LOC-05",
+      "focus": "CH-01",
+      "source_manifest": {
+        "exit": "EX-011",
+        "port": "IN-03",
+        "block_path": [
+          "OP-001",
+          "OP-003",
+          "OP-007",
+          "OP-010"
+        ],
+        "edge_path": [
+          "OE-002",
+          "OE-008",
+          "OE-015",
+          "OE-022"
+        ],
+        "state_tags": [
+          "DRAFT_SHARED_EARLY",
+          "EXPEDITION_GOAL_RUTA",
+          "I_WITNESSED_CAPTURE",
+          "LOCAL_ALTERNATE_HELP_AVAILABLE",
+          "LOCAL_DANGER_OBSERVED",
+          "MSG01_SENT",
+          "R_ANOMALY_OBSERVED",
+          "R_CHOICE_SHARE",
+          "R_DRAFT_EXISTS",
+          "R_S_CLUE_UNCERTAIN",
+          "R_S_STAIRS_CLUE",
+          "SOURCE01_SEEN",
+          "S_PARTIAL_EXTRACTS_ONLY",
+          "T_CAPTIVE_SEEN",
+          "T_CHOICE_RESCUE",
+          "T_LOCAL_GROUP_HELPED",
+          "T_NAME_HEARD",
+          "T_PLATE_QUERY_HEARD",
+          "T_REPORT_BASE",
+          "T_THREE_FORMS_OBSERVED",
+          "VIEW_RUTA_T0"
+        ],
+        "status": "interface_only"
+      },
+      "party": "Рута і Сейра в Олвірі; Терен біля Старої Віхи допоміг людям і відправив MSG-01.",
+      "knowledge": "Рута рано поділилась повною чернеткою, Сейра зіставила SRC-01. Самостійний слід, MSG-01 ще в дорозі; Рута не знає Варека/Ореста чи їх напрямку.",
+      "goal": "Дві дослідниці можуть обрати ранній виїзд із неповним доказом або витратити час на перевірену допомогу; Сейра має право визначити свою участь. Талем не дає пластину до обґрунтованої мети і згоди.",
+      "author_enemy": "Авторський T0: захоплення в LOC-03, не відомості Рути. Подальша дорога — кандидат незалежного перебігу.",
+      "orest_known_day": 0,
+      "master_workers": "not_established_after_T0",
+      "isara_site": "not_established_after_T0",
+      "practice": "unknown_after_T0",
+      "plate_status": "unverified_no_custody",
+      "plate_detail": "Нема фізичної передачі; не видавати SRC-01 за саму пластину.",
+      "gate": "not_opened",
+      "throat": "not_established",
+      "anchor": "not_verified",
+      "stabilizer": "not_verified_in_entry",
+      "source_boundary": "Не імпортувати FAM-01 захоплення майстрів/обвал чи OD успіх оборони без окремо розгорнутого перебігу."
+    },
+    {
+      "id": "EX-014",
+      "kind": "early",
+      "package": "8.4а.2",
+      "day": 0,
+      "site": "LOC-05",
+      "focus": "CH-01",
+      "source_manifest": {
+        "exit": "EX-014",
+        "port": "IN-03",
+        "block_path": [
+          "OP-001",
+          "OP-003",
+          "OP-007",
+          "OP-011",
+          "OP-014"
+        ],
+        "edge_path": [
+          "OE-002",
+          "OE-008",
+          "OE-016",
+          "OE-025",
+          "OE-031"
+        ],
+        "state_tags": [
+          "DRAFT_SHARED_LATER",
+          "EXPEDITION_GOAL_RUTA",
+          "I_WITNESSED_CAPTURE",
+          "LOCAL_ALTERNATE_HELP_AVAILABLE",
+          "LOCAL_DANGER_OBSERVED",
+          "MSG01_SENT",
+          "R_ANOMALY_OBSERVED",
+          "R_CHOICE_RECHECK",
+          "R_CHOICE_SHARE_LATER",
+          "R_DRAFT_EXISTS",
+          "R_SECOND_MEASUREMENT",
+          "R_S_CLUE_UNCERTAIN",
+          "R_S_STAIRS_CLUE",
+          "SOURCE01_SEEN",
+          "S_PARTIAL_EXTRACTS_ONLY",
+          "T_CAPTIVE_SEEN",
+          "T_CHOICE_RESCUE",
+          "T_LOCAL_GROUP_HELPED",
+          "T_NAME_HEARD",
+          "T_PLATE_QUERY_HEARD",
+          "T_REPORT_BASE",
+          "T_THREE_FORMS_OBSERVED",
+          "VIEW_RUTA_T0"
+        ],
+        "status": "interface_only"
+      },
+      "party": "Рута й Сейра в Олвірі; Терен передав MSG-01 і його пізні місця невідомі.",
+      "knowledge": "Після другого виміру Рута пізніше відкрила Сейрі чернетку і новий доказ; той самий SRC-01, ще без фізичної звістки. Різниця в підготовці і довірі, не автоматична образа.",
+      "goal": "Використати точніший локальний слід для конкретної перевірки в горах; врахувати внутрішньоденну затримку, не вигадувати цілу добу або чотири дні. Доступ до пластини лише через Талема.",
+      "author_enemy": "Авторський T0: захоплення в LOC-03. Друга перевірка не встановлює долю Варека чи Ореста.",
+      "orest_known_day": 0,
+      "master_workers": "not_established_after_T0",
+      "isara_site": "not_established_after_T0",
+      "practice": "unknown_after_T0",
+      "plate_status": "unverified_no_custody",
+      "plate_detail": "Нема фізичної передачі; запис і матеріальний предмет не тотожні.",
+      "gate": "not_opened",
+      "throat": "not_established",
+      "anchor": "not_verified",
+      "stabilizer": "not_verified_in_entry",
+      "source_boundary": "Не імпортувати FAM-01 захоплення майстрів/обвал чи OD успіх оборони без окремо розгорнутого перебігу."
+    },
+    {
+      "id": "EX-018",
+      "kind": "early",
+      "package": "8.4а.2",
+      "day": 4,
+      "site": "LOC-05",
+      "focus": "CH-01",
+      "source_manifest": {
+        "exit": "EX-018",
+        "port": "IN-03",
+        "block_path": [
+          "OP-001",
+          "OP-003",
+          "OP-007",
+          "OP-010",
+          "OP-013"
+        ],
+        "edge_path": [
+          "OE-002",
+          "OE-008",
+          "OE-015",
+          "OE-023",
+          "OE-029"
+        ],
+        "state_tags": [
+          "DRAFT_SHARED_EARLY",
+          "EXPEDITION_GOAL_RUTA",
+          "I_WITNESSED_CAPTURE",
+          "LOCAL_ALTERNATE_HELP_AVAILABLE",
+          "LOCAL_DANGER_OBSERVED",
+          "MSG01_AT_LOC04_RELAY",
+          "MSG01_AT_LOC05",
+          "MSG01_SENT",
+          "OLVIR_PLATE_QUERY_KNOWN",
+          "OLVIR_TARGET_THREAT_CREDIBLE",
+          "OLVIR_WARNING_SHARED",
+          "R_ANOMALY_OBSERVED",
+          "R_CHOICE_SHARE",
+          "R_DRAFT_EXISTS",
+          "R_S_CLUE_UNCERTAIN",
+          "R_S_REPORT_KNOWN",
+          "R_S_STAIRS_CLUE",
+          "SOURCE01_SEEN",
+          "S_PARTIAL_EXTRACTS_ONLY",
+          "T_CAPTIVE_SEEN",
+          "T_CHOICE_RESCUE",
+          "T_LOCAL_GROUP_HELPED",
+          "T_NAME_HEARD",
+          "T_PLATE_QUERY_HEARD",
+          "T_REPORT_BASE",
+          "T_THREE_FORMS_OBSERVED",
+          "VIEW_RUTA_T0",
+          "WAIT_AND_CHECK_LOCAL"
+        ],
+        "status": "interface_only"
+      },
+      "party": "Рута й Сейра фізично в Олвірі; майстер попереджений; склад групи не визначений. Tерен після відправлення звістки не встановлений.",
+      "knowledge": "MSG-01 фізично прибув T+4: ім'я Варека, захоплення Ореста, питання про Олвірський контрвзор. Самостійний слід SRC-01 до Сходів, не Varекове власне слово про Сходи. Попередження передано відповідальним.",
+      "goal": "Рута обирає експедицію замість залишитися захищати місто. Можливі переговори з Талемом про довірене наукове перевезення або безпечне збереження речі у місті; загроза конкретна, не дозволяти лише для майбутнього END.",
+      "author_enemy": "Останнє підтвердження для героїв — T0. Незалежний кандидат T+4: Варек і захоплені вже можуть бути на Сходах; це слід показати/перевірити, а не знати з MSG-01.",
+      "orest_known_day": 0,
+      "master_workers": "not_established_after_T0",
+      "isara_site": "not_established_after_T0",
+      "practice": "unknown_after_T0",
+      "plate_status": "unverified_no_custody",
+      "plate_detail": "Локальне джерело вказує на кандидат предмета у сховищі; спостереження та передання ще не здійснено.",
+      "gate": "not_opened",
+      "throat": "not_established",
+      "anchor": "not_verified",
+      "stabilizer": "not_verified_in_entry",
+      "source_boundary": "Не імпортувати FAM-01 захоплення майстрів/обвал чи OD успіх оборони без окремо розгорнутого перебігу."
+    },
+    {
+      "id": "BX-101",
+      "kind": "late_X01",
+      "package": "8.4а.3а",
+      "day": 16,
+      "site": "LOC-05",
+      "focus": "CH-01",
+      "source_manifest": {
+        "source": "CX-001",
+        "prior_route": "CA-009B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-101",
+          "BE-101A",
+          "BX-101"
+        ],
+        "facts": [
+          "deal_refused",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-101A",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-101",
+            "focus": "CH-02",
+            "information": "Терен і Ісара знають вимогу від Варека; Орест відомий живим."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-05",
+            "last_arrival": 15
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-05",
+            "last_arrival": 15
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-101",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-101",
+          "source": "CX-001",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 16,
+          "site": "LOC-05",
+          "title": "Відмова від торгу до дороги",
+          "carry": "Терен та Ісара фізично в Олвірі, Рута і Сейра почули їхнє свідчення; пластину видно особисто при Талемі. Орест, Марта, Данько в полоні на T+7, подальший стан невідомий; Варек не отримав альтернативну навичку. План здобути контрзахід, не віддати предмет. Не вважати опір автоматично успішним.",
+          "plate": "BG-PER-01",
+          "practice": "not_demonstrated",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Терен, Ісара, Рута й Сейра при Талемі в Олвірі; лише фізична присутність, не згода всіх іти.",
+      "knowledge": "Терен особисто чув вимогу Варека. Бачили реальний предмет при Талемі у T+16, не знають пізнішого стану Ореста.",
+      "goal": "Відмовились від обміну до дороги. Ісара може добровільно допомагати з базовим віхарством, не знає перевіреної сучасної відповіді; знайти альтернативу і вирішити з Талемом долю предмета.",
+      "author_enemy": "На T+7 Орест, Марта й Данько живі в полоні, Варек у LOC-09. Стан майстрів після T+7 невідомий фокальним; не переносити T+21 звільнення з гілки, де Ісара залишалася.",
+      "orest_known_day": 7,
+      "master_workers": "LOC-09:last_confirmed_captive_T7",
+      "isara_site": "LOC-05",
+      "practice": "not_demonstrated",
+      "plate_status": "BG-PER-01",
+      "plate_detail": "Фізична пластина у Талема; спостереження не означає отримання.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_last_confirmed_T7",
+      "anchor": "external_work_after_T7_pending",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "До T+16 Варек не отримав пластини та навченої заміни; про відмову дізнається лише через фізичний контакт/посильного, не в момент вибору."
+    },
+    {
+      "id": "BX-103",
+      "kind": "late_X01",
+      "package": "8.4а.3а",
+      "day": 18,
+      "site": "LOC-04",
+      "focus": "CH-02",
+      "source_manifest": {
+        "source": "CX-001",
+        "prior_route": "CA-009B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-101",
+          "BE-101B",
+          "BG-102",
+          "BE-102B",
+          "BG-103",
+          "BE-103A",
+          "BX-103"
+        ],
+        "facts": [
+          "T_departed",
+          "I_stays_voluntarily",
+          "terms_proposal",
+          "Ruta_heard_price",
+          "Ruta_transport_consent",
+          "Seira_companion",
+          "T_temp_custody",
+          "Korvin_conflict",
+          "guard_injured",
+          "T_kept_word",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-101B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          },
+          {
+            "event": "BE-102B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "CH-01",
+            "kind": "research_only"
+          },
+          {
+            "event": "BE-102B",
+            "day": 18,
+            "from": "CH-01",
+            "to": "CH-02",
+            "kind": "temporary_hold_only"
+          },
+          {
+            "event": "BE-103A",
+            "day": 18,
+            "from": "CH-02",
+            "to": "CH-01",
+            "kind": "return"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-101",
+            "focus": "CH-02",
+            "information": "Терен і Ісара знають вимогу від Варека; Орест відомий живим."
+          },
+          {
+            "scene": "BG-102",
+            "focus": "CH-01",
+            "information": "Рута і Сейра бачать предмет, знають письмову вимогу та відомості Терена; їхня мета не угода. MSG-02 та вимога Варека окремі; нічого не знають про поточний практичний тест."
+          },
+          {
+            "scene": "BG-103",
+            "focus": "CH-02",
+            "information": "Рута і Сейра бачили тимчасову передачу; Терен точно знає матеріальну річ та відсутність дозволу на угоду. Корвін не знає всіх умов Варека."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-09",
+            "last_arrival": 5
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-04",
+            "last_arrival": 18
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-04",
+            "last_arrival": 18
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-04",
+            "last_arrival": 18
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-103",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-103",
+          "source": "CX-001",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 18,
+          "site": "LOC-04",
+          "title": "Слово, якого він дотримався",
+          "carry": "Терен повернув короб Руті, вона має матеріальну пластину; Сейра з ними. Корвін і його люди на Ясеновій, пораненому допомогли, нова дорога ще потребує підготовки. Вони обрали дослідницьку експедицію, не передачу. Ісара на Сходах у своєму T+18 стані навчання, не знає рішення; Орест не звільнений.",
+          "plate": "CH-01",
+          "practice": "training_in_progress",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Рута, Терен, Сейра на Ясеновій. Пораненому допомогли; Корвін не знає всіх умов і не є автоматично союзником. Ісара на Сходах.",
+      "knowledge": "Терен особисто чув вимогу Варека. Свідки знають матеріальний предмет, обмежений дозвіл та конфлікт Корвіна. Немає нового повідомлення зі Сходів.",
+      "goal": "Терен дотримався довіри й повернув річ. Підготувати північний перехід у зміненій небезпеці; не повторювати відмову T+16. Сторонній тиск на Руту не стає дозволом передати пластину.",
+      "author_enemy": "Ісара навчається на T+18, Орест і двоє майстрів лишались при Вареку. Подальший T+21 тест/звільнення — майбутнє рішення; не автоматично.",
+      "orest_known_day": 7,
+      "master_workers": "LOC-09:captive_author_last_confirmed",
+      "isara_site": "LOC-09",
+      "practice": "training_in_progress",
+      "plate_status": "CH-01",
+      "plate_detail": "Фізична пластина у Рути, дозвіл Талема для дослідження/контрзаходу, не угоди.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_last_confirmed_T7",
+      "anchor": "external_work_candidate_in_progress",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "Варек очікує можливу доставку; Ісара не знає, що Терен відмовився. Дорога через Стару Віху потребує перевірки."
+    },
+    {
+      "id": "BX-104",
+      "kind": "late_X01",
+      "package": "8.4а.3б",
+      "day": 27,
+      "site": "LOC-01",
+      "focus": "CH-01",
+      "source_manifest": {
+        "source": "CX-001",
+        "prior_route": "CA-009B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-101",
+          "BE-101B",
+          "BG-102",
+          "BE-102B",
+          "BG-103",
+          "BE-103B",
+          "BG-104",
+          "BE-104A",
+          "BX-104"
+        ],
+        "facts": [
+          "T_departed",
+          "I_stays_voluntarily",
+          "terms_proposal",
+          "Ruta_heard_price",
+          "Ruta_transport_consent",
+          "Seira_companion",
+          "T_temp_custody",
+          "Korvin_conflict",
+          "guard_injured",
+          "T_betrayal",
+          "Ruta_sees_betrayal",
+          "I_training_observed",
+          "I_refused_final_test",
+          "workers_released",
+          "T_returned_plate",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-101B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          },
+          {
+            "event": "BE-102B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "CH-01",
+            "kind": "research_only"
+          },
+          {
+            "event": "BE-102B",
+            "day": 18,
+            "from": "CH-01",
+            "to": "CH-02",
+            "kind": "temporary_hold_only"
+          },
+          {
+            "event": "BE-104A",
+            "day": 27,
+            "from": "CH-02",
+            "to": "CH-01",
+            "kind": "return"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-101",
+            "focus": "CH-02",
+            "information": "Терен і Ісара знають вимогу від Варека; Орест відомий живим."
+          },
+          {
+            "scene": "BG-102",
+            "focus": "CH-01",
+            "information": "Рута і Сейра бачать предмет, знають письмову вимогу та відомості Терена; їхня мета не угода. MSG-02 та вимога Варека окремі; нічого не знають про поточний практичний тест."
+          },
+          {
+            "scene": "BG-103",
+            "focus": "CH-02",
+            "information": "Рута і Сейра бачили тимчасову передачу; Терен точно знає матеріальну річ та відсутність дозволу на угоду. Корвін не знає всіх умов Варека."
+          },
+          {
+            "scene": "BG-104",
+            "focus": "ANT-02",
+            "information": "Ісара знає реальний перебіг практики, не знає, що Терен забрав пластину. Орест бачив її навчання. Варек оцінює результати, не знає рішень у Ясеновій."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-01",
+            "last_arrival": 23
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-01",
+            "last_arrival": 24
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-104",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-104",
+          "source": "CX-001",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 27,
+          "site": "LOC-01",
+          "title": "Не стати заміною хранителя",
+          "carry": "Ісара відмовилась від остаточного тесту, пішла з Мартою й Даньком, T+23 вони в Рудній Брамі. Терен зустрів їх на T+24, розповів про пластину й повернув її Руті T+27 перед Сейрою. Не може купити Ореста лише предметом. Орест живий останнім свідченням на T+21, Варек його не звільнив. Рута знає порушення довіри; Ісара відмовилася від співпраці. Працювати над іншим контрзаходом від Рудної Брами, не починати експедицію T0.",
+          "plate": "CH-01",
+          "practice": "test_refused_not_demonstrated",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Рута, Сейра, Терен й Ісара в Рудній Брамі; Терен повернув річ, довіра пошкоджена. Майстри й Гнат вже в Кленовому Броді T+26, не в групі.",
+      "knowledge": "Терен особисто чув вимогу Варека. Відомості про навчання/Ореста датовано T+21; Терен бачить повернення пластини, Рута не знає всього внутрішнього перебігу.",
+      "goal": "Після відмови Ісари від тесту не робити її автоматично майстринею живого налаштування. Перевірити свідчення, свідомо отримати підтримку, шукати Ореста як людину, не ресурс.",
+      "author_enemy": "Варек в LOC-09, Орест живий останнім свідченням T+21. Ісара відмовилася від тесту; майстри вийшли. Зовнішня підготовка candidate T+21 не означає внутрішню готовність чи прохідність T+27.",
+      "orest_known_day": 21,
+      "master_workers": "LOC-02:released_arrived_T26",
+      "isara_site": "LOC-01",
+      "practice": "test_refused_not_demonstrated",
+      "plate_status": "CH-01",
+      "plate_detail": "Фізична пластина у Рути, дозвіл Талема для дослідження/контрзаходу, не угоди.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_candidate_last_confirmed_T21",
+      "anchor": "external_work_completed_candidate_T21_inner_unknown",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "Показати наслідки зради, не автоматичне пробачення. Свідчення Ісари має власне походження, стан Ореста після T+21 потребує перевірки."
+    },
+    {
+      "id": "BX-105",
+      "kind": "late_X01",
+      "package": "8.4а.3б",
+      "day": 27,
+      "site": "LOC-01",
+      "focus": "CH-01",
+      "source_manifest": {
+        "source": "CX-001",
+        "prior_route": "CA-009B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-101",
+          "BE-101B",
+          "BG-102",
+          "BE-102B",
+          "BG-103",
+          "BE-103B",
+          "BG-104",
+          "BE-104B",
+          "BG-105",
+          "BE-105A",
+          "BX-105"
+        ],
+        "facts": [
+          "T_departed",
+          "I_stays_voluntarily",
+          "terms_proposal",
+          "Ruta_heard_price",
+          "Ruta_transport_consent",
+          "Seira_companion",
+          "T_temp_custody",
+          "Korvin_conflict",
+          "guard_injured",
+          "T_betrayal",
+          "Ruta_sees_betrayal",
+          "I_training_observed",
+          "I_practical_test_passed_candidate",
+          "workers_released",
+          "O_last_alive_T21",
+          "T_heard_witnesses",
+          "T_late_refusal",
+          "plate_returned",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-101B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          },
+          {
+            "event": "BE-102B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "CH-01",
+            "kind": "research_only"
+          },
+          {
+            "event": "BE-102B",
+            "day": 18,
+            "from": "CH-01",
+            "to": "CH-02",
+            "kind": "temporary_hold_only"
+          },
+          {
+            "event": "BE-105A",
+            "day": 27,
+            "from": "CH-02",
+            "to": "CH-01",
+            "kind": "return"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-101",
+            "focus": "CH-02",
+            "information": "Терен і Ісара знають вимогу від Варека; Орест відомий живим."
+          },
+          {
+            "scene": "BG-102",
+            "focus": "CH-01",
+            "information": "Рута і Сейра бачать предмет, знають письмову вимогу та відомості Терена; їхня мета не угода. MSG-02 та вимога Варека окремі; нічого не знають про поточний практичний тест."
+          },
+          {
+            "scene": "BG-103",
+            "focus": "CH-02",
+            "information": "Рута і Сейра бачили тимчасову передачу; Терен точно знає матеріальну річ та відсутність дозволу на угоду. Корвін не знає всіх умов Варека."
+          },
+          {
+            "scene": "BG-104",
+            "focus": "ANT-02",
+            "information": "Ісара знає реальний перебіг практики, не знає, що Терен забрав пластину. Орест бачив її навчання. Варек оцінює результати, не знає рішень у Ясеновій."
+          },
+          {
+            "scene": "BG-105",
+            "focus": "CH-02",
+            "information": "Терен має свідчення Марти й Данька T+21, фізичну пластину і пам'ять про первісну умову; не знає точного тесту, який читач бачив з Ісариної перспективи. Рута й Сейра у Старій Вісі на T+24 перед виходом, вони не передавали згоду на обмін."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-09",
+            "last_arrival": 5
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-01",
+            "last_arrival": 24
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-105",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-105",
+          "source": "CX-001",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 27,
+          "site": "LOC-01",
+          "title": "Остання відмова від ціни",
+          "carry": "Ісара лишилась біля Варека після кандидатного випробування, Орест у полоні, світ знає лише про частковий тест; Марта й Данько в Кленовому Броді з Гнатом. Терен повернув фізичну пластину Руті T+27 і визнав зраду довіри. Рута і Сейра в Рудній Брамі; можливість контрзаходу існує, але не готова. Варек не отримав пластини, угоди нема.",
+          "plate": "CH-01",
+          "practice": "candidate_test_demonstrated_here_not_full_tuning",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Рута, Сейра, Терен у Рудній Брамі; майстри й Гнат в Кленовому Броді T+26. Ісара лишається на Сходах; не учасниця групи.",
+      "knowledge": "Терен особисто чув вимогу Варека. Відомості про навчання/Ореста датовано T+21; Терен бачить повернення пластини, Рута не знає всього внутрішнього перебігу.",
+      "goal": "Терен пізно відмовився від ціни й повернув пластину. Варек може мати частково перевірену кандидатну компетентність Ісари, але не матеріальну річ. Перевірити поточний доступ і її власну волю.",
+      "author_enemy": "Орест живий останнім свідченням T+21, Ісара лишилась біля Варека після кандидатного тесту; точний тест не відомий Теренові. Майстри в Кленовому Броді. Брама не відкрита.",
+      "orest_known_day": 21,
+      "master_workers": "LOC-02:released_arrived_T26",
+      "isara_site": "LOC-09",
+      "practice": "candidate_test_demonstrated_here_not_full_tuning",
+      "plate_status": "CH-01",
+      "plate_detail": "Фізична пластина у Рути, дозвіл Талема для дослідження/контрзаходу, не угоди.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_candidate_last_confirmed_T21",
+      "anchor": "external_work_completed_candidate_T21_inner_unknown",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "Частковий тест не рівний завершеному живому налаштуванню; не вважати Ісару безумовно покірною, зникнення пластини відоме лише через дійсний канал."
+    },
+    {
+      "id": "BX-201",
+      "kind": "late_X01",
+      "package": "8.4а.3а",
+      "day": 16,
+      "site": "LOC-05",
+      "focus": "CH-01",
+      "source_manifest": {
+        "source": "CX-002",
+        "prior_route": "CA-011B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-201",
+          "BE-201A",
+          "BX-201"
+        ],
+        "facts": [
+          "deal_refused",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-201A",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-201",
+            "focus": "ANT-02",
+            "information": "Ісара знає вимогу від Варека; Терен тільки з її прямої передачі. Варек не знає його присутності до її наступного повідомлення."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-05",
+            "last_arrival": 15
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-05",
+            "last_arrival": 15
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-201",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-201",
+          "source": "CX-002",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 16,
+          "site": "LOC-05",
+          "title": "Відмова від торгу до дороги",
+          "carry": "Терен та Ісара фізично в Олвірі, Рута і Сейра почули їхнє свідчення; пластину видно особисто при Талемі. Орест, Марта, Данько в полоні на T+7, подальший стан невідомий; Варек не отримав альтернативну навичку. План здобути контрзахід, не віддати предмет. Не вважати опір автоматично успішним.",
+          "plate": "BG-PER-01",
+          "practice": "not_demonstrated",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Терен, Ісара, Рута й Сейра при Талемі в Олвірі; лише фізична присутність, не згода всіх іти.",
+      "knowledge": "Терен знає первісну вимогу через Ісару; тільки вона чула Варека прямо. Бачили реальний предмет при Талемі у T+16, не знають пізнішого стану Ореста.",
+      "goal": "Відмовились від обміну до дороги. Ісара може добровільно допомагати з базовим віхарством, не знає перевіреної сучасної відповіді; знайти альтернативу і вирішити з Талемом долю предмета.",
+      "author_enemy": "На T+7 Орест, Марта й Данько живі в полоні, Варек у LOC-09. Стан майстрів після T+7 невідомий фокальним; не переносити T+21 звільнення з гілки, де Ісара залишалася.",
+      "orest_known_day": 7,
+      "master_workers": "LOC-09:last_confirmed_captive_T7",
+      "isara_site": "LOC-05",
+      "practice": "not_demonstrated",
+      "plate_status": "BG-PER-01",
+      "plate_detail": "Фізична пластина у Талема; спостереження не означає отримання.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_last_confirmed_T7",
+      "anchor": "external_work_after_T7_pending",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "До T+16 Варек не отримав пластини та навченої заміни; про відмову дізнається лише через фізичний контакт/посильного, не в момент вибору."
+    },
+    {
+      "id": "BX-203",
+      "kind": "late_X01",
+      "package": "8.4а.3а",
+      "day": 18,
+      "site": "LOC-04",
+      "focus": "CH-02",
+      "source_manifest": {
+        "source": "CX-002",
+        "prior_route": "CA-011B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-201",
+          "BE-201B",
+          "BG-202",
+          "BE-202B",
+          "BG-203",
+          "BE-203A",
+          "BX-203"
+        ],
+        "facts": [
+          "T_departed",
+          "I_stays_voluntarily",
+          "terms_proposal",
+          "Ruta_heard_price",
+          "Ruta_transport_consent",
+          "Seira_companion",
+          "T_temp_custody",
+          "Korvin_conflict",
+          "guard_injured",
+          "T_kept_word",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-201B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          },
+          {
+            "event": "BE-202B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "CH-01",
+            "kind": "research_only"
+          },
+          {
+            "event": "BE-202B",
+            "day": 18,
+            "from": "CH-01",
+            "to": "CH-02",
+            "kind": "temporary_hold_only"
+          },
+          {
+            "event": "BE-203A",
+            "day": 18,
+            "from": "CH-02",
+            "to": "CH-01",
+            "kind": "return"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-201",
+            "focus": "ANT-02",
+            "information": "Ісара знає вимогу від Варека; Терен тільки з її прямої передачі. Варек не знає його присутності до її наступного повідомлення."
+          },
+          {
+            "scene": "BG-202",
+            "focus": "CH-01",
+            "information": "Рута і Сейра бачать предмет, знають письмову вимогу та відомості Терена; їхня мета не угода. MSG-02 та вимога Варека окремі; нічого не знають про поточний практичний тест."
+          },
+          {
+            "scene": "BG-203",
+            "focus": "CH-02",
+            "information": "Рута і Сейра бачили тимчасову передачу; Терен точно знає матеріальну річ та відсутність дозволу на угоду. Корвін не знає всіх умов Варека."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-04",
+            "last_arrival": 18
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-04",
+            "last_arrival": 18
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-04",
+            "last_arrival": 18
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-203",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-203",
+          "source": "CX-002",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 18,
+          "site": "LOC-04",
+          "title": "Слово, якого він дотримався",
+          "carry": "Терен повернув короб Руті, вона має матеріальну пластину; Сейра з ними. Корвін і його люди на Ясеновій, пораненому допомогли, нова дорога ще потребує підготовки. Вони обрали дослідницьку експедицію, не передачу. Ісара на Сходах у своєму T+18 стані навчання, не знає рішення; Орест не звільнений.",
+          "plate": "CH-01",
+          "practice": "training_in_progress",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Рута, Терен, Сейра на Ясеновій. Пораненому допомогли; Корвін не знає всіх умов і не є автоматично союзником. Ісара на Сходах.",
+      "knowledge": "Терен знає первісну вимогу через Ісару; тільки вона чула Варека прямо. Свідки знають матеріальний предмет, обмежений дозвіл та конфлікт Корвіна. Немає нового повідомлення зі Сходів.",
+      "goal": "Терен дотримався довіри й повернув річ. Підготувати північний перехід у зміненій небезпеці; не повторювати відмову T+16. Сторонній тиск на Руту не стає дозволом передати пластину.",
+      "author_enemy": "Ісара навчається на T+18, Орест і двоє майстрів лишались при Вареку. Подальший T+21 тест/звільнення — майбутнє рішення; не автоматично.",
+      "orest_known_day": 7,
+      "master_workers": "LOC-09:captive_author_last_confirmed",
+      "isara_site": "LOC-09",
+      "practice": "training_in_progress",
+      "plate_status": "CH-01",
+      "plate_detail": "Фізична пластина у Рути, дозвіл Талема для дослідження/контрзаходу, не угоди.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_last_confirmed_T7",
+      "anchor": "external_work_candidate_in_progress",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "Варек очікує можливу доставку; Ісара не знає, що Терен відмовився. Дорога через Стару Віху потребує перевірки."
+    },
+    {
+      "id": "BX-204",
+      "kind": "late_X01",
+      "package": "8.4а.3б",
+      "day": 27,
+      "site": "LOC-01",
+      "focus": "CH-01",
+      "source_manifest": {
+        "source": "CX-002",
+        "prior_route": "CA-011B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-201",
+          "BE-201B",
+          "BG-202",
+          "BE-202B",
+          "BG-203",
+          "BE-203B",
+          "BG-204",
+          "BE-204A",
+          "BX-204"
+        ],
+        "facts": [
+          "T_departed",
+          "I_stays_voluntarily",
+          "terms_proposal",
+          "Ruta_heard_price",
+          "Ruta_transport_consent",
+          "Seira_companion",
+          "T_temp_custody",
+          "Korvin_conflict",
+          "guard_injured",
+          "T_betrayal",
+          "Ruta_sees_betrayal",
+          "I_training_observed",
+          "I_refused_final_test",
+          "workers_released",
+          "T_returned_plate",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-201B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          },
+          {
+            "event": "BE-202B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "CH-01",
+            "kind": "research_only"
+          },
+          {
+            "event": "BE-202B",
+            "day": 18,
+            "from": "CH-01",
+            "to": "CH-02",
+            "kind": "temporary_hold_only"
+          },
+          {
+            "event": "BE-204A",
+            "day": 27,
+            "from": "CH-02",
+            "to": "CH-01",
+            "kind": "return"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-201",
+            "focus": "ANT-02",
+            "information": "Ісара знає вимогу від Варека; Терен тільки з її прямої передачі. Варек не знає його присутності до її наступного повідомлення."
+          },
+          {
+            "scene": "BG-202",
+            "focus": "CH-01",
+            "information": "Рута і Сейра бачать предмет, знають письмову вимогу та відомості Терена; їхня мета не угода. MSG-02 та вимога Варека окремі; нічого не знають про поточний практичний тест."
+          },
+          {
+            "scene": "BG-203",
+            "focus": "CH-02",
+            "information": "Рута і Сейра бачили тимчасову передачу; Терен точно знає матеріальну річ та відсутність дозволу на угоду. Корвін не знає всіх умов Варека."
+          },
+          {
+            "scene": "BG-204",
+            "focus": "ANT-02",
+            "information": "Ісара знає реальний перебіг практики, не знає, що Терен забрав пластину. Орест бачив її навчання. Варек оцінює результати, не знає рішень у Ясеновій."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-01",
+            "last_arrival": 23
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-01",
+            "last_arrival": 24
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-204",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-204",
+          "source": "CX-002",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 27,
+          "site": "LOC-01",
+          "title": "Не стати заміною хранителя",
+          "carry": "Ісара відмовилась від остаточного тесту, пішла з Мартою й Даньком, T+23 вони в Рудній Брамі. Терен зустрів їх на T+24, розповів про пластину й повернув її Руті T+27 перед Сейрою. Не може купити Ореста лише предметом. Орест живий останнім свідченням на T+21, Варек його не звільнив. Рута знає порушення довіри; Ісара відмовилася від співпраці. Працювати над іншим контрзаходом від Рудної Брами, не починати експедицію T0.",
+          "plate": "CH-01",
+          "practice": "test_refused_not_demonstrated",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Рута, Сейра, Терен й Ісара в Рудній Брамі; Терен повернув річ, довіра пошкоджена. Майстри й Гнат вже в Кленовому Броді T+26, не в групі.",
+      "knowledge": "Терен знає первісну вимогу через Ісару; тільки вона чула Варека прямо. Відомості про навчання/Ореста датовано T+21; Терен бачить повернення пластини, Рута не знає всього внутрішнього перебігу.",
+      "goal": "Після відмови Ісари від тесту не робити її автоматично майстринею живого налаштування. Перевірити свідчення, свідомо отримати підтримку, шукати Ореста як людину, не ресурс.",
+      "author_enemy": "Варек в LOC-09, Орест живий останнім свідченням T+21. Ісара відмовилася від тесту; майстри вийшли. Зовнішня підготовка candidate T+21 не означає внутрішню готовність чи прохідність T+27.",
+      "orest_known_day": 21,
+      "master_workers": "LOC-02:released_arrived_T26",
+      "isara_site": "LOC-01",
+      "practice": "test_refused_not_demonstrated",
+      "plate_status": "CH-01",
+      "plate_detail": "Фізична пластина у Рути, дозвіл Талема для дослідження/контрзаходу, не угоди.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_candidate_last_confirmed_T21",
+      "anchor": "external_work_completed_candidate_T21_inner_unknown",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "Показати наслідки зради, не автоматичне пробачення. Свідчення Ісари має власне походження, стан Ореста після T+21 потребує перевірки."
+    },
+    {
+      "id": "BX-205",
+      "kind": "late_X01",
+      "package": "8.4а.3б",
+      "day": 27,
+      "site": "LOC-01",
+      "focus": "CH-01",
+      "source_manifest": {
+        "source": "CX-002",
+        "prior_route": "CA-011B",
+        "opening_entry": "EX-004",
+        "path": [
+          "BG-201",
+          "BE-201B",
+          "BG-202",
+          "BE-202B",
+          "BG-203",
+          "BE-203B",
+          "BG-204",
+          "BE-204B",
+          "BG-205",
+          "BE-205A",
+          "BX-205"
+        ],
+        "facts": [
+          "T_departed",
+          "I_stays_voluntarily",
+          "terms_proposal",
+          "Ruta_heard_price",
+          "Ruta_transport_consent",
+          "Seira_companion",
+          "T_temp_custody",
+          "Korvin_conflict",
+          "guard_injured",
+          "T_betrayal",
+          "Ruta_sees_betrayal",
+          "I_training_observed",
+          "I_practical_test_passed_candidate",
+          "workers_released",
+          "O_last_alive_T21",
+          "T_heard_witnesses",
+          "T_late_refusal",
+          "plate_returned",
+          "X-01_concrete"
+        ],
+        "plate_custody": [
+          {
+            "event": "city_T4",
+            "day": 4,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "physical_observation"
+          },
+          {
+            "event": "BE-201B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "BG-PER-01",
+            "kind": "identification"
+          },
+          {
+            "event": "BE-202B",
+            "day": 16,
+            "from": "BG-PER-01",
+            "to": "CH-01",
+            "kind": "research_only"
+          },
+          {
+            "event": "BE-202B",
+            "day": 18,
+            "from": "CH-01",
+            "to": "CH-02",
+            "kind": "temporary_hold_only"
+          },
+          {
+            "event": "BE-205A",
+            "day": 27,
+            "from": "CH-02",
+            "to": "CH-01",
+            "kind": "return"
+          }
+        ],
+        "focus_knowledge": [
+          {
+            "scene": "BG-201",
+            "focus": "ANT-02",
+            "information": "Ісара знає вимогу від Варека; Терен тільки з її прямої передачі. Варек не знає його присутності до її наступного повідомлення."
+          },
+          {
+            "scene": "BG-202",
+            "focus": "CH-01",
+            "information": "Рута і Сейра бачать предмет, знають письмову вимогу та відомості Терена; їхня мета не угода. MSG-02 та вимога Варека окремі; нічого не знають про поточний практичний тест."
+          },
+          {
+            "scene": "BG-203",
+            "focus": "CH-02",
+            "information": "Рута і Сейра бачили тимчасову передачу; Терен точно знає матеріальну річ та відсутність дозволу на угоду. Корвін не знає всіх умов Варека."
+          },
+          {
+            "scene": "BG-204",
+            "focus": "ANT-02",
+            "information": "Ісара знає реальний перебіг практики, не знає, що Терен забрав пластину. Орест бачив її навчання. Варек оцінює результати, не знає рішень у Ясеновій."
+          },
+          {
+            "scene": "BG-205",
+            "focus": "CH-02",
+            "information": "Терен має свідчення Марти й Данька T+21, фізичну пластину і пам'ять про первісну умову; не знає точного тесту, який читач бачив з Ісариної перспективи. Рута й Сейра у Старій Вісі на T+24 перед виходом, вони не передавали згоду на обмін."
+          }
+        ],
+        "positions": [
+          {
+            "actor": "ANT-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-02",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "ANT-03",
+            "site": "LOC-04",
+            "last_arrival": 0
+          },
+          {
+            "actor": "BG-PER-01",
+            "site": "LOC-05",
+            "last_arrival": 0
+          },
+          {
+            "actor": "CH-01",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "CH-02",
+            "site": "LOC-01",
+            "last_arrival": 24
+          },
+          {
+            "actor": "CH-05",
+            "site": "LOC-01",
+            "last_arrival": 27
+          },
+          {
+            "actor": "NPC-11",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "OP-WARDEN-01",
+            "site": "LOC-09",
+            "last_arrival": 4
+          },
+          {
+            "actor": "RS-PER-01",
+            "site": "LOC-01",
+            "last_arrival": 3
+          },
+          {
+            "actor": "RS-PER-03",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-04",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-07",
+            "site": "LOC-02",
+            "last_arrival": 26
+          },
+          {
+            "actor": "RS-PER-08",
+            "site": "LOC-05",
+            "last_arrival": 4
+          }
+        ],
+        "target": "BX-205",
+        "status": "crossing_pending",
+        "state": {
+          "id": "BX-205",
+          "source": "CX-002",
+          "crossing": "X-01",
+          "to": "FAM-03",
+          "day": 27,
+          "site": "LOC-01",
+          "title": "Остання відмова від ціни",
+          "carry": "Ісара лишилась біля Варека після кандидатного випробування, Орест у полоні, світ знає лише про частковий тест; Марта й Данько в Кленовому Броді з Гнатом. Терен повернув фізичну пластину Руті T+27 і визнав зраду довіри. Рута і Сейра в Рудній Брамі; можливість контрзаходу існує, але не готова. Варек не отримав пластини, угоди нема.",
+          "plate": "CH-01",
+          "practice": "candidate_test_demonstrated_here_not_full_tuning",
+          "terminal": false,
+          "status": "pending_8.6"
+        }
+      },
+      "party": "Рута, Сейра, Терен у Рудній Брамі; майстри й Гнат в Кленовому Броді T+26. Ісара лишається на Сходах; не учасниця групи.",
+      "knowledge": "Терен знає первісну вимогу через Ісару; тільки вона чула Варека прямо. Відомості про навчання/Ореста датовано T+21; Терен бачить повернення пластини, Рута не знає всього внутрішнього перебігу.",
+      "goal": "Терен пізно відмовився від ціни й повернув пластину. Варек може мати частково перевірену кандидатну компетентність Ісари, але не матеріальну річ. Перевірити поточний доступ і її власну волю.",
+      "author_enemy": "Орест живий останнім свідченням T+21, Ісара лишилась біля Варека після кандидатного тесту; точний тест не відомий Теренові. Майстри в Кленовому Броді. Брама не відкрита.",
+      "orest_known_day": 21,
+      "master_workers": "LOC-02:released_arrived_T26",
+      "isara_site": "LOC-09",
+      "practice": "candidate_test_demonstrated_here_not_full_tuning",
+      "plate_status": "CH-01",
+      "plate_detail": "Фізична пластина у Рути, дозвіл Талема для дослідження/контрзаходу, не угоди.",
+      "gate": "not_opened",
+      "throat": "not_collapsed_candidate_last_confirmed_T21",
+      "anchor": "external_work_completed_candidate_T21_inner_unknown",
+      "stabilizer": "candidate_with_Varek_last_seen_T0_not_verified_at_gate",
+      "source_boundary": "Частковий тест не рівний завершеному живому налаштуванню; не вважати Ісару безумовно покірною, зникнення пластини відоме лише через дійсний канал."
+    },
+    {
+      "id": "OD-X203B",
+      "kind": "late_X04",
+      "package": "8.4а.3б",
+      "day": 24,
+      "site": "LOC-05",
+      "focus": "CH-01",
+      "source_manifest": {
+        "entry": "EX-017",
+        "predecessor": "OP-013",
+        "path": [
+          "OD-201",
+          "OD-203",
+          "OD-X203B"
+        ],
+        "edges": [
+          "OD-E201B",
+          "OD-E203B"
+        ],
+        "outcome": "OD-X203B",
+        "type": "X-04",
+        "day": 24,
+        "site": "LOC-05",
+        "prior_manifest_ref": "EX-017",
+        "changes": {
+          "plate": "BG-PER-01@LOC-05:OD-S02",
+          "plate_verified": true,
+          "attack_defeated": true,
+          "document_seen": true,
+          "witness_current_day": 7,
+          "district": "defended"
+        },
+        "moves": [],
+        "enemy_route": [
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-03",
+            "to": "LOC-04",
+            "depart": 1,
+            "arrive": 3
+          },
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-04",
+            "to": "LOC-10",
+            "depart": 3,
+            "arrive": 4
+          },
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-10",
+            "to": "LOC-05",
+            "depart": 4,
+            "arrive": 7
+          }
+        ],
+        "positions": {
+          "CH-01": "LOC-05",
+          "CH-05": "LOC-05",
+          "BG-PER-01": "LOC-05",
+          "OD-PER-02": "LOC-05",
+          "ANT-01": "LOC-09",
+          "NPC-11": "LOC-09",
+          "OP-WARDEN-01": "LOC-09",
+          "RS-PER-08": "LOC-05",
+          "RS-PER-03": "LOC-09",
+          "RS-PER-07": "LOC-09"
+        },
+        "plate": "BG-PER-01@LOC-05:OD-S02",
+        "plate_knowledge": "verified_by_focal_party",
+        "practice": "not_established",
+        "orestate": "last_confirmed_capture_T0_to_focus",
+        "gate": "not_opened",
+        "terminal": false,
+        "author_state": {
+          "orest": "LOC-09:captive",
+          "master_workers": "LOC-09:last_confirmed_compelled_no_release",
+          "southern_messenger": "LOC-05:delivered_T4",
+          "second_messenger": "LOC-05:delivered_T15",
+          "other_warden_forms": "not_confirmed_after_LOC03",
+          "gate": "not_opened_missing_plate",
+          "known_to_focus": "only stated node/outcome knowledge",
+          "varek": "LOC-09"
+        },
+        "offstage_moves": []
+      },
+      "party": "Рута, Сейра, Нивен готові вирушити. Талем і варта лишаються з пластиною. Терен не встановлений.",
+      "knowledge": "Нивен особисто бачив зовнішній притвор на T+7, письмовий наказ датовано T+7, а не T+24; доставив T+15. Рута знає захоплення з MSG-01; не знає теперішньої Ісари.",
+      "goal": "Перевірити доступну матеріальну опору після захисту міста; не забирати пластину; не вводити магічний контрзахід зі старого письмового наказу. Стан дороги, Сходів і живих людей переперевірити.",
+      "author_enemy": "Варек і Орест у LOC-09 за author_state, роботи майстрів last_confirmed_compelled_no_release; Ісара не встановлена.",
+      "orest_known_day": 0,
+      "master_workers": "LOC-09:last_confirmed_compelled_no_release",
+      "isara_site": "not_established_after_T0",
+      "practice": "not_established",
+      "plate_status": "BG-PER-01",
+      "plate_detail": "BG-PER-01@LOC-05:OD-S02; охоронюваний склад, Талем не дозволив групі взяти предмет.",
+      "gate": "not_opened",
+      "throat": "personally_seen_T7_not_verified_T24",
+      "anchor": "external_work_T7_evidence_not_current",
+      "stabilizer": "candidate_with_Varek_not_verified_at_gate",
+      "source_boundary": "Дані OD про відбитий наступ доведені локально; стан Варека під горою не є відбитим наступом. Пластина не у групі; можливе майбутнє її переміщення лише новим фізичним маршрутом і дозволом."
+    },
+    {
+      "id": "OD-X303B",
+      "kind": "late_X04",
+      "package": "8.4а.3б",
+      "day": 24,
+      "site": "LOC-05",
+      "focus": "CH-02",
+      "source_manifest": {
+        "entry": "BX-102",
+        "predecessor": "CX-001",
+        "path": [
+          "OD-301",
+          "OD-303",
+          "OD-X303B"
+        ],
+        "edges": [
+          "OD-E301B",
+          "OD-E303B"
+        ],
+        "outcome": "OD-X303B",
+        "type": "X-04",
+        "day": 24,
+        "site": "LOC-05",
+        "prior_manifest_ref": "BX-102",
+        "changes": {
+          "plate": "BG-PER-01@LOC-05:OD-S02",
+          "korvin": "not_confirmed_to_focus",
+          "attack_defeated": true,
+          "document_seen": true,
+          "witness_current_day": 7,
+          "practice": "training_started_no_proof",
+          "district": "defended"
+        },
+        "moves": [],
+        "enemy_route": [
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-03",
+            "to": "LOC-04",
+            "depart": 1,
+            "arrive": 3
+          },
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-04",
+            "to": "LOC-10",
+            "depart": 3,
+            "arrive": 4
+          },
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-10",
+            "to": "LOC-05",
+            "depart": 4,
+            "arrive": 7
+          }
+        ],
+        "positions": {
+          "CH-01": "LOC-05",
+          "CH-05": "LOC-05",
+          "CH-02": "LOC-05",
+          "BG-PER-01": "LOC-05",
+          "ANT-03": "LOC-04",
+          "ANT-01": "LOC-09",
+          "ANT-02": "LOC-09",
+          "NPC-11": "LOC-09",
+          "RS-PER-03": "LOC-01",
+          "RS-PER-07": "LOC-01",
+          "OD-PER-02": "LOC-05",
+          "OP-WARDEN-01": "LOC-09",
+          "RS-PER-08": "LOC-05"
+        },
+        "plate": "BG-PER-01@LOC-05:OD-S02",
+        "plate_knowledge": "verified_by_focal_party",
+        "practice": "training_started_no_proof",
+        "orestate": "captive_last_confirmed_T7_to_focus_not_freed",
+        "gate": "not_opened",
+        "terminal": false,
+        "author_state": {
+          "orest": "LOC-09:captive",
+          "master_workers": "LOC-01:arrived_T23_released_T21",
+          "southern_messenger": "LOC-05:delivered_T4",
+          "second_messenger": "LOC-05:delivered_T15",
+          "other_warden_forms": "not_confirmed_after_LOC03",
+          "gate": "not_opened_missing_plate",
+          "known_to_focus": "only stated node/outcome knowledge",
+          "varek": "LOC-09"
+        },
+        "offstage_moves": [
+          {
+            "actor": "RS-PER-03",
+            "from": "LOC-09",
+            "to": "LOC-01",
+            "depart": 21,
+            "arrive": 23
+          },
+          {
+            "actor": "RS-PER-07",
+            "from": "LOC-09",
+            "to": "LOC-01",
+            "depart": 21,
+            "arrive": 23
+          }
+        ]
+      },
+      "party": "Терен, Рута, Нивен готові вирушити; Сейра добровільно лишається з Талемом і біля джерел/Міли. Не переносити її в групу.",
+      "knowledge": "Нивен особисто бачив зовнішній притвор на T+7, письмовий наказ датовано T+7, а не T+24; доставив T+15. Терен чув первісну вимогу прямо від Варека, але T+7 останнє підтвердження Ореста.",
+      "goal": "Перевірити доступну матеріальну опору після захисту міста; не забирати пластину; не вводити магічний контрзахід зі старого письмового наказу. Стан дороги, Сходів і живих людей переперевірити.",
+      "author_enemy": "Варек і Орест у LOC-09 за author_state; Ісара лишається при ньому, практика розпочата, доказу завершення нема. Майстри в Рудній Брамі з T+23, фокус цього не знає.",
+      "orest_known_day": 7,
+      "master_workers": "LOC-01:released_arrived_T23",
+      "isara_site": "LOC-09",
+      "practice": "training_started_no_proof",
+      "plate_status": "BG-PER-01",
+      "plate_detail": "BG-PER-01@LOC-05:OD-S02; охоронюваний склад, Талем не дозволив групі взяти предмет.",
+      "gate": "not_opened",
+      "throat": "personally_seen_T7_not_verified_T24",
+      "anchor": "external_work_T7_evidence_not_current",
+      "stabilizer": "candidate_with_Varek_not_verified_at_gate",
+      "source_boundary": "Дані OD про відбитий наступ доведені локально; стан Варека під горою не є відбитим наступом. Пластина не у групі; можливе майбутнє її переміщення лише новим фізичним маршрутом і дозволом."
+    },
+    {
+      "id": "OD-X403B",
+      "kind": "late_X04",
+      "package": "8.4а.3б",
+      "day": 24,
+      "site": "LOC-05",
+      "focus": "CH-02",
+      "source_manifest": {
+        "entry": "BX-202",
+        "predecessor": "CX-002",
+        "path": [
+          "OD-401",
+          "OD-403",
+          "OD-X403B"
+        ],
+        "edges": [
+          "OD-E401B",
+          "OD-E403B"
+        ],
+        "outcome": "OD-X403B",
+        "type": "X-04",
+        "day": 24,
+        "site": "LOC-05",
+        "prior_manifest_ref": "BX-202",
+        "changes": {
+          "plate": "BG-PER-01@LOC-05:OD-S02",
+          "korvin": "not_confirmed_to_focus",
+          "attack_defeated": true,
+          "document_seen": true,
+          "witness_current_day": 7,
+          "practice": "training_started_no_proof",
+          "district": "defended"
+        },
+        "moves": [],
+        "enemy_route": [
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-03",
+            "to": "LOC-04",
+            "depart": 1,
+            "arrive": 3
+          },
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-04",
+            "to": "LOC-10",
+            "depart": 3,
+            "arrive": 4
+          },
+          {
+            "actor": "OD-PER-01",
+            "from": "LOC-10",
+            "to": "LOC-05",
+            "depart": 4,
+            "arrive": 7
+          }
+        ],
+        "positions": {
+          "CH-01": "LOC-05",
+          "CH-05": "LOC-05",
+          "CH-02": "LOC-05",
+          "BG-PER-01": "LOC-05",
+          "ANT-03": "LOC-04",
+          "ANT-01": "LOC-09",
+          "ANT-02": "LOC-09",
+          "NPC-11": "LOC-09",
+          "RS-PER-03": "LOC-01",
+          "RS-PER-07": "LOC-01",
+          "OD-PER-02": "LOC-05",
+          "OP-WARDEN-01": "LOC-09",
+          "RS-PER-08": "LOC-05"
+        },
+        "plate": "BG-PER-01@LOC-05:OD-S02",
+        "plate_knowledge": "verified_by_focal_party",
+        "practice": "training_started_no_proof",
+        "orestate": "captive_last_confirmed_T7_to_focus_not_freed",
+        "gate": "not_opened",
+        "terminal": false,
+        "author_state": {
+          "orest": "LOC-09:captive",
+          "master_workers": "LOC-01:arrived_T23_released_T21",
+          "southern_messenger": "LOC-05:delivered_T4",
+          "second_messenger": "LOC-05:delivered_T15",
+          "other_warden_forms": "not_confirmed_after_LOC03",
+          "gate": "not_opened_missing_plate",
+          "known_to_focus": "only stated node/outcome knowledge",
+          "varek": "LOC-09"
+        },
+        "offstage_moves": [
+          {
+            "actor": "RS-PER-03",
+            "from": "LOC-09",
+            "to": "LOC-01",
+            "depart": 21,
+            "arrive": 23
+          },
+          {
+            "actor": "RS-PER-07",
+            "from": "LOC-09",
+            "to": "LOC-01",
+            "depart": 21,
+            "arrive": 23
+          }
+        ]
+      },
+      "party": "Терен, Рута, Нивен готові вирушити; Сейра добровільно лишається з Талемом і біля джерел/Міли. Не переносити її в групу.",
+      "knowledge": "Нивен особисто бачив зовнішній притвор на T+7, письмовий наказ датовано T+7, а не T+24; доставив T+15. Терен знає вимогу з Ісариних уст, не як особистий свідок; T+7 останнє підтвердження Ореста.",
+      "goal": "Перевірити доступну матеріальну опору після захисту міста; не забирати пластину; не вводити магічний контрзахід зі старого письмового наказу. Стан дороги, Сходів і живих людей переперевірити.",
+      "author_enemy": "Варек і Орест у LOC-09 за author_state; Ісара лишається при ньому, практика розпочата, доказу завершення нема. Майстри в Рудній Брамі з T+23, фокус цього не знає.",
+      "orest_known_day": 7,
+      "master_workers": "LOC-01:released_arrived_T23",
+      "isara_site": "LOC-09",
+      "practice": "training_started_no_proof",
+      "plate_status": "BG-PER-01",
+      "plate_detail": "BG-PER-01@LOC-05:OD-S02; охоронюваний склад, Талем не дозволив групі взяти предмет.",
+      "gate": "not_opened",
+      "throat": "personally_seen_T7_not_verified_T24",
+      "anchor": "external_work_T7_evidence_not_current",
+      "stabilizer": "candidate_with_Varek_not_verified_at_gate",
+      "source_boundary": "Дані OD про відбитий наступ доведені локально; стан Варека під горою не є відбитим наступом. Пластина не у групі; можливе майбутнє її переміщення лише новим фізичним маршрутом і дозволом."
+    }
+  ],
+  "movement": [
+    {
+      "entry": "EX-005",
+      "site": "LOC-03",
+      "day": 0,
+      "nominal_days": 4,
+      "earliest_unconditional_math": 4,
+      "route": [
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 0
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 2
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 3
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 4
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "EX-011",
+      "site": "LOC-05",
+      "day": 0,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 8,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 0
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 2
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 4
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 6
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 7
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 8
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "EX-014",
+      "site": "LOC-05",
+      "day": 0,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 8,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 0
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 2
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 4
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 6
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 7
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 8
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "EX-018",
+      "site": "LOC-05",
+      "day": 4,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 12,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 4
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 6
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 8
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 10
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 11
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 12
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-101",
+      "site": "LOC-05",
+      "day": 16,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 24,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 16
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 18
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 20
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 22
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 23
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 24
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-103",
+      "site": "LOC-04",
+      "day": 18,
+      "nominal_days": 6,
+      "earliest_unconditional_math": 24,
+      "route": [
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 18
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 20
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 22
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 23
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 24
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-104",
+      "site": "LOC-01",
+      "day": 27,
+      "nominal_days": 1,
+      "earliest_unconditional_math": 28,
+      "route": [
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 27
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 28
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-105",
+      "site": "LOC-01",
+      "day": 27,
+      "nominal_days": 1,
+      "earliest_unconditional_math": 28,
+      "route": [
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 27
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 28
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-201",
+      "site": "LOC-05",
+      "day": 16,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 24,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 16
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 18
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 20
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 22
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 23
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 24
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-203",
+      "site": "LOC-04",
+      "day": 18,
+      "nominal_days": 6,
+      "earliest_unconditional_math": 24,
+      "route": [
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 18
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 20
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 22
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 23
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 24
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-204",
+      "site": "LOC-01",
+      "day": 27,
+      "nominal_days": 1,
+      "earliest_unconditional_math": 28,
+      "route": [
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 27
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 28
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "BX-205",
+      "site": "LOC-01",
+      "day": 27,
+      "nominal_days": 1,
+      "earliest_unconditional_math": 28,
+      "route": [
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 27
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 28
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "OD-X203B",
+      "site": "LOC-05",
+      "day": 24,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 32,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 24
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 26
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 28
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 30
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 31
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 32
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "OD-X303B",
+      "site": "LOC-05",
+      "day": 24,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 32,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 24
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 26
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 28
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 30
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 31
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 32
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    },
+    {
+      "entry": "OD-X403B",
+      "site": "LOC-05",
+      "day": 24,
+      "nominal_days": 8,
+      "earliest_unconditional_math": 32,
+      "route": [
+        {
+          "site": "LOC-05",
+          "earliest_if_depart_at_entry": 24
+        },
+        {
+          "site": "LOC-04",
+          "earliest_if_depart_at_entry": 26
+        },
+        {
+          "site": "LOC-03",
+          "earliest_if_depart_at_entry": 28
+        },
+        {
+          "site": "LOC-02",
+          "earliest_if_depart_at_entry": 30
+        },
+        {
+          "site": "LOC-01",
+          "earliest_if_depart_at_entry": 31
+        },
+        {
+          "site": "LOC-09",
+          "earliest_if_depart_at_entry": 32
+        }
+      ],
+      "status": "lower_bound_only_not_actual_departure",
+      "note": "Потрібні згода групи, підготовка, стан переправи/шляху та фізична поява. Не давати ці дати як гарантовану появу."
+    }
+  ],
+  "rules": [
+    "Єдиний затверджений фундамент нової роботи — MAG-011 і MAG-012. Усі ST-M*/ST-C* — робочі способи реалізації, не канонічна фізика до матеріального доведення; не вважати певними майбутні події.",
+    "Фізичне місце, актуальний день, власність/довірене тримання, пошкодження та знання — різні поля. Спостереження, копія, перевірка і передача не тотожні. Фокальна група знає лише факти, які пережила чи отримала фізично.",
+    "При переході між пакетами не змінювати стан без конкретної події і часу. Дві версії CX-001/002 зберігають походження знання.",
+    "Робоча подорож за картою — нижня межа, не оголошене прибуття. Навіть на T+32 недоступна автоматична пластина у Варека; незалежні події мають бути розгорнуті до цієї дати.",
+    "Відкрита Брама не зачиняється просто від вилучення пластини/осердя. Усі кульмінації цього пакета, крім END-12, проектуються до відкриття або після окремо доведеного припинення, яке поки не встановлено.",
+    "Не робити Сходи технічною екскурсією: герої бачать фізичні ознаки під час небезпеки; видима сцена має рішення, живий мотив і наслідок. Авторські умови не з'являються у книзі як рахунок."
+  ],
+  "mechanics": [
+    {
+      "id": "ST-M01",
+      "refs": [
+        "MR-01",
+        "MAG-012"
+      ],
+      "title": "Три замки і два режими",
+      "approved_part": "Спільні фізичні опори, осердя та матеріальна пластина в режимах відкриття і контрпечаті, принцип MAG-012.",
+      "proposal": "Розлом Старої Віхи дав Варекові матеріальну присутність; P і C зберігають дві зв'язані ланки. У C один фізичний контур має два взаємовиключні режими: розімкнення для проходу або обернене утримання; не таємний четвертий ключ. Вибір режиму потребує переналаштування опор, не зміни напису чи вимови слова. Після пошкодження внутрішньої опори ця пара більше не працює ні в одному режимі.",
+      "demonstration": "У старому зображенні дві постаті стоять по різні боки візерунку: Сейра знаходить опис двох напрямів, Рута перевіряє слід у P. Зіставлення показує два режими, але не вчить виконати їх. У C перевіряють фізичну структуру.",
+      "limit": "T−115 історія окремо; не заявляти точну геометрію давньої печаті до перевірки. Два режими стосуються тільки цієї Брами."
+    },
+    {
+      "id": "ST-M02",
+      "refs": [
+        "MR-02",
+        "MAG-011",
+        "MAG-012"
+      ],
+      "title": "Осердя, яке Варек мусить берегти",
+      "approved_part": "Осердя необхідне обом режимам за MAG-012.",
+      "proposal": "Осердя — відламок першої ланки, стабілізує матеріальне повернення Варека, потім установлюється в C. Варек носить/охороняє його до підготовки, у робочому положенні його можна дістати лише після реального контакту; зняття перериває цикл, не вбиває Варека миттєво. Без осердя і відповідної опори він не відкриває Браму. Точний стан після відриву від його присутності не визначати смертельним таймером.",
+      "demonstration": "На T0 видимий відламок або принесена фізична звістка; пізніше у залі він утримує форму тільки коли на місці. Варек ризикує захищати його не тому, що герой назвав слабкість.",
+      "limit": "Не припускати, що його вилучення автоматично перетворює людину на в'язня. Не створювати готове осердя у спорядженні героїв."
+    },
+    {
+      "id": "ST-M03",
+      "refs": [
+        "MR-03",
+        "MAG-011",
+        "MAG-012"
+      ],
+      "title": "Справжня пластина, не її малюнок",
+      "approved_part": "Потрібна фізична пластина; однакова вимога в обох режимах.",
+      "proposal": "Талем охороняє єдину відому придатну пластину. На ній матеріальний відбиток конфігурації, читабельний частково; запис відомостей не має робочих властивостей. У C вона повинна фізично опинитись у посадковому місці з правильним актуальним налаштуванням. Копії/заміни в теперішній кампанії не підготовлені. Передача має згоду або реальний вчинок викрадення/примусу, окреме походження і час.",
+      "demonstration": "У Талема Сейра читає знак у власній копії, Рута бачить різницю відгуку оригіналу; у C копія не дає відповіді. Ризик не пояснюють як інвентар читача.",
+      "limit": "OD-X групи не мають пластини, BX-01 тільки бачать; не підмінювати дозвіл на дослідження передачею Варекові."
+    },
+    {
+      "id": "ST-M04",
+      "refs": [
+        "MR-04",
+        "MAG-011",
+        "MAG-003",
+        "MAG-005"
+      ],
+      "title": "Живе налаштування й перевірена компетентність",
+      "approved_part": "Тривале навчання і перевірка на актуальній опорі, а не кров, пам'ять або формула.",
+      "proposal": "Орест знає практику сучасної опори, але має фізично виконати потрібну дію і погодитися (або діяти під примусом; може саботувати). Ісара вже знає загальні прийоми, її T+8—20 практика відрізняє два локальні відгуки через повторення, виправлення та незалежний контроль Ореста; T+21 (лише відповідний BX/BG) може самостійно відтворити відповідь без підказки. Це доказ компетентності для зовнішнього вузла, не повний цикл і не проста сумісність з будь-яким майбутнім пошкодженням. Під час фактичного запуску потрібна перевірка відповіді P з реальним з'єднанням C та матеріалом; після зміни стану повторити. Рута частково навчена віхарства: може вести діагностику й другу підготовлену дію лише після локального показу/перевірки, не миттєво заміняє Ореста. Сейра читає джерело, Терен утримує фізичний шлях; не виконують непідготовлену магію.",
+      "demonstration": "Орест помічає хибний відгук та зупиняє руку; Ісара повторює спостереження в іншому стані. Сейра зіставляє історичний знак, Рута має сумнів і просить перевірку. Допомога не тотожна керуванню.",
+      "limit": "Навіть candidate test BX-105/205 не є `live_alignment_verified` для повного запуску. BX-104/204 відмова, BX101/201 не вчилися; OD-X practice no proof. BG END-04 лишається лише матеріальним обміном після сумісного тесту; точний тест ще крок 9."
+    },
+    {
+      "id": "ST-M05",
+      "refs": [
+        "MR-05",
+        "MR-18",
+        "MAG-011"
+      ],
+      "title": "Відкриття: підготовка, жива відповідь, безперервна дія",
+      "approved_part": "Обидві опори, пластина, осердя й актуальне налаштування; одна пластина не працює сама.",
+      "proposal": "Встановити C доступним фізично та P з актуальним відгуком; поставити справжню пластину й осердя в C, використати потік ладу через обидві справні опори (звичайний ресурс, який готують, не нескінченний). Один фахівець у P веде живе налаштування, Варек в C виконує свою частину; реакція підтверджується наперед узгодженим звичайним сигналом і видимою відповіддю. Потрібна одна повна варта без перерви (~3 години кандидат). Переривання до завершення повертає у стан підготовки, а не в відкриття. Зміна пошкодженої опори потребує повторної перевірки. Після відкриття стан інший: втрата пластиною не автоматично закриває вже активний контур.",
+      "demonstration": "Три виразні етапи освітлення/звуку в C, зупинені при перерві; герої бачать, що дія ще не закінчена й що треба зробити. Вибір не таймер для читача.",
+      "limit": "Точний час, геометрія, спосіб сигналу й ресурс залишаються кандидатними; не завершувати цикл, коли один оператор покинув місце чи потрібний предмет відсутній."
+    },
+    {
+      "id": "ST-M06",
+      "refs": [
+        "MR-06",
+        "MR-10",
+        "MAG-009",
+        "MAG-010"
+      ],
+      "title": "Що означає перемога Варека",
+      "approved_part": "Часова магія допускається; точні закони подорожі OPEN-012 не затверджені.",
+      "proposal": "Перший доказ END-12 — реальне відкриття підготовленого контуру і керований локальний часовий вплив на обмежену ділянку поруч з C, який Варек підтримує з межі підготовленої опори. У межі всі тіла й процеси сповільнюються, не вибірково тільки вороги; Варек не може одночасно бути поза й усередині, підтримувати поле та чинити несумісну дію. Він використовує цей ефект, щоб фактично позбавити конкретну групу доступного виходу, а звичайні союзники утримують контроль над зовнішнім проходом. Герої поза полем відступають; чітко показати живих/полонених і наслідок. Немає відкриття H1, перепису минулого або нової історії без TIME.",
+      "demonstration": "На межі пил падає в нормальному часі, а в полі рухи сповільнюються; ворог утримує лише конкретний простір, не світ. За межею герой має власну волю.",
+      "limit": "Перша дія влади кандидатна, матеріально перевірити; жодної всемогутності, миттєвих смертей чи скасування втрат. Якщо конкретний наслідок не доведено — END-12 не готовий."
+    },
+    {
+      "id": "ST-M07",
+      "refs": [
+        "MR-07",
+        "MR-18",
+        "MR-20"
+      ],
+      "title": "Перерва не дорівнює перемозі",
+      "approved_part": "Необхідні передумови MAG-011 та два режими MAG-012.",
+      "proposal": "Перед відкриттям можна позбавити ворога доступу до предмета, роботи фахівця, актуального з'єднання або джерела. Зірвана поточна спроба є доведеним наслідком лише якщо немає підготовленої заміни/негайного повтору; Варек спрямовує доступні фізичні сили на повернення втраченого, дізнається через наявні канали. Коротке переривання відкидає до підготовки, не запечатує його.",
+      "demonstration": "Ісара зупиняє налаштування на хибній відповіді; Варек не може просто промовити інше закляття, але вимагає контрольний вимір або змінює план.",
+      "limit": "Не використовувати відсутність знання як відсутність речі. Вже відкритий контур потребує окремого способу закриття; в цьому пакеті не видавати його за доведений."
+    },
+    {
+      "id": "ST-M08",
+      "refs": [
+        "MR-08",
+        "MAG-012"
+      ],
+      "title": "Друга печать: підготовка і справжнє утримання",
+      "approved_part": "Протилежний режим тих самих фізичних опор, осердя та пластини; Варек мусить фізично лишитися у межі утримання до замикання.",
+      "proposal": "Поки Брама неактивна, підготувати обидві опори для контррежиму (за моделлю одна повна варта; може бути підготовлено раніше при доведеному доступі); встановити обидва матеріальні компоненти, актуальну живу контрвідповідь і двох навчених операторів, які фактично стоять у P та на зовнішньому краю C. Треті особи не маги, але забезпечують допомогу, фізичну перешкоду, порятунок/відхід. Після підготовки потрібно втримати Варека всередині обмеженої області C у фінальній фазі (кандидат: три послідовні відгуки, кілька хвилин, не три години фізичного двобою). Варек може вийти до замикання або перервати дію: це провал, не печать. Успішний контур відсікає саме матеріальну присутність і прив'язує її, не вбиває; підтвердження через його фізичне зникнення/утримувальний відгук та незалежний повторний вимір P/C після припинення роботи операторів. Перевірити відсутність негайного самостійного виходу; відгомін ще може бути обмеженим як PAST-06, не обіцяти довічної гарантії.",
+      "demonstration": "Варек не хоче входити — йому потрібна річ і шлях, герої ризикують реальною зустріччю, а не запрошенням словами. Вони мають втримати його звичайними фізичними умовами або підготовленим доступним захистом, який треба довести в сцені; якщо він переступив межу до кінця, світло згасає, герої мусять обрати інший шлях.",
+      "limit": "Не застосувати при активній Брамі без окремого доведеного припинення. Вимоги осердя/пластини/співпраці не зникають. Просторове утримання, час, два оператори і доказ — кандидати для фізичної ревізії."
+    },
+    {
+      "id": "ST-M09",
+      "refs": [
+        "MR-09",
+        "MAG-012"
+      ],
+      "title": "Брама без ключа: справжня втрата дива",
+      "approved_part": "Незворотне пошкодження унікальної внутрішньої опори позбавляє Варека та героїв доступу до цієї Брами, не знищує інші законні часові можливості.",
+      "proposal": "Окремий унікальний внутрішній контур C містить матеріальну, невідтворну в цій конструкції опору. Група може досягти її і свідомо зробити незворотно непридатною до узгодження, але спосіб залежить від фізичного доступу та встановленого стану, не вибухові інструкції чи чудо; пошкодження підтверджують видимий розрив і невдалий контрольний відгук P/C, не чутка. До дії Сейра/Рута наочно засвідчують унікальність і те, що обидва режими стануть недоступні. Вивести людей зі зруйнованої ділянки; Орест і інші не телепортуються. Варек може вижити, втрата конкретної Брами незворотна. Пошкоджена пластина блокує поточний запуск, але не тотожна цьому фіналу без випадку безповоротної втрати цієї Брами.",
+      "demonstration": "Сейра бачить останнє збережене свідчення про місце, Рута вирішує, чи віддати доступ до дива. На місці після дії не відгукується навіть перевірена пластина; обидва режими недоступні.",
+      "limit": "Перед відкриттям — достатньо доведеного розриву; після відкриття потрібне окреме правило закриття. Не оголошувати знищеними історичні відбитки або іншу магію."
+    },
+    {
+      "id": "ST-M10",
+      "refs": [
+        "MR-10",
+        "MR-11",
+        "MR-12",
+        "MAG-009"
+      ],
+      "title": "Варек небезпечний, але не безмежний",
+      "approved_part": "Магія має ціну, матеріальні межі, не дає всюдисущості.",
+      "proposal": "За встановленої активної опори Варек здатен на короткий локальний часовий імпульс, видимий у падінні пилу/рідини; потрібні концентрація та пауза, він не підтримує одночасно імпульс і цикл. Порожні Вартові — три спочатку бачені матеріальні форми; одна фізично супроводжує Варека, дві інші не телепортуються. Форми займають простір, можуть тиснути й травмувати, але їх можна затримувати перешкодою; конкретне розсіяння через пошкоджену/від'єднану мітку можливе лише після демонстрації істинної мітки, не довільно ударом. Не генерувати додаткові форми без показаного процесу й ресурсу. Варек керує тільки локально або через підготовлений зв'язок; нема знання вмісту думок.",
+      "demonstration": "Терен бачить, як одна форма не проходить крізь перешкоду, але відновлюється при збереженій мітці; Рута перевіряє саме слід мітки. У P імпульс зачіпає всіх у межі, поза нею тримається звичайний час.",
+      "limit": "Точна тривалість і межа у сцені потребують встановлення; не дозволяти Вартовому з'явитися в іншому місці без дороги або відомого зв'язку, не змушувати героїв перемагати без підготовки."
+    },
+    {
+      "id": "ST-M11",
+      "refs": [
+        "MR-07",
+        "MR-18",
+        "PROP-020",
+        "PROP-021"
+      ],
+      "title": "Тріщина, рама та рішення майстрів",
+      "approved_part": "Основний принцип MAG-011; необхідний актуальний доступ.",
+      "proposal": "Рама P — звичайна підготовлена конструкція, необхідна для стійкого з'єднання з нерівною поверхнею у визначеній поточній конфігурації, не світова магічна реліквія. Поки її нема, Орест може спостерігати, але не завершити робоче налаштування цієї конфігурації. Заміна вимагає матеріалу, фахівців і часу. Для END-02 конкретно довести, що в гілці з обвалом вона незамінна в доступний період; у BG/пізніх FAM03 підготовлена повільніша робоча зона і новий актуальний стан треба перевірити. Марта і Данько можуть відмовитись працювати під тріщиною, Варек цінує живу працю; їх звільнення залежить від фактичної власної угоди/мотивації, не від єдиної дати.",
+      "demonstration": "Робітниця зупиняє огляд при тріщині, показує небезпеку; тимчасовий відгук збивається при зсуві рами. Успішна підготовка або відмови дають різні фізичні стани.",
+      "limit": "END-02 ще не активований: затвердити точну функцію і матеріальну причинність у кроці 9. Не переносити CA-A обвал в BX/OD."
+    },
+    {
+      "id": "ST-M12",
+      "refs": [
+        "MR-20",
+        "MR-14",
+        "MR-15",
+        "MR-16",
+        "MAG-010",
+        "MAG-012"
+      ],
+      "title": "Часовий шлях не виправляє цей конфлікт автоматично",
+      "approved_part": "Подорожі часом залишаються допустимими; знищення цієї опори не скасовує інших законних способів.",
+      "proposal": "До OPEN-012 не визначати адресу, H1, повернення чи відбиток T−115 як активний вихід. У C може бути історична ознака минулої печаті, але не готовий портал. Після END-10 не заявляти ні наявний доступ до окремого часового контуру, ні його знищення без фізичного зв'язку; у FAM-06 окреме доведення.",
+      "demonstration": "Сейра читає слід давнього майстра; читач має питання про минуле, але не переходить у нього за самим малюнком.",
+      "limit": "OPEN-012 не закрито MAG-012. END-21–24 умовні, жодного автоматичного перенесення/воскресіння."
+    }
+  ],
+  "contracts": [
+    {
+      "id": "ST-C01",
+      "title": "Початкове фактичне відкриття",
+      "rule": "AND",
+      "required": [
+        "mode_open",
+        "gate_inactive",
+        "inner_anchor_intact",
+        "outer_anchor_ready",
+        "physical_access_P_C",
+        "true_plate_physically_seated",
+        "stabilizer_physically_seated",
+        "live_alignment_actual_verified",
+        "two_required_operators_present",
+        "lad_resource_ready",
+        "uninterrupted_activation_cycle",
+        "opening_physically_confirmed"
+      ],
+      "meaning": "Розширення SC-01: відсутність одного ресурсу/оператора блокує запуск, а фізичний відгук підтверджує його завершення.",
+      "status": "candidate_contract"
+    },
+    {
+      "id": "ST-C02",
+      "title": "Повторна печать",
+      "rule": "AND",
+      "required": [
+        "mode_counterseal",
+        "gate_inactive",
+        "inner_anchor_intact",
+        "outer_anchor_ready",
+        "physical_access_P_C",
+        "true_plate_physically_seated",
+        "stabilizer_physically_seated",
+        "live_counteralignment_actual_verified",
+        "two_trained_operators_present",
+        "lad_resource_ready",
+        "counter_preparation_completed",
+        "varek_inside_capture_boundary_for_entire_lock",
+        "uninterrupted_final_lock",
+        "containment_verified",
+        "no_immediate_exit_verified"
+      ],
+      "meaning": "Розширення SC-03. Утримання Варека до фактичного замикання, після якого перевіряється стабільність.",
+      "status": "candidate_contract"
+    },
+    {
+      "id": "ST-C03",
+      "title": "Незворотне блокування саме цієї Брами",
+      "rule": "AND",
+      "required": [
+        "gate_inactive",
+        "inner_anchor_physically_reached",
+        "uniqueness_demonstrated",
+        "irreversible_anchor_damage_confirmed",
+        "both_modes_unavailable_verified",
+        "no_prepared_equivalent",
+        "decision_cost_understood",
+        "party_escape_confirmed"
+      ],
+      "meaning": "END-10: незворотність, ціна і фактичний вихід, не просте падіння рами чи зірваний цикл.",
+      "status": "candidate_contract"
+    },
+    {
+      "id": "ST-C04",
+      "title": "Втрачений доступ, врятовані живі",
+      "rule": "AND",
+      "required": [
+        "expedition_source_identified",
+        "material_danger_demonstrated",
+        "no_feasible_both_rescue_and_preserve",
+        "people_actually_rescued",
+        "specific_source_or_access_lost",
+        "no_immediate_retrievable_route",
+        "party_safe",
+        "unfinished_knowledge_bounded"
+      ],
+      "meaning": "END-11: не знищено саме унікальну внутрішню опору обома режимами, інакше оцінити END-10; мета знання/контрзаходу втрачена, але люди врятовані.",
+      "status": "candidate_contract"
+    },
+    {
+      "id": "ST-C05",
+      "title": "Стратегічна поразка від відкритої Брами",
+      "rule": "AND",
+      "required": [
+        "opening_physically_confirmed",
+        "gate_currently_open_under_varek",
+        "first_limited_exercise_confirmed",
+        "physical_consequence_for_specific_people",
+        "resistance_attempt_resolved",
+        "no_immediate_required_continuation",
+        "remaining_people_fate_bounded"
+      ],
+      "meaning": "END-12: саме фактичний новий стан і перша дія, не прогноз; локальний наслідок не потребує переходу H1.",
+      "status": "candidate_contract"
+    },
+    {
+      "id": "ST-C06",
+      "title": "Практична локальна компетентність",
+      "rule": "AND",
+      "required": [
+        "general_training_established",
+        "long_site_practice_completed",
+        "different_states_observed",
+        "error_corrected_and_repeated",
+        "independent_control_comparison",
+        "unassisted_response_reproduced",
+        "actual_setup_identified"
+      ],
+      "meaning": "Перевіряє навичку в конкретному стані, не заміняє повний цикл ST-C01 або ST-C02; зміна опори потребує актуальної перевірки.",
+      "status": "candidate_contract"
+    },
+    {
+      "id": "ST-C07",
+      "title": "Зрив саме поточної спроби",
+      "rule": "AND",
+      "required": [
+        "needed_precondition_missing_or_cycle_interrupted",
+        "no_prepared_replacement_in_time",
+        "cannot_resume_this_attempt",
+        "result_physically_verified"
+      ],
+      "meaning": "SC-02, не ув'язнення і не загальне зникнення магії.",
+      "status": "candidate_contract"
+    }
+  ],
+  "endings": [
+    {
+      "id": "END-09",
+      "contract": "ST-C02",
+      "status": "approved_fundament_candidate_implementation_not_reachable_yet",
+      "situation": "C доступна; пластина і осердя матеріально здобуті, допомога Ореста/реально підготовленої Ісари, Рути чи іншого показаного майстра. Варек протидіє; його реально утримано в області C під час завершення.",
+      "contrast": "Після успіху збережено Браму, Варек знову стриманий. Пошкодження внутрішньої опори виключає цю розв'язку. Не закінчити просто зірваним запуском.",
+      "entry_limit": "Найпряміші BX-103/203/104/204/105/205 з реальною пластиною; BX-101/201 та ранні потребують довіреного перенесення. OD-X без пластини не мають цієї дії без нового фактичного отримання."
+    },
+    {
+      "id": "END-10",
+      "contract": "ST-C03",
+      "status": "approved_fundament_candidate_implementation_not_reachable_yet",
+      "situation": "C фізично досягнута; унікальну внутрішню опору впізнано й підтверджено. Група свідомо відмовляється від використання Брами, матеріально унеможливлює обидва режими і виходить.",
+      "contrast": "Варек може бути вільним і живим, але саме Брама назавжди недоступна для всіх. Це не повторна печать, не втрата окремої нотатки й не загальна заборона часу.",
+      "entry_limit": "Можлива з усіх типів входів лише після реального доступу C і перевірки; особливо суттєва для OD-X і EX-005, що не несуть пластини. Не автоматична перевага через відсутність предмета."
+    },
+    {
+      "id": "END-11",
+      "contract": "ST-C04",
+      "status": "candidate_not_reachable_yet",
+      "situation": "Після справжньої знахідки та небезпеки герої рятують людей; матеріально втрачають конкретний підхід/архівний носій (не обов'язково унікальну опору C). Показати осмислений конфлікт, вихід до безпеки й неможливість негайного продовження.",
+      "contrast": "Брама не гарантовано заблокована; моральний вибір і порятунок живих, а не знищення ключа. Якщо C дійсно зруйнована незворотно, перевірити END-10 замість розмноження фіналів.",
+      "entry_limit": "Можлива з різних входів після повної експедиції; не закінчувати воротами, які не відкрилися, або відмовою йти; не імпортувати обвал з FAM-01."
+    },
+    {
+      "id": "END-12",
+      "contract": "ST-C05",
+      "prerequisite_contract": "ST-C01",
+      "status": "candidate_not_reachable_yet",
+      "situation": "Варек фізично отримав справжню пластину у новій події, має осердя, доступні опори, живе налаштування (не просто навчений фахівець), повний цикл. Показати спробу опору, фактичне відкриття і першу обмежену владну дію; люди за межами мають власну волю.",
+      "contrast": "Стратегічна поразка, не звичайне повернення героя без знань або зірвана спроба. Не зводити до абстрактного 'усі загинули'.",
+      "entry_limit": "Жоден із 15 входів не дає Варекові пластину. Найбільш природна небезпека на гілках реального перевезення; у OD-X не вдавати, що вже відбитий наступ став успішним. Якщо потрібний новий агент або передача, довести шлях і час; не всі кінці мусять бути на кожному вході."
+    }
+  ],
+  "questions": [
+    {
+      "id": "OPEN-013",
+      "status": "partially_resolved_by_DEC-029_DEC-034",
+      "remaining": "Точна мікрогеометрія C/поля й безпечний доступ, актуальне джерело, фізичні тести рами/Ісари, тривалість циклу/контрфази, спосіб утримання Варека, конкретний спосіб незворотного порушення опори, доказ печаті й першого використання; деталі кроку 9. Не треба повторно запитувати про вже затверджені два режими."
+    },
+    {
+      "id": "OPEN-012",
+      "status": "open",
+      "remaining": "Модель причинності часу, адреса і доступ, H0/H1, повернення, ресурси, інші переходи. Жодна дія цього пакета не затверджує їх."
+    }
+  ],
+  "source_notes": [
+    "BX-104/204: carry згадує T+23 Рудну Браму як історичне прибуття; route_manifest має майстрів і Гната в LOC-02 T+26. На T+27 вони не в LOC-01. Ісара залишається в LOC-01; не переносити майстрів назад.",
+    "BX-101 і BX-201; 103/203; 104/204; 105/205 відрізняються знанням з прямого контакту або переказу Ісари. Окремі паспорти з CA-009B/CA-011B.",
+    "OD-X303B/403B: author_state про звільнення двох робітників Т+21 і прибуття T+23 не є знанням групи. На OD-X203B їх звільнення не підтверджене.",
+    "EX-011/014 мають однаковий календарний день, але різні порядки сцен та знання; другий вимір не означає добу додаткової дороги. EX-018 отримує MSG-01, не MSG-02.",
+    "На всіх входах Брама не відкрита. Варек не отримав справжню пластину; unverified у ранніх не означає автоматично у Варека. Жодного автоматичного відкриття на T+18/25/32.",
+    "Відсутність підтвердженого факту у фокусі не = смерть/відсутність особи; записи last_arrival не гарантують незмінний стан у майбутньому."
+  ],
+  "geometry": [
+    {
+      "id": "ST-O",
+      "legacy": "O",
+      "description": "Зовнішня стежка, майданчик, доступ до Рудної Брами. Лише одна перевірена дорога в попередніх пакетах. Невідомі ходи — предмет розвідки, не запасний вихід за потребою."
+    },
+    {
+      "id": "ST-W",
+      "legacy": "W",
+      "description": "Зовнішня робоча кімната: звичайні припаси, інструменти, місце охорони й можливий відступ. Не магічний центр."
+    },
+    {
+      "id": "ST-G",
+      "legacy": "G",
+      "description": "Наразі єдина перевірена горловина між W і P; тріщина, стан різний за походженням. Обвал із CA-A не імпортувати у CX/BX/OD. Прохід на поточний день оглянути."
+    },
+    {
+      "id": "ST-P",
+      "legacy": "P",
+      "description": "Оглядовий виступ зі справжньою зовнішньою опорою (кандидат MR-01); вимірювальна рама підтримує контакт з нерівною актуальною поверхнею. P не Велика Брама. Прохід далі не перевірений до конкретної розвідки."
+    },
+    {
+      "id": "ST-C",
+      "legacy": "new_candidate",
+      "description": "Внутрішня зала за P, доступ до якої треба знайти й фізично відкрити. Кам'яний поріг, внутрішня опора, посадкові місця пластини та осердя, дві функціональні області: внутрішнє обмежене поле й край для оператора. Без встановленого проходу до C неможливі жодні вирішальні дії з внутрішньою опорою."
+    }
+  ],
+  "state_machine": {
+    "states": [
+      "inactive_unprepared",
+      "open_preparing",
+      "counter_preparing",
+      "open_active",
+      "sealed",
+      "disabled_irreversible"
+    ],
+    "transitions": [
+      {
+        "from": "inactive_unprepared",
+        "event": "prepare_open",
+        "to": "open_preparing",
+        "guard": "documented_candidate_preparation_mode_open"
+      },
+      {
+        "from": "inactive_unprepared",
+        "event": "prepare_counter",
+        "to": "counter_preparing",
+        "guard": "documented_candidate_preparation_mode_counterseal"
+      },
+      {
+        "from": "open_preparing",
+        "event": "activation_completed",
+        "to": "open_active",
+        "guard": "ST-C01"
+      },
+      {
+        "from": "counter_preparing",
+        "event": "final_lock_completed",
+        "to": "sealed",
+        "guard": "ST-C02"
+      },
+      {
+        "from": "open_preparing",
+        "event": "interrupted_before_completion",
+        "to": "inactive_unprepared",
+        "guard": "actually_interrupted"
+      },
+      {
+        "from": "counter_preparing",
+        "event": "varek_leaves_or_lock_interrupted_before_completion",
+        "to": "inactive_unprepared",
+        "guard": "actually_interrupted"
+      },
+      {
+        "from": "inactive_unprepared",
+        "event": "anchor_irreversibly_disabled",
+        "to": "disabled_irreversible",
+        "guard": "ST-C03"
+      },
+      {
+        "from": "open_preparing",
+        "event": "anchor_irreversibly_disabled",
+        "to": "disabled_irreversible",
+        "guard": "ST-C03"
+      },
+      {
+        "from": "counter_preparing",
+        "event": "anchor_irreversibly_disabled",
+        "to": "disabled_irreversible",
+        "guard": "ST-C03"
+      }
+    ],
+    "forbidden": [
+      "open_active→sealed without independently demonstrated shutdown",
+      "open_active→disabled_irreversible without independently demonstrated shutdown",
+      "disabled_irreversible→open_preparing",
+      "disabled_irreversible→counter_preparing",
+      "sealed→open_active without new justified release",
+      "inactive_unprepared→open_active",
+      "inactive_unprepared→sealed"
+    ],
+    "note": "Переходи лише кандидатні авторські правила. Стан sealed означає доведену повторну печать в межах історії, не обіцянку вічності. open_active потребує окремого механізму закриття, поки відсутнього. Зміна режиму до завершення вимагає переривання і нової підготовки."
+  },
+  "independent_enemy": [
+    {
+      "id": "ST-EV01",
+      "scope": [
+        "early"
+      ],
+      "period": "T0–4",
+      "status": "candidate_to_show",
+      "action": "Варек підготував осердя, послав RS-PER-08 з LOC-03→LOC-05 і рухається на північ T0→2 Кленів→3 Рудна→4 Сходи разом з Орестом та однією формою. Орест бореться з примусом, Варек шукає тих, хто може допомогти фізичній роботі. Ісара не автоматично з ним. Це незалежний початковий перебіг, може бути змінений реальною зустріччю.",
+      "guard": "відсутність встановленого втручання; не автоматично відтворювати всі події FAM-01"
+    },
+    {
+      "id": "ST-EV02",
+      "scope": [
+        "early"
+      ],
+      "period": "T+4–7",
+      "status": "candidate_to_show",
+      "action": "У зовнішній зоні Варек має розчистити завал, оглянути опору; залежить від живої праці і знань, не відкрив Браму. Ризик тріщини оглянути. Якщо в цій гілці показано Марти/Данька захоплення, їхні реакції різні; не вводити відразу T+21 звільнення.",
+      "guard": "будь-яка реально доведена зміна відмічається, ранні експедиції можуть вплинути"
+    },
+    {
+      "id": "ST-EV03",
+      "scope": [
+        "BX-101",
+        "BX-201"
+      ],
+      "period": "від T+16",
+      "status": "candidate_to_show",
+      "action": "Варек лишився без допомоги Ісари, яку не навчав; Орест лишається потрібним, Варек зберігає робітників якщо праця потрібна. Він не знає відмову в Олвірі: може після очікування на фізично розумний час послати людину реальною дорогою або оцінити технічний стан. Не імпортувати угоду Корвіна з низин, чи Т+21 тест.",
+      "guard": "фізичне свідчення, не рішення читача"
+    },
+    {
+      "id": "ST-EV04",
+      "scope": [
+        "BX-103",
+        "BX-203"
+      ],
+      "period": "T+18–21 і далі",
+      "status": "candidate_to_show",
+      "action": "Ісара вже навчається, може відмовитися або погодитись на тест відповідно до її мотивації та реальних обставин; показати з її перспективи або передати знання через свідка. Варек доробляє зовнішній підхід, рішення щодо майстрів із реально визначеної потреби. Немає автоматичної пластини.",
+      "guard": "не підміняти стан T+18 уже здійсненим T+21"
+    },
+    {
+      "id": "ST-EV05",
+      "scope": [
+        "BX-104",
+        "BX-204"
+      ],
+      "period": "від T+27",
+      "status": "candidate_to_show",
+      "action": "Ісара вже відмовилась і вибула, майстри повернулися; Варек не отримав пластини, Орест є потрібний як фахівець. Він може змінити режим підготовки або намагатися повернути Ісару через реального посланця, не знати, що річ у Рути.",
+      "guard": "не вважати відмову автоматичним остаточним зривом"
+    },
+    {
+      "id": "ST-EV06",
+      "scope": [
+        "BX-105",
+        "BX-205"
+      ],
+      "period": "від T+27",
+      "status": "candidate_to_show",
+      "action": "Варек знає результат часткового тесту Ісари і має підготовлену допомогу, але не отримав фізичну річ; береже Ореста, поки не переконався в повній компетентності. Ісара добровільна до власної межі, не є його слугою. Потрібна нова подія для втрати предмета.",
+      "guard": "не підміняти partial test повним налаштуванням"
+    },
+    {
+      "id": "ST-EV07",
+      "scope": [
+        "OD-X203B",
+        "OD-X303B",
+        "OD-X403B"
+      ],
+      "period": "T+24–32 і далі",
+      "status": "candidate_to_show",
+      "action": "Оборона Олвіра відбила конкретний удар; Варек може лише пізніше отримати реальний звіт Рована. Якщо фізичний носій виїде з міста T+24, базово T+32 до Сходів; не повідомляти Варека на T+24. Його план за відсутності пластини — контроль доступу, зберігання фахівця й нова спроба через конкретних агентів, не запуск. У OD-X203B Ісара не встановлена, у 303/403 практика лише почата; майстри відмінні.",
+      "guard": "попередні OD факти про захист не скасовує майбутня подія; час і маршрут нового звіту встановити"
+    }
+  ],
+  "stats": {
+    "entries": 15,
+    "early": 4,
+    "late_X01": 8,
+    "late_X04": 3,
+    "mechanics": 12,
+    "contracts": 7,
+    "state_transitions": 9,
+    "ending_types": 4,
+    "canon_facts": 61,
+    "actual_new_routes": 0
+  }
+}

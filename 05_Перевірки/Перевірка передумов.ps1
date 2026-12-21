@@ -48,8 +48,8 @@ foreach($port in $d.entry_ports) {
     Assert ([bool]($port.gate -and $port.carry -and $port.note)) "incomplete entrance $($port.id)"
     Assert (($port.family -eq 'FAM-06') -eq ($port.status -eq 'conditional_TIME')) "TIME port $($port.id)"
 }
-Assert ($facts.facts.Count -eq 60) 'canon count'
-Write-Output "PASS: 20 rules, 25 ending audits, 13 crossing contracts, 6 ports; references and TIME flags valid; 60 canonical facts."
+Assert ($facts.facts.Count -eq 61) 'canon count'
+Write-Output "PASS: 20 rules, 25 ending audits, 13 crossing contracts, 6 ports; references and TIME flags valid; 61 canonical facts."
 $tests = 0
 foreach ($c in $d.symbolic_contracts) {
     Assert ($c.required.Count -gt 0) "empty requirement list $($c.id)"

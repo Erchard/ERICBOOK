@@ -155,7 +155,7 @@ for($i=1;$i -lt $msg.stops.Count;$i++){
 }
 Assert ($nodes['OP-012'].day_start-$nodes['OP-009'].day_end -ge $links['LOC-06|LOC-07']) 'Lada travel too fast'
 Compare-IdSet @($g.exit_manifest.exit) @($g.exits.id) 'route manifest exits'
-Assert ($canon.facts.Count -eq 60) 'canonical fact count'
+Assert ($canon.facts.Count -eq 61) 'canonical fact count'
 Write-Output 'PASS: 14 opening blocks, 31 choice edges, 18 nonterminal exits; 18 unique partial paths, zero merges, zero cycles.'
 Write-Output 'PASS: every possible entry state meets all visible choice requirements; 18 exit-tag snapshots match traversal; knowledge flags, contradictory route states, and physical relay timing verified.'
 foreach($family in $g.exits | Group-Object port | Sort-Object Name){Write-Output "$($family.Name): $($family.Count) exit variant(s)"}

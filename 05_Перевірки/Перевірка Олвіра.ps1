@@ -23,7 +23,7 @@ function Check-Moves($moves,$pos,$arr,[int]$start,[int]$end){
   $pos[$m.actor]=$m.to;$arr[$m.actor]=$m.arrive
  }
 }
-Assert ($canon.facts.Count -eq 60 -and @($canon.facts|Where-Object {$_.id -eq 'MAG-011' -and $_.status -eq 'approved'}).Count -eq 1) 'canonical facts, MAG-011'
+Assert ($canon.facts.Count -eq 61 -and @($canon.facts|Where-Object {$_.id -eq 'MAG-011' -and $_.status -eq 'approved'}).Count -eq 1) 'canonical facts, MAG-011'
 Assert ($g.status -eq 'candidate_macrograph_8.3b.1' -and $g.family -eq 'FAM-02') 'candidate status'
 Assert ($g.entries.Count -eq 4 -and $g.nodes.Count -eq 12 -and $g.edges.Count -eq 24 -and $g.outcomes.Count -eq 16) 'graph size'
 $idx=@{};$out=@{};$edx=@{}

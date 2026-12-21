@@ -24,7 +24,7 @@ function Move-Actors($moves,$pos,$last,$min,$max){
 }
 function Set-Equal($a,$b){return ((@($a)|Sort-Object)-join ',') -ceq ((@($b)|Sort-Object)-join ',')}
 function Snapshot($pos,$last){return @(foreach($k in ($pos.Keys|Sort-Object)){[pscustomobject]@{actor=$k;site=$pos[$k];last_arrival=$last[$k]}})}
-Assert ($canon.facts.Count -eq 60) 'canon count including MAG-011'
+Assert ($canon.facts.Count -eq 61) 'canon count including MAG-011'
 Assert ($g.nodes.Count -eq 12 -and $g.branches.Count -eq 24 -and $g.pending.Count -eq 2) 'package cardinality'
 Assert (Set-Equal $g.nodes.entry $prior.exits.id) 'all 12 previous interfaces'
 Assert (($g.nodes.id|Sort-Object -Unique).Count -eq 12 -and ($g.branches.id|Sort-Object -Unique).Count -eq 24) 'unique nodes and choices'

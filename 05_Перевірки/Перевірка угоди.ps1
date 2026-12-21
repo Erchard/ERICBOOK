@@ -34,7 +34,7 @@ function At-Day($actor,$day,$pos,$moves){
  return $site
 }
 $fact=@($canon.facts|Where-Object id -eq 'MAG-011')
-Assert ($canon.facts.Count -eq 60 -and $fact.Count -eq 1 -and $fact[0].status -eq 'approved' -and $fact[0].source -match 'DEC-029') 'approved principle MAG-011'
+Assert ($canon.facts.Count -eq 61 -and $fact.Count -eq 1 -and $fact[0].status -eq 'approved' -and $fact[0].source -match 'DEC-029') 'approved principle MAG-011'
 Assert ($g.approved_principle.decision -eq 'DEC-029' -and $g.approved_principle.actual_test -match 'OPEN-013') 'detail remains candidate'
 Assert ($g.nodes.Count -eq 10 -and $g.edges.Count -eq 20 -and $g.exits.Count -eq 10 -and $g.ends.Count -eq 2) 'graph sizes'
 $idx=@{};$out=@{};$endIdx=@{}
