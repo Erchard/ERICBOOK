@@ -1,5 +1,5 @@
 'use strict';
-// Семантика читання й приведення типів, перевірена для №12, №09 та №13.
+// Семантика читання й приведення типів, перевірена для №12, №09, №13 та №07.
 const fs = require('node:fs');
 const path = require('node:path');
 const defaultRoot = path.resolve(__dirname, '..', '..');
@@ -126,7 +126,48 @@ function projectRoot(args) {
   throw Error(`Usage: node "${path.basename(process.argv[1])}" [-ProjectRoot <path>]`);
 }
 
+// ConvertTo-Json розрізняє цілі числа та Double навіть для 4 і 4.0.
+// Залишаємо відмінність при перенесенні днів із джерела у вихід.
+class JsonNumber extends Number {
+  constructor(n,token) { super(n); this.token = token; }
+  toJSON() { return JSON.rawJSON(this.token); }
+}
+function parseNumber(n, source) {
+  if (!/[.eE]/.test(source))
+    return Number.isSafeInteger(n) ? n : new JsonNumber(n,source);
+  if (!Number.isFinite(n)) throw Error('Число поза діапазоном Double');
+  const abs = Math.abs(n);
+  if (abs >= 1e17 || (abs > 0 && abs < 1e-4)) {
+    const [mantissa,exponent] = n.toExponential().split('e');
+    const sign = +exponent < 0 ? '-' : '+';
+    return new JsonNumber(n,mantissa+'E'+sign+String(Math.abs(+exponent)).padStart(2,'0'));
+  }
+  return Number.isInteger(n) ? new JsonNumber(n,(Object.is(n,-0) ? '-0' : String(n))+'.0') : n;
+}
+const scalar = n => n instanceof JsonNumber ? +n : n;
+const same = (a,b) => equal(scalar(a),scalar(b));
+const ceq = new Intl.Collator('en-US',{sensitivity:'variant'}).compare;
+const key = value => {
+  if (value == null) throw Error("Value cannot be null. (Parameter 'key')");
+  return keyOf(value);
+};
+const array = v => Array.isArray(v) ? v : [v];
+function ordered(a,b,sign) {
+  if (Array.isArray(a)) return truth(a.filter(x => ordered(x,b,sign)));
+  if (a == null || b == null) return sign > 0 ? b == null : a == null;
+  if (typeof a === 'string') return sign * compare(a,text(b)) >= 0;
+  const right = number(scalar(b));
+  if (Number.isNaN(right)) {
+    const type = Number.isInteger(a) ? 'Int64' : 'Double';
+    throw Error(`Cannot convert value "${text(b)}" to type "System.${type}".`);
+  }
+  return sign * number(scalar(a)) >= sign * right;
+}
+const ge = (a,b) => ordered(a,b,1);
+const le = (a,b) => ordered(a,b,-1);
+
 module.exports = {
+  parseNumber, scalar, same, ceq, key, array, ge, le,
   compare, text, keyOf, list, count, truth, scalarEqual, match, equal, sorted, uniqueCount,
   number, integer, readJson, roadRows, projectRoot
 };

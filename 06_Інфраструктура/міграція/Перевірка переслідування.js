@@ -8,7 +8,8 @@ const graph = '03_Граф/Підграф переслідування.json';
 const opening = "03_Граф/Підграф зав'язки.json";
 const canon = '01_Канон/Факти.json';
 const {
-  compare, text, keyOf, list, count, truth, equal, sorted, uniqueCount, number, readJson, projectRoot
+  compare, text, keyOf, list, count, truth, equal, sorted, uniqueCount, number, readJson, projectRoot,
+  parseNumber, scalar, same, ceq, key, array, ge, le,
 } = require('./Читання PowerShell.js');
 
 // Власна таблиця №13. Ціна — мінімум для одного прямого відрізка.
@@ -22,45 +23,6 @@ for (const [a,b,days] of [
 }
 const world = 'Orеst alive in custody; Marta, Danko coerced; full tuning absent; gate not opened; no plate confirmed';
 
-// ConvertTo-Json розрізняє цілі числа та Double навіть для 4 і 4.0.
-// Залишаємо відмінність при перенесенні днів із джерела у вихід.
-class JsonNumber extends Number {
-  constructor(n,token) { super(n); this.token = token; }
-  toJSON() { return JSON.rawJSON(this.token); }
-}
-function parseNumber(n, source) {
-  if (!/[.eE]/.test(source))
-    return Number.isSafeInteger(n) ? n : new JsonNumber(n,source);
-  if (!Number.isFinite(n)) throw Error('Число поза діапазоном Double');
-  const abs = Math.abs(n);
-  if (abs >= 1e17 || (abs > 0 && abs < 1e-4)) {
-    const [mantissa,exponent] = n.toExponential().split('e');
-    const sign = +exponent < 0 ? '-' : '+';
-    return new JsonNumber(n,mantissa+'E'+sign+String(Math.abs(+exponent)).padStart(2,'0'));
-  }
-  return Number.isInteger(n) ? new JsonNumber(n,(Object.is(n,-0) ? '-0' : String(n))+'.0') : n;
-}
-const scalar = n => n instanceof JsonNumber ? +n : n;
-const same = (a,b) => equal(scalar(a),scalar(b));
-const ceq = new Intl.Collator('en-US',{sensitivity:'variant'}).compare;
-const key = value => {
-  if (value == null) throw Error("Value cannot be null. (Parameter 'key')");
-  return keyOf(value);
-};
-const array = v => Array.isArray(v) ? v : [v];
-function ordered(a,b,sign) {
-  if (Array.isArray(a)) return truth(a.filter(x => ordered(x,b,sign)));
-  if (a == null || b == null) return sign > 0 ? b == null : a == null;
-  if (typeof a === 'string') return sign * compare(a,text(b)) >= 0;
-  const right = number(scalar(b));
-  if (Number.isNaN(right)) {
-    const type = Number.isInteger(a) ? 'Int64' : 'Double';
-    throw Error(`Cannot convert value "${text(b)}" to type "System.${type}".`);
-  }
-  return sign * number(scalar(a)) >= sign * right;
-}
-const ge = (a,b) => ordered(a,b,1);
-const le = (a,b) => ordered(a,b,-1);
 const byName = (a,b) => compare(text(a),text(b));
 
 function run(root,write,observe,inputs = [],replace) {
