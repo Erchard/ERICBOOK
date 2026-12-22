@@ -1,0 +1,116 @@
+'use strict';
+// Семантика читання й приведення типів, перевірена для №12 та №09.
+const fs = require('node:fs');
+const path = require('node:path');
+const defaultRoot = path.resolve(__dirname, '..', '..');
+
+// У №12 і №09 оператори -eq та Sort-Object за замовчуванням ігнорують регістр.
+// Звичайні поля PowerShell і ключі хеш-таблиць теж нечутливі до регістру.
+const compare = new Intl.Collator('en-US', {sensitivity: 'accent'}).compare;
+function text(value) {
+  if (value == null) return '';
+  if (Array.isArray(value)) return value.map(text).join(' ');
+  if (typeof value === 'boolean') return value ? 'True' : 'False';
+  if (typeof value === 'object') return '@{' + Object.entries(value).map(([k,v]) => k+'='+text(v)).join('; ') + '}';
+  return String(value);
+}
+const keyOf = v => typeof v === 'string' ? v.toUpperCase() : v;
+const list = v => v == null ? [] : Array.isArray(v) ? v : [v];
+const count = v => list(v).length;
+const truth = v => Array.isArray(v) ? v.length > 1 || (v.length === 1 && truth(v[0])) : Boolean(v);
+// Для -in зліва в порівнянні стоїть елемент колекції. Для -eq/-ne з
+// масивом ліворуч PowerShell повертає відфільтровані значення.
+function scalarEqual(a, b) {
+  if (a == null || b == null) return a == null && b == null;
+  if (typeof a === 'boolean') return a === truth(b);
+  if (typeof a === 'number') return a === number(b);
+  return typeof a === 'string' && compare(a, text(b)) === 0;
+}
+function match(a, b, negate = false) {
+  const predicate = x => scalarEqual(x, b) !== negate;
+  return Array.isArray(a) ? a.filter(predicate) : predicate(a);
+}
+const equal = (a,b) => truth(match(a,b));
+const sorted = values => values.map(text).sort(compare);
+function uniqueCount(values) {
+  // Sort-Object пропускає null, зокрема й у [string[]] без ID.
+  const ids = sorted(values.filter(v => v != null));
+  return ids.filter((id, i) => i === 0 || !equal(id, ids[i - 1])).length;
+}
+
+function number(value) {
+  // Перетворення масиву [2] на число в JS не відповідає PowerShell.
+  if (value != null && typeof value === 'object') return NaN;
+  if (typeof value !== 'string') return Number(value);
+  let input = value.trim();
+  if (/^[+-]?(?:,|0o)/i.test(input)) return NaN;
+  input = input.replaceAll(',', '');
+  if (/^[+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?(?:ul?|l|d)$/i.test(input))
+    input = input.replace(/(?:ul?|l|d)$/i, '');
+  if (/^[+-]0[xb]/i.test(input)) return (input[0] === '-' ? -1 : 1) * Number(input.slice(1));
+  const suffix = /^(.*?)([kmgtp])b$/i.exec(input);
+  return suffix ? Number(suffix[1]) * 1024 ** ('kmgtp'.indexOf(suffix[2].toLowerCase()) + 1) : Number(input);
+}
+
+function integer(value) {
+  // [int] заокруглює рівно половину до парного.
+  const n = number(value);
+  const lo = Math.floor(n);
+  const rounded = n - lo === 0.5 ? lo + Math.abs(lo % 2) : Math.round(n);
+  if (!Number.isFinite(n) || rounded < -2147483648 || rounded > 2147483647)
+    throw Error(`Cannot convert value "${Array.isArray(value) ? "System.Object[]" : text(value)}" to type "System.Int32".`);
+  return rounded;
+}
+
+function read(root, file) {
+  const bytes = fs.readFileSync(path.join(root, file));
+  if (bytes[0] === 0xff && bytes[1] === 0xfe) return bytes.subarray(2).toString('utf16le');
+  if (bytes[0] === 0xfe && bytes[1] === 0xff) return new TextDecoder('utf-16be').decode(bytes);
+  return bytes.toString('utf8').replace(/^\uFEFF/, '');
+}
+
+// ConvertFrom-Json допускає коментарі та кінцеві коми. Не змінювати текст
+// усередині рядків (зокрема URL). Обробка стосується лише цих портів.
+function readJson(root, file) {
+  const raw = read(root, file);
+  if (!raw.trim()) return null;
+  const stringOrComment = /"(?:[^"\\]|\\.)*"|\/\/[^\r\n]*|\/\*[\s\S]*?\*\//g;
+  const json = raw.replace(stringOrComment, token => token.startsWith('/') ? ' ' : token)
+    .replace(/"(?:[^"\\]|\\.)*"|,(?=\s*[}\]])/g, token => token === ',' ? '' : token);
+  try {
+    const parsed = JSON.parse(json, (name, value) => {
+      if (!value || typeof value !== 'object' || Array.isArray(value)) return value;
+      const fields = Object.create(null);
+      for (const [key, v] of Object.entries(value)) {
+        const lower = key.toLowerCase();
+        if (!key) throw Error('property whose name is an empty string');
+        if (Object.hasOwn(fields, lower)) throw Error(`keys with different casing: '${key}'`);
+        fields[lower] = v;
+      }
+      // Імена місць друкуються в початковому написанні.
+      return name.toLowerCase() === 'walking_days' ? value : fields;
+    });
+    // Згортання результату конвеєра ConvertFrom-Json без -NoEnumerate.
+    return Array.isArray(parsed) && parsed.length <= 1 ? parsed[0] : parsed;
+  } catch (error) {
+    throw Error(`Conversion from JSON failed: ${file}: ${error.message}`);
+  }
+}
+
+function roadRows(root) {
+  const map = read(root, '01_Канон/Карта локацій.md');
+  // У .NET ^ з (?m) відповідає початку тексту або позиції після LF.
+  return [...map.matchAll(/(?:^|\n)\|\s*(LOC-\p{Nd}+)\s*\|\s*(LOC-\p{Nd}+)\s*\|\s*(\p{Nd}+)\s*\|/gu)];
+}
+
+function projectRoot(args) {
+  if (!args.length) return defaultRoot;
+  if (args.length === 1 && !args[0].startsWith('-')) return path.resolve(args[0]);
+  if (args.length === 2 && /^--?ProjectRoot$/i.test(args[0])) return path.resolve(args[1]);
+  throw Error(`Usage: node "${path.basename(process.argv[1])}" [-ProjectRoot <path>]`);
+}
+
+module.exports = {
+  compare, text, keyOf, list, count, truth, scalarEqual, match, equal, sorted, uniqueCount,
+  number, integer, readJson, roadRows, projectRoot
+};
