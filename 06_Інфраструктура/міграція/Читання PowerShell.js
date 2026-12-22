@@ -62,8 +62,7 @@ function integer(value) {
   return rounded;
 }
 
-function read(root, file) {
-  const bytes = fs.readFileSync(path.join(root, file));
+function read(root, file, bytes = fs.readFileSync(path.join(root, file))) {
   if (bytes[0] === 0xff && bytes[1] === 0xfe) return bytes.subarray(2).toString('utf16le');
   if (bytes[0] === 0xfe && bytes[1] === 0xff) return new TextDecoder('utf-16be').decode(bytes);
   return bytes.toString('utf8').replace(/^\uFEFF/, '');
@@ -71,18 +70,23 @@ function read(root, file) {
 
 // ConvertFrom-Json допускає коментарі та кінцеві коми. Не змінювати текст
 // усередині рядків (зокрема URL). Обробка стосується лише цих портів.
-function readJson(root, file, {preserveKeys = false, parseNumber} = {}) {
-  const raw = read(root, file);
+function readJson(root, file, {preserveKeys = false, parseNumber, bytes} = {}) {
+  const raw = read(root, file, bytes);
   if (!raw.trim()) return null;
   const stringOrComment = /"(?:[^"\\]|\\.)*"|\/\/[^\r\n]*|\/\*[\s\S]*?\*\//g;
   const json = raw.replace(stringOrComment, token => token.startsWith('/') ? ' ' : token)
     .replace(/"(?:[^"\\]|\\.)*"|,(?=\s*[}\]])/g, token => token === ',' ? '' : token);
   try {
-    const parsed = JSON.parse(json, (name, value, context) => {
+    // JSON.parse переносить індексні ключі на початок об’єкта. Для точного
+    // запису тимчасово додаємо префікс до імен, не торкаючись рядків-значень.
+    const input = preserveKeys ? json.replace(/("(?:[^"\\]|\\.)*")(\s*:)?/g,
+      (token, name, colon) => colon ? '"_' + name.slice(1) + colon : token) : json;
+    const parsed = JSON.parse(input, (name, value, context) => {
       if (parseNumber && typeof value === 'number') return parseNumber(value, context.source);
       if (!value || typeof value !== 'object' || Array.isArray(value)) return value;
       const fields = Object.create(null);
-      for (const [key, v] of Object.entries(value)) {
+      const entries = Object.entries(value).map(([k,v]) => [preserveKeys ? k.slice(1) : k,v]);
+      for (const [key, v] of entries) {
         const lower = key.toLowerCase();
         if (!key) throw Error('property whose name is an empty string');
         if (Object.hasOwn(fields, lower)) throw Error(`keys with different casing: '${key}'`);
@@ -91,9 +95,13 @@ function readJson(root, file, {preserveKeys = false, parseNumber} = {}) {
       // №13 порівнює серіалізацію з початковими іменами та порядком.
       // Псевдоніми для доступу через крапку не потрапляють у JSON.
       if (preserveKeys) {
+        const original = Object.fromEntries(entries);
         for (const [key,v] of Object.entries(fields))
-          if (!Object.hasOwn(value,key)) Object.defineProperty(value,key,{value:v});
-        return value;
+          if (!Object.hasOwn(original,key))
+            Object.defineProperty(original,key,{value:v,configurable:true});
+        const keys = entries.map(([k]) => k);
+        return keys.some(k => /^\d+$/.test(k))
+          ? new Proxy(original,{ownKeys: () => keys}) : original;
       }
       // Імена місць друкуються в початковому написанні.
       return name.toLowerCase() === 'walking_days' ? value : fields;

@@ -1,5 +1,12 @@
 'use strict';
-// №13, JS-03а. Тільки читання. Вхід — стан від зав’язки, вихід — 12 паспортів.
+// №13. Читання за замовчуванням. Оновлення лише за повною назвою параметра.
+const fs = require('node:fs');
+const path = require('node:path');
+const {EOL} = require('node:os');
+const {randomUUID} = require('node:crypto');
+const graph = '03_Граф/Підграф переслідування.json';
+const opening = "03_Граф/Підграф зав'язки.json";
+const canon = '01_Канон/Факти.json';
 const {
   compare, text, keyOf, list, count, truth, equal, sorted, uniqueCount, number, readJson, projectRoot
 } = require('./Читання PowerShell.js');
@@ -17,13 +24,23 @@ const world = 'Orеst alive in custody; Marta, Danko coerced; full tuning absent
 
 // ConvertTo-Json розрізняє цілі числа та Double навіть для 4 і 4.0.
 // Залишаємо відмінність при перенесенні днів із джерела у вихід.
-class WholeDouble extends Number {
-  toJSON() { return JSON.rawJSON((Object.is(+this,-0) ? '-0' : String(+this)) + '.0'); }
+class JsonNumber extends Number {
+  constructor(n,token) { super(n); this.token = token; }
+  toJSON() { return JSON.rawJSON(this.token); }
 }
 function parseNumber(n, source) {
-  return Number.isInteger(n) && Math.abs(n) < 1e21 && /[.eE]/.test(source) ? new WholeDouble(n) : n;
+  if (!/[.eE]/.test(source))
+    return Number.isSafeInteger(n) ? n : new JsonNumber(n,source);
+  if (!Number.isFinite(n)) throw Error('Число поза діапазоном Double');
+  const abs = Math.abs(n);
+  if (abs >= 1e17 || (abs > 0 && abs < 1e-4)) {
+    const [mantissa,exponent] = n.toExponential().split('e');
+    const sign = +exponent < 0 ? '-' : '+';
+    return new JsonNumber(n,mantissa+'E'+sign+String(Math.abs(+exponent)).padStart(2,'0'));
+  }
+  return Number.isInteger(n) ? new JsonNumber(n,(Object.is(n,-0) ? '-0' : String(n))+'.0') : n;
 }
-const scalar = n => n instanceof WholeDouble ? +n : n;
+const scalar = n => n instanceof JsonNumber ? +n : n;
 const same = (a,b) => equal(scalar(a),scalar(b));
 const ceq = new Intl.Collator('en-US',{sensitivity:'variant'}).compare;
 const key = value => {
@@ -46,16 +63,16 @@ const ge = (a,b) => ordered(a,b,1);
 const le = (a,b) => ordered(a,b,-1);
 const byName = (a,b) => compare(text(a),text(b));
 
-function validate(root = projectRoot([]), write = console.log, observe = () => {}) {
+function run(root,write,observe,inputs = [],replace) {
   let checks = 0;
   function check(ok, message) {
     checks++;
     observe(['check',truth(ok),message]);
     if (!truth(ok)) throw Error('FAIL: ' + message);
   }
-  const g = readJson(root,'03_Граф/Підграф переслідування.json',{preserveKeys:true,parseNumber});
-  const op = readJson(root,"03_Граф/Підграф зав'язки.json");
-  const facts = readJson(root,'01_Канон/Факти.json');
+  const g = readJson(root,graph,{preserveKeys:true,parseNumber,bytes:inputs[0]});
+  const op = readJson(root,opening,{bytes:inputs[1]});
+  const facts = readJson(root,canon,{bytes:inputs[2]});
   const initial = new Map(Object.entries(g?.initial_positions ?? {}).map(([actor,site]) => [key(actor),site]));
   const nodes = list(g?.nodes), edges = list(g?.edges), exits = list(g?.exits), entries = list(g?.entries);
   const ids = [nodes,edges,exits,list(g?.candidate_entities)].flatMap(items =>
@@ -210,16 +227,104 @@ function validate(root = projectRoot([]), write = console.log, observe = () => {
     check(manifest.filter(x => same(x.entry,en.exit)).length === 4,'four paths ' + en.exit);
   manifest.sort((a,b) => byName(a.exit,b.exit));
   observe(['manifest',manifest]);
-  check(count(g.exit_manifest) === manifest.length,'stored manifest count');
-  check(ceq(JSON.stringify(g.exit_manifest),JSON.stringify(manifest)) === 0,'stored manifest exact reproduction');
-  check(same(g.stats?.partial_paths,12) && same(g.stats?.terminals,0),'stored statistics');
+  if (replace) {
+    replace(g,manifest,{nodes:nodes.length,choices:edges.length,exits:exits.length,partial_paths:manifest.length,terminals:0});
+  } else {
+    check(count(g.exit_manifest) === manifest.length,'stored manifest count');
+    check(ceq(JSON.stringify(g.exit_manifest),JSON.stringify(manifest)) === 0,'stored manifest exact reproduction');
+    check(same(g.stats?.partial_paths,12) && same(g.stats?.terminals,0),'stored statistics');
+  }
   write(`PASS: ${checks} assertions; ${entries.length} entry ports; ${seenNodes.size} nodes; ${seenEdges.size} choices; ${seenExits.size} nonterminal paths; 0 END.`);
 }
 
+// Формат ConvertTo-Json 7 для D26. Зберігаємо порядок первинних полів.
+// Add-Member -Force вилучає дві старі властивості й додає їх у кінець.
+function isoDate(value) {
+  const match = /^(\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d)(\.\d{1,7})?(Z|[+-]\d\d:\d\d)?$/.exec(value);
+  if (!match) return value;
+  const [,time,fraction='',zone=''] = match;
+  const date = new Date(time + (zone || 'Z'));
+  if (!Number.isFinite(+date)) return value;
+  const decimals = fraction.replace(/0+$/,'').replace(/^\.$/,'');
+  if (!zone || zone === 'Z') return time + decimals + zone;
+  const offset = -date.getTimezoneOffset();
+  const local = new Date(+date + offset*60000).toISOString().slice(0,19);
+  const pad = n => String(Math.abs(n)).padStart(2,'0');
+  return local + decimals + (offset < 0 ? '-' : '+') + pad(Math.trunc(offset/60)) + ':' + pad(offset%60);
+}
+function serialize(g,manifest,stats) {
+  const keep = Object.keys(g).filter(k => !/^(exit_manifest|stats)$/i.test(k));
+  const fields = [...keep,'exit_manifest','stats'];
+  const doc = Object.fromEntries(keep.map(k => [k,g[k]]));
+  doc.exit_manifest = manifest;
+  doc.stats = stats;
+  // Не дозволяємо тихого обрізання вкладених полів за межею Depth 50.
+  function checkDepth(value,depth) {
+    if (!value || typeof value !== 'object' || value instanceof Number) return;
+    if (depth > 50) throw Error('D26: перевищено глибину 50, файл не змінено.');
+    for (const item of Object.values(value)) checkDepth(item,depth+1);
+  }
+  checkDepth(doc,0);
+  const json = JSON.stringify(new Proxy(doc,{ownKeys: () => fields}),
+    (_,v) => typeof v === 'string' ? isoDate(v) : v, 2);
+  return Buffer.from(json.replace(/[\u0085\u2028\u2029]/g,
+    c => '\\u' + c.charCodeAt(0).toString(16).padStart(4,'0')).replaceAll('\n',EOL));
+}
+
+function snapshot(root,file) {
+  const name = path.join(root,file);
+  const info = fs.lstatSync(name,{bigint:true});
+  if (!info.isFile() || fs.lstatSync(path.dirname(name)).isSymbolicLink() ||
+      (file === graph && info.nlink !== 1n))
+    throw Error('Неочікуваний шлях або посилання: ' + file);
+  const {dev,ino,mode,mtimeNs,ctimeNs} = info;
+  return {name,mode:Number(mode)&0o777,stamp:[dev,ino,mode,mtimeNs,ctimeNs].join('/'),bytes:fs.readFileSync(name)};
+}
+function update(root) {
+  const files = [graph,opening,canon];
+  const sources = files.map(file => snapshot(root,file));
+  const data = sources.map(s => s.bytes);
+  const [target] = sources;
+  let report;
+  run(root,line => {report = line;},()=>{},data,(g,manifest,stats) => {
+    const output = serialize(g,manifest,stats);
+    fs.accessSync(target.name,fs.constants.W_OK);
+    const tmp = path.join(path.dirname(target.name),'.D26-' + randomUUID() + '.tmp');
+    const fd = fs.openSync(tmp,'wx',0o600);
+    let replaced = false;
+    try {
+      try {
+        fs.writeFileSync(fd,output);
+        fs.fchmodSync(fd,target.mode);
+        fs.fsyncSync(fd);
+      } finally { fs.closeSync(fd); }
+      const prepared = fs.readFileSync(tmp);
+      if (!output.equals(prepared)) throw Error('Неповний запис D26.');
+      // Повторити звичайний обхід на підготовлених байтах до заміни.
+      run(root,()=>{},()=>{},[prepared,data[1],data[2]]);
+      for (const [i,file] of files.entries()) {
+        const current = snapshot(root,file);
+        if (sources[i].stamp !== current.stamp || !current.bytes.equals(data[i]))
+          throw Error('Вхід змінився під час оновлення: ' + file);
+      }
+      fs.renameSync(tmp,target.name);
+      replaced = true;
+    } finally {
+      if (!replaced) fs.rmSync(tmp,{force:true});
+    }
+  });
+  console.log(report);
+}
+
+function validate(root = projectRoot([]),write = console.log,observe = () => {}) {
+  run(root,write,observe);
+}
 if (require.main === module) {
   try {
-    if (process.argv.length > 2) throw Error('JS-03а: доступна лише перевірка без параметрів. Оновлення маніфесту вимкнено.');
-    validate();
+    const args = process.argv.slice(2);
+    if (!args.length) validate();
+    else if (args.length === 1 && /^-UpdateManifest$/i.test(args[0])) update(projectRoot([]));
+    else throw Error('Дозволено тільки -UpdateManifest без додаткових аргументів.');
   } catch (error) { console.error(error.message); process.exitCode = 1; }
 }
 module.exports = {validate};

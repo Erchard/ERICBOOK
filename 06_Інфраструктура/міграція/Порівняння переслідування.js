@@ -52,14 +52,14 @@ function trace(reference,{roots,invoke,temp}) {
   const totals = ['tags','tracked_positions','common_enemy_positions','new_knowledge']
     .map(k => paths.flatMap(p => p[k]).length);
   assert.deepEqual(totals,[310,26,72,41]);
-  // У №13 не передаємо PS1 жодних параметрів. Порт повинен відхилити запис.
+  // У №13 не передаємо PS1 жодних параметрів. Неточні прапорці не повинні викликати запис.
   const data = path.join(roots[1],files.g);
   const before = fs.readFileSync(data);
-  for (const flag of ['-UpdateManifest','--UpdateManifest','-U','-ProjectRoot']) {
+  for (const flag of ['--UpdateManifest','-U','-ProjectRoot','-UpdateManifest:false']) {
     const result = invoke(roots[1],js,temp,[flag]);
     assert.equal(result.code,1);
     assert.equal(result.out,'');
-    assert.match(result.err,/Оновлення маніфесту вимкнено/);
+    assert.match(result.err,/Дозволено тільки -UpdateManifest/);
     assert.deepEqual(fs.readFileSync(data),before);
   }
   // Прибрати еталон лише з тестових копій. Обидва обходи мають видати
