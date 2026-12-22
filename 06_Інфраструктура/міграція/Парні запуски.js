@@ -1,5 +1,5 @@
 'use strict';
-// Лише перехідна перевірка №12 та №09. Потрібні Node і pwsh. Усі зміни — в mkdtemp.
+// Лише перехідна перевірка №12, №09 та №13. Потрібні Node і pwsh. Усі зміни — в mkdtemp.
 const fs = require('node:fs');
 const path = require('node:path');
 const os = require('node:os');
@@ -33,7 +33,7 @@ function diagnostic(err, expected) {
 
 // Кожна пара виконує обидва незмінені CLI, а trace окремо вивчає
 // тимчасову діагностичну копію еталона на початкових даних.
-async function compareRuns({repo, ps, js, files, cases, trace}) {
+async function compareRuns({repo, ps, js, files, cases, trace, explicitRoot = true}) {
   const temp = fs.mkdtempSync(path.join(os.tmpdir(), 'ERICBOOK-'));
   const home = path.join(temp, 'home');
   const roots = ['Еталон', 'Порт'].map(name => path.join(temp, name, "Копія з апострофом ' і пробілами"));
@@ -51,7 +51,8 @@ async function compareRuns({repo, ps, js, files, cases, trace}) {
   }
 
   async function pair(mode, changes) {
-    const inputs = roots.map(root => mode === 'default' ? root : path.join(root, "Інші дані '"));
+    const useDefault = !explicitRoot || mode === 'default';
+    const inputs = useDefault ? roots : roots.map(root => path.join(root, "Інші дані '"));
     for (const [key, file] of Object.entries(files)) {
       const value = Object.hasOwn(changes,key) ? changes[key] : bytes[key];
       for (const data of inputs) {
@@ -75,9 +76,9 @@ async function compareRuns({repo, ps, js, files, cases, trace}) {
         }
       }
       const results = roots.map((root, n) => {
-        const cwd = mode === 'absolute' ? root : temp;
+        const cwd = mode === 'absolute' || mode === 'repo' ? root : temp;
         const arg = mode === 'relative' ? path.relative(cwd, inputs[n]) : inputs[n];
-        const args = mode === 'default' ? [] : mode === 'positional' ? [arg] : ['-ProjectRoot', arg];
+        const args = useDefault ? [] : mode === 'positional' ? [arg] : ['-ProjectRoot', arg];
         return invoke(root, n ? js : ps, cwd, args);
       });
       // Дати циклу подій прочитати також короткочасні зміни.
@@ -111,7 +112,7 @@ async function compareRuns({repo, ps, js, files, cases, trace}) {
         traceResult = trace(a, {roots, invoke, temp});
         fs.unlinkSync(path.join(roots[0], '05_Перевірки/trace.ps1'));
         // Решта проб повинна знайти дані тільки через переданий корінь.
-        for (const root of roots) fs.unlinkSync(path.join(root, Object.values(files)[0]));
+        if (explicitRoot) for (const root of roots) fs.unlinkSync(path.join(root, Object.values(files)[0]));
       }
     }
     assert.ok(traceResult);

@@ -1,5 +1,5 @@
 'use strict';
-// Семантика читання й приведення типів, перевірена для №12 та №09.
+// Семантика читання й приведення типів, перевірена для №12, №09 та №13.
 const fs = require('node:fs');
 const path = require('node:path');
 const defaultRoot = path.resolve(__dirname, '..', '..');
@@ -71,14 +71,15 @@ function read(root, file) {
 
 // ConvertFrom-Json допускає коментарі та кінцеві коми. Не змінювати текст
 // усередині рядків (зокрема URL). Обробка стосується лише цих портів.
-function readJson(root, file) {
+function readJson(root, file, {preserveKeys = false, parseNumber} = {}) {
   const raw = read(root, file);
   if (!raw.trim()) return null;
   const stringOrComment = /"(?:[^"\\]|\\.)*"|\/\/[^\r\n]*|\/\*[\s\S]*?\*\//g;
   const json = raw.replace(stringOrComment, token => token.startsWith('/') ? ' ' : token)
     .replace(/"(?:[^"\\]|\\.)*"|,(?=\s*[}\]])/g, token => token === ',' ? '' : token);
   try {
-    const parsed = JSON.parse(json, (name, value) => {
+    const parsed = JSON.parse(json, (name, value, context) => {
+      if (parseNumber && typeof value === 'number') return parseNumber(value, context.source);
       if (!value || typeof value !== 'object' || Array.isArray(value)) return value;
       const fields = Object.create(null);
       for (const [key, v] of Object.entries(value)) {
@@ -86,6 +87,13 @@ function readJson(root, file) {
         if (!key) throw Error('property whose name is an empty string');
         if (Object.hasOwn(fields, lower)) throw Error(`keys with different casing: '${key}'`);
         fields[lower] = v;
+      }
+      // №13 порівнює серіалізацію з початковими іменами та порядком.
+      // Псевдоніми для доступу через крапку не потрапляють у JSON.
+      if (preserveKeys) {
+        for (const [key,v] of Object.entries(fields))
+          if (!Object.hasOwn(value,key)) Object.defineProperty(value,key,{value:v});
+        return value;
       }
       // Імена місць друкуються в початковому написанні.
       return name.toLowerCase() === 'walking_days' ? value : fields;
