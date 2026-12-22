@@ -1,0 +1,3272 @@
+{
+  "version": "1.0",
+  "stage": "8.4а.2б.5д.1",
+  "status": "candidate",
+  "family": "FAM-03",
+  "proposal": "PROP-038",
+  "sources": [
+    "03_Граф/Реєстр ранніх кульмінацій.json",
+    "03_Граф/Підграф підземних Сходів I.json",
+    "03_Граф/Підграф підземних Сходів IIб.json",
+    "03_Граф/Передумови Сходів.json"
+  ],
+  "rules": [
+    "Позиції чинні лише на positionDays. Кадр відсутнього не є звісткою.",
+    "Акт змінює тільки названі поля. Для access, restraint і resources оновлюються лише названі ключі. Носій переносить річ із собою.",
+    "Голос або погляд через поріг W/O потребує прямої видимості чи чутності. Знання переказу відрізняється від спостереження.",
+    "Початковий стан відновлюється з виходу й постановки сцени. Датування, носії й обмеження нових кадрів локальні."
+  ],
+  "contract_review": {
+    "X-02": "Бракує здійсненного визволення й відходу.",
+    "ST-C05": "Немає відкриття чи першого застосування. END-12 не активовано."
+  },
+  "frontier_balance": {
+    "open_before": 77,
+    "original_open_developed": 2,
+    "original_open_remaining": 42,
+    "prior_new_open": 33,
+    "new_open": 4,
+    "open_frontier": 79,
+    "prior_conditional_local": 2,
+    "new_conditional_local": 0,
+    "conditional_local_total": 2
+  },
+  "entries": [
+    {
+      "id": "ST-BX003",
+      "start": "ST-R001",
+      "source_file": "03_Граф/Підграф підземних Сходів I.json",
+      "source_exit": {
+        "id": "ST-BX003",
+        "entry": "ST-AX001",
+        "day": 5,
+        "title": "Залишитися поруч, але не вмовляти Ореста підкоритися",
+        "price": "Обидва залишаються полоненими, Терен без зброї; він не обрав співпрацю і втратив можливість негайно діяти зовні. Орися не зобов'язана рятувати їх сама.",
+        "focus": "CH-02",
+        "kind": "interface",
+        "ending": null,
+        "status": "pending_deep_continuation",
+        "terminal": false,
+        "state": {
+          "day": 5,
+          "positions": {
+            "CH-02": "ST-W",
+            "ST-PER-01": "LOC-01",
+            "ANT-01": "ST-W",
+            "NPC-11": "ST-W",
+            "OP-WARDEN-01": "ST-W"
+          },
+          "condition": {},
+          "offstage_last_seen": {},
+          "focus": "CH-02",
+          "plate": {
+            "holder": "unverified",
+            "site": "unverified",
+            "verified": false,
+            "permission": "none",
+            "scope": "unverified"
+          },
+          "kit": "ordinary_road_kit",
+          "known_orest_inherited": {
+            "day": 4,
+            "kind": "direct_identified_observation"
+          },
+          "source_knowledge_inherited": [
+            "власне свідчення T0; MSG-02 лише відправлено",
+            "Орися показала безпечну стежку від Рудної Брами",
+            "особисто бачили Ореста живим T4, форма зайшла W; доступ усередину невідомий"
+          ],
+          "knowledge_events": [
+            {
+              "observer": "CH-02",
+              "day": 4,
+              "fact": "Варек свідомо допустив Терена до W, щоб схилити Ореста до співпраці; зброя залишена у W в недоступному місці."
+            },
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "fact": "Терен утримується в W окремо від Ореста; Варек використовує дружбу для тиску. Про прибуття Орисі Терен не знає."
+            }
+          ],
+          "author_unknown": {
+            "isara": "not_established_after_T0",
+            "master_workers": "not_established_after_T0",
+            "other_forms": "not_established_after_T0"
+          },
+          "gate": "not_opened",
+          "inner_anchor": "unverified",
+          "practice": "not_demonstrated",
+          "C_access": "not_established",
+          "source": "not_found",
+          "outer_anchor": "unverified",
+          "throat": "unverified",
+          "orest": "captive_tethered",
+          "teren": "detained_disarmed",
+          "ruta": "free_if_present",
+          "seyra": "free_if_present",
+          "guide": "LOC01_author_only",
+          "arms": "weapon_left_in_W",
+          "alert": "recognizes_and_detains_Teren",
+          "access": {
+            "W": "detained",
+            "G": "unverified",
+            "P": "unverified"
+          },
+          "last_seen_positions": {},
+          "next": "detained_pair_resistance",
+          "orest_observations": [
+            {
+              "observer": "CH-02",
+              "day": 4,
+              "kind": "inherited_direct_identified_observation"
+            },
+            {
+              "observer": "CH-02",
+              "day": 4,
+              "kind": "direct_live_captive"
+            },
+            {
+              "observer": "CH-02",
+              "day": 5,
+              "kind": "direct_live_captive_in_W"
+            }
+          ]
+        },
+        "next": "8.4а.2б.5",
+        "reader_instruction": "Однозначна адреса після побудови наступного підграфа; не перевірка предметів читачем."
+      },
+      "source_manifest_sha256": "fcf7905ef561d89e0aad49fbf8ab5c270b919bfc961ab4a8ad2bf8e5d0e7d0bd",
+      "audit_state_sha256": "8bff13286630aa663a6d91fbb7070813fda1f1d46b5adc149e8f1d33d70de517"
+    },
+    {
+      "id": "ST-EX004",
+      "start": "ST-R002",
+      "source_file": "03_Граф/Підграф підземних Сходів IIб.json",
+      "source_exit": {
+        "id": "ST-EX004",
+        "entry": "ST-AX008",
+        "day": 11,
+        "focus": "CH-01",
+        "title": "Увійти під наглядом — не дати обіцянки",
+        "price": "Рута здобула прямий контакт і допомогла Оресту фізично, але Варек обмежив її рух. Вона не виборола свободи й не здобула магічної навички.",
+        "kind": "interface",
+        "candidate_ending": null,
+        "status": "pending_early_climax_review",
+        "state": {
+          "day": 11,
+          "focus": "CH-01",
+          "positions": {
+            "CH-01": "ST-W",
+            "ST-PER-01": "LOC-01",
+            "ANT-01": "ST-W",
+            "NPC-11": "ST-W",
+            "OP-WARDEN-01": "ST-W"
+          },
+          "positionDays": {
+            "CH-01": 11,
+            "ST-PER-01": 11,
+            "ANT-01": 11,
+            "NPC-11": 11,
+            "OP-WARDEN-01": 11
+          },
+          "offstage_last_seen": {
+            "CH-05": {
+              "site": "LOC-05",
+              "last_seen": 2
+            }
+          },
+          "condition": {
+            "ST-PER-01": "minor_knee_injury_able_to_walk_slowly"
+          },
+          "source_knowledge_inherited": [
+            "SRC-01 як отримана від Сейри копія, не додатковий розбір",
+            "не отримано MSG-01; остання зустріч із Сейрою T2",
+            "бачила форму T10; не знає імен Варека й Ореста, Сейра в Олвірі лише за старим свідченням"
+          ],
+          "known_orest_inherited": {
+            "day": null,
+            "kind": "not_identified"
+          },
+          "knowledge_events": [
+            {
+              "observer": "CH-01",
+              "day": 11,
+              "site": "ST-O",
+              "fact": "Орест сам назвався й прямо сказав, що його утримують силою; Варек потребує його навички, просить оглянути підпору.",
+              "source": "пряма розмова та видимі зв’язані зап’ястя"
+            },
+            {
+              "observer": "CH-01",
+              "day": 11,
+              "site": "ST-W",
+              "fact": "W — звичайна майстерня; небезпечна підпора лави не магічна опора. Варта контролює вихід; Орест живий і отримав воду.",
+              "source": "спостереження та дія з кухлем"
+            }
+          ],
+          "orest_observations": [
+            {
+              "observer": "CH-01",
+              "day": 11,
+              "kind": "self_identified_live_bound_captive_O",
+              "site": "ST-O"
+            },
+            {
+              "observer": "CH-01",
+              "day": 11,
+              "kind": "self_identified_live_captive_W",
+              "site": "ST-W"
+            }
+          ],
+          "plate": {
+            "holder": "unverified",
+            "site": "unverified",
+            "verified": false,
+            "permission": "none",
+            "scope": "unverified"
+          },
+          "kit": "archive_copy_and_basic_probe",
+          "resources": {
+            "archive_copy": {
+              "holder": "CH-01",
+              "condition": "intact_working_copy_not_plate"
+            },
+            "probe": {
+              "holder": "CH-01",
+              "condition": "basic_probe"
+            }
+          },
+          "resource_events": [],
+          "access": {
+            "W": "admitted_under_supervision_exit_not_free",
+            "G": "unverified",
+            "P": "not_established",
+            "C": "not_established"
+          },
+          "gate": "not_opened",
+          "inner_anchor": "unverified",
+          "outer_anchor": "unverified",
+          "practice": "not_demonstrated",
+          "throat": "unverified",
+          "orest": "captive_W_last_direct_T11",
+          "ruta": "under_supervised_admission_exit_not_free",
+          "seyra": "offstage_last_seen_only",
+          "guide": "declined_underground",
+          "alert": "Varek_knows_Ruta_can_inspect_workbench",
+          "author_unknown": {
+            "isara": "not_established_after_T0",
+            "master_workers": "not_established_after_T0",
+            "other_forms": "not_established_after_T0"
+          }
+        },
+        "next": "Продовження: Рута під наглядом у W поруч з Орестом; її цивільний фах і допомога можуть стати важелем Варека.",
+        "terminal": false,
+        "reader_instruction": "У фінальному графі — одна адреса переходу, без перевірок читачем."
+      },
+      "source_manifest_sha256": "de93ee2cebb5160894d6efeb95444dbe8277e5f48073355332e840464d9fb7b5",
+      "audit_state_sha256": "713aaba558da7b196cc37b32be3e57c5aa5888d1ef545d2307fd756b18d25a6b"
+    }
+  ],
+  "nodes": [
+    {
+      "id": "ST-R001",
+      "entry": "ST-BX003",
+      "day": 5,
+      "focus": "CH-02",
+      "title": "Три кроки",
+      "scene": "За ніч Терен навчився вгадувати з короткого вдиху, коли Орест міняє положення хворої ноги. Вранці бачить, як друг пробує підвестися. Мотузка від зв’язаних спереду зап’ясть іде до ніжки лави. Варек торкається вузла на ніжці, показує на насічки на протилежній стіні. Клинок Терена лежить на дальній полиці за спиною Варека, Вартовий стоїть у дверях.\n\nВарек хоче, щоб Ореста підвів до насічок саме друг. Обіцяє випустити Терена, щойно Орест уголос прочитає першу. Якщо Терен не поведе, чекатиме своєї волі зовні під вартою. Після повені Орест дав Теренові договорити, коли інші вже вирішили, чому той покинув пост. Тепер Терен мало не відповідає за двох.\n\n«Я хочу встати, — встигає Орест. — Страшно, що як дійду, таки прочитаю. Можеш підставити плече? Як скажу “досить”, спинись. А як не можеш, скажи йому, що я вже відмовився». Варек чує. Він дає їм спробувати. Від лави до стіни треба пройти через усю кімнату.",
+      "state": {
+        "day": 5,
+        "positions": {
+          "CH-02": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "condition": {
+          "NPC-11": "limp_T4_difficulty_rising_T5"
+        },
+        "offstage_last_seen": {},
+        "focus": "CH-02",
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "ordinary_road_kit",
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "source_knowledge_inherited": [
+          "власне свідчення T0; MSG-02 лише відправлено",
+          "Орися показала безпечну стежку від Рудної Брами",
+          "особисто бачили Ореста живим T4, форма зайшла W; доступ усередину невідомий"
+        ],
+        "knowledge_events": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "fact": "Варек свідомо допустив Терена до W, щоб схилити Ореста до співпраці; зброя залишена у W в недоступному місці."
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "fact": "Терен утримується в W окремо від Ореста; Варек використовує дружбу для тиску. Про прибуття Орисі Терен не знає."
+          }
+        ],
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "source": "not_found",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "orest": "captive_tethered",
+        "teren": "detained_disarmed",
+        "ruta": "free_if_present",
+        "seyra": "free_if_present",
+        "guide": "LOC01_author_only",
+        "arms": "weapon_left_in_W",
+        "alert": "recognizes_and_detains_Teren",
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "last_seen_positions": {},
+        "next": "detained_pair_resistance",
+        "orest_observations": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "inherited_direct_identified_observation"
+          },
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "direct_live_captive"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "kind": "direct_live_captive_in_W"
+          }
+        ],
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "guard": "door_W",
+        "door": "open",
+        "work": "wall_marks",
+        "cup": "absent_from_scene",
+        "request": "shoulder_stop_or_relay_refusal",
+        "restraint": {
+          "CH-02": "detained_disarmed",
+          "NPC-11": "wrists_bound_bench"
+        },
+        "resources": {
+          "weapon": "shelf_W_out_of_reach",
+          "rope": "wrists_to_bench"
+        },
+        "consent": "refused_reading",
+        "enemy_progress": [],
+        "support": "no_new_contact"
+      }
+    },
+    {
+      "id": "ST-R002",
+      "entry": "ST-EX004",
+      "day": 11,
+      "focus": "CH-01",
+      "title": "Кухоль на підлозі",
+      "scene": "Орест сидить на підлозі біля стіни, на шляху від лави до дверей, за кілька кроків від лави. Ставить кухоль із решткою води на підлогу між ступнями. Зв’язаними руками йому ніяк не вдається загорнути край рукава під мотузку. «Поможеш, щоб менше терло? Тільки не кажи, що я за це сяду до роботи». Рута вже простягла руку, коли чує, як Варек шкребе каменем по долівці. Зупиняється, щоб вислухати обох.\n\nВажкий камінь так і лежить на підлозі. Варек хоче рівну поверхню, щоб розкласти перед Орестом дерев’яні планки з рисками. Кладе їх на долівку, де кожна гойдається на виступах. «Зроби мені стіл, і я дам йому самому подбати про руки». Рута бачить, що верхня дошка лави просто лежить у двох відкритих пазах. Можна зняти її вдвох за виступи, не лізучи під розхитану підпору. Вартовий загородив вихід. Варек уже бачив щуп на її поясі.\n\n«Мені б хоч раз самому напитися, — каже Орест. — А як ті планки мають лежати, я йому не скажу». Рута не знає, чи є на планках хоч одна справжня позначка. Копія при ній, вона її не показувала.",
+      "state": {
+        "day": 11,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-01": 11,
+          "ST-PER-01": 11,
+          "ANT-01": 11,
+          "NPC-11": 11,
+          "OP-WARDEN-01": 11
+        },
+        "offstage_last_seen": {
+          "CH-05": {
+            "site": "LOC-05",
+            "last_seen": 2
+          }
+        },
+        "condition": {
+          "ST-PER-01": "minor_knee_injury_able_to_walk_slowly"
+        },
+        "source_knowledge_inherited": [
+          "SRC-01 як отримана від Сейри копія, не додатковий розбір",
+          "не отримано MSG-01; остання зустріч із Сейрою T2",
+          "бачила форму T10; не знає імен Варека й Ореста, Сейра в Олвірі лише за старим свідченням"
+        ],
+        "known_orest_inherited": {
+          "day": null,
+          "kind": "not_identified"
+        },
+        "knowledge_events": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-O",
+            "fact": "Орест сам назвався й прямо сказав, що його утримують силою; Варек потребує його навички, просить оглянути підпору.",
+            "source": "пряма розмова та видимі зв’язані зап’ястя"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "fact": "W — звичайна майстерня; небезпечна підпора лави не магічна опора. Варта контролює вихід; Орест живий і отримав воду.",
+            "source": "спостереження та дія з кухлем"
+          }
+        ],
+        "orest_observations": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_bound_captive_O",
+            "site": "ST-O"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_captive_W",
+            "site": "ST-W"
+          }
+        ],
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "archive_copy_and_basic_probe",
+        "resources": {
+          "archive_copy": {
+            "holder": "CH-01",
+            "condition": "intact_working_copy_not_plate"
+          },
+          "probe": {
+            "holder": "CH-01",
+            "condition": "basic_probe"
+          },
+          "rope": "wrists_Orest",
+          "stone": "floor_W",
+          "wedge": "loose_under_bench"
+        },
+        "resource_events": [],
+        "access": {
+          "W": "admitted_under_supervision_exit_not_free",
+          "G": "unverified",
+          "P": "not_established",
+          "C": "not_established"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "throat": "unverified",
+        "orest": "captive_W_last_direct_T11",
+        "ruta": "under_supervised_admission_exit_not_free",
+        "seyra": "offstage_last_seen_only",
+        "guide": "declined_underground",
+        "alert": "Varek_knows_Ruta_can_inspect_workbench",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "guard": "door_W",
+        "door": "open",
+        "work": "boards_on_uneven_floor_bench_unsafe",
+        "cup": "floor_at_Orest",
+        "request": "ease_sleeve_no_work",
+        "restraint": {
+          "CH-01": "exit_guarded",
+          "NPC-11": "wrists_bound_front"
+        },
+        "consent": "conversation_only",
+        "enemy_progress": [],
+        "support": "no_new_contact"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "ST-RE001",
+      "from": "ST-R001",
+      "to": "ST-RX001",
+      "label": "Підставити плече й дати Орестові обрати мить зупинки",
+      "action": "Терен підходить з боку хворої ноги, дає Орестові спертися на себе. Варек відв’язує мотузку від лави, намотує кінець на долоню і йде слідом. Три нерівні кроки. «Досить». Варек уже показує на стіну. Терен опускається на коліно. В Ореста підгинається нога, і Терен обережно садовить його на підлогу, сам лишається поряд. Орест не називає жодної насічки. «Я думав, доведеться сказати двічі», — зізнається він.\n\n«Як же ти встанеш без нього?» Варек теж помітив, як зрадила нога. Він підбирає мотузку коротше, кличе Вартового від дверей стати між лавою та друзями, сам заходить з боку стіни й велить Теренові прибрати плече. До вільного на мить порога обом ще треба дістатися. Орест тихо просить допомогти йому пересісти під бічну стіну.",
+      "events": [
+        {
+          "type": "knowledge",
+          "topic": "offer",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Після першого прочитаного знака обіцяє випустити Терена. Інакше варта на O."
+        },
+        {
+          "type": "knowledge",
+          "topic": "stop_or_relay",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Просить плече й зупинку на перше слово або засвідчити вже висловлену відмову."
+        },
+        {
+          "type": "knowledge",
+          "topic": "heard_terms",
+          "day": 5,
+          "observer": "ANT-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Орест боїться піддатися, якщо друг доведе його до стіни."
+        },
+        {
+          "type": "act",
+          "topic": "lead",
+          "site": "ST-W",
+          "day": 5,
+          "actors": [
+            "CH-02",
+            "ANT-01",
+            "NPC-11"
+          ],
+          "changes": {
+            "restraint": {
+              "NPC-11": "wrists_bound_lead"
+            },
+            "resources": {
+              "rope": "wrists_held_by_Varek"
+            },
+            "consent": "support_only",
+            "orest": "assisted_walk_under_guard"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "stop",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "На третьому кроці Орест прямо просить зупинитися."
+        },
+        {
+          "type": "act",
+          "topic": "kneel",
+          "site": "ST-W",
+          "day": 5,
+          "actors": [
+            "CH-02",
+            "NPC-11"
+          ],
+          "changes": {
+            "orest": "seated_midroom_supported",
+            "teren": "kneeling_disarmed"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "leg",
+          "day": 5,
+          "observer": "ANT-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Побачив, як в Ореста підгинається нога, коли Терен стає на коліно."
+        },
+        {
+          "type": "knowledge",
+          "topic": "respect_stop",
+          "day": 5,
+          "observer": "NPC-11",
+          "source": "CH-02",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Терен зупинився на перше прохання і допоміг сісти."
+        },
+        {
+          "type": "act",
+          "topic": "divide",
+          "site": "ST-W",
+          "day": 5,
+          "actors": [
+            "ANT-01",
+            "OP-WARDEN-01",
+            "NPC-11",
+            "CH-02"
+          ],
+          "changes": {
+            "guard": "between_bench_and_pair",
+            "resources": {
+              "rope": "short_lead_held_by_Varek"
+            },
+            "alert": "orders_separation",
+            "support": "shoulder_until_separated"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "side_wall",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Сидячи просить допомогти пересісти під бічну стіну."
+        }
+      ],
+      "entry": "ST-BX003",
+      "day": 5,
+      "focus": "CH-02",
+      "price": "Орест зміг зупинитись і зберіг підтримку. Посеред кімнати без спинки лави йому важче підвестися. Варек тримає обидва зап’ястя на короткій прив’язі й уже готується розділити друзів.",
+      "terminal": false
+    },
+    {
+      "id": "ST-RE002",
+      "from": "ST-R001",
+      "to": "ST-RX002",
+      "label": "Повторити відмову друга й вийти під варту",
+      "action": "«Не знаю, чи спинюся, коли за крок буде воля. Він уже відмовився». Терен бачить, як Орест знову сідає. Варек лишає вузол на ніжці, веде Терена до порога й посилає Вартового з ним на O. Сам залишається з Орестом у W. Вартовий перекриває спуск. Звідси Терен бачить одвірок, лаву за ним уже не видно.\n\nІз дверей Варек гукає, що варто Орестові вимовити бодай один знак — і Терен піде. Терен раптом розуміє, для чого його поставили так близько. Орест має почути, як друг проситиметься додому. Терен натомість кричить у відчинені двері, що згоден чекати. У відповідь долітає Орестове «чув». Варек зачиняє двері зсередини.",
+      "events": [
+        {
+          "type": "knowledge",
+          "topic": "offer",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Після першого прочитаного знака обіцяє випустити Терена. Інакше варта на O."
+        },
+        {
+          "type": "knowledge",
+          "topic": "stop_or_relay",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Просить плече й зупинку на перше слово або засвідчити вже висловлену відмову."
+        },
+        {
+          "type": "knowledge",
+          "topic": "heard_terms",
+          "day": 5,
+          "observer": "ANT-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Орест боїться піддатися, якщо друг доведе його до стіни."
+        },
+        {
+          "type": "knowledge",
+          "topic": "relay",
+          "day": 5,
+          "observer": "ANT-01",
+          "source": "CH-02",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Терен відмовився вести друга і повторив його відмову."
+        },
+        {
+          "type": "knowledge",
+          "topic": "last_sight",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Орест знову сів біля лави прив’язаний, до виходу Терена."
+        },
+        {
+          "type": "act",
+          "topic": "escort",
+          "site": "ST-W",
+          "day": 5,
+          "actors": [
+            "ANT-01",
+            "CH-02",
+            "OP-WARDEN-01"
+          ],
+          "changes": {
+            "consent": "relay_only",
+            "orest": "tethered_bench_W",
+            "guard": "escort_to_O"
+          }
+        },
+        {
+          "type": "move",
+          "from": "ST-W",
+          "to": "ST-O",
+          "actors": [
+            "CH-02",
+            "OP-WARDEN-01"
+          ],
+          "depart": 5,
+          "arrive": 5
+        },
+        {
+          "type": "act",
+          "topic": "bar",
+          "site": "ST-O",
+          "day": 5,
+          "actors": [
+            "OP-WARDEN-01",
+            "CH-02"
+          ],
+          "changes": {
+            "guard": "blocks_descent_O",
+            "teren": "detained_disarmed_O",
+            "access": {
+              "W": "outside_under_guard"
+            }
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "repeat_offer",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "ANT-01",
+          "site": "ST-O",
+          "source_site": "ST-W",
+          "channel": "voice_only",
+          "fact": "Із дверей Варек ще раз обіцяє волю за один знак."
+        },
+        {
+          "type": "knowledge",
+          "topic": "wait",
+          "day": 5,
+          "observer": "NPC-11",
+          "source": "CH-02",
+          "site": "ST-W",
+          "source_site": "ST-O",
+          "channel": "voice_only",
+          "fact": "З майданчика крізь двері чує готовність друга чекати."
+        },
+        {
+          "type": "knowledge",
+          "topic": "heard",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "NPC-11",
+          "site": "ST-O",
+          "source_site": "ST-W",
+          "channel": "voice_only",
+          "fact": "Лише голос у відповідь із W перед зачиненням дверей."
+        },
+        {
+          "type": "act",
+          "topic": "shut",
+          "site": "ST-W",
+          "day": 5,
+          "actors": [
+            "ANT-01"
+          ],
+          "changes": {
+            "door": "closed_by_Varek",
+            "alert": "isolates_Orest",
+            "support": "last_voice_before_shut"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "no_contact",
+          "day": 5,
+          "observer": "CH-02",
+          "source": "CH-02",
+          "site": "ST-O",
+          "source_site": "ST-O",
+          "channel": "sight",
+          "fact": "З місця між дверима та Вартовим не видно, кого гукнути."
+        }
+      ],
+      "entry": "ST-BX003",
+      "day": 5,
+      "focus": "CH-02",
+      "price": "Терена почули. Тепер він не може ні подати другові руку, ні засвідчити, що станеться далі. Терен без клинка, затиснутий між дверима та Вартовим. Звідси він не бачить нікого, кого міг би покликати на допомогу.",
+      "terminal": false
+    },
+    {
+      "id": "ST-RE003",
+      "from": "ST-R002",
+      "to": "ST-RX003",
+      "label": "Вимагати вільних рук наперед і зняти дошку разом із Вареком",
+      "action": "Рута показує, за які краї можна взятися. Другий кінець доведеться підняти водночас із першим. «Станеш навпроти. Але спершу зніми мотузку». Варек вагається. Тоді сам підсовує Орестові кухоль ближче. «Може, руки в тебе швидші за язик». Тепер Рута здогадується, на що він розраховує. Варек відсуває планки від Ореста, наказує Вартовому лишатися в дверях. Знімає мотузку, заправляє її за свій пояс. Орест розтирає зап’ястя й бере кухоль обома руками. П’є повільно, ковток за ковтком. Трохи води хлюпає за край. Рута втримується від бажання підхопити його.\n\nРута і Варек підіймають порожню дошку за кінці й кладуть плазом на підлогу осторонь каменя. Широка дошка лягає відразу на три виступи. Варек тисне на середину, під долонею не хитається. Рута відступає. Варек викладає планки на дошці й просить виправити одну, яку навмисне повертає впоперек. Орест відсуває кухоль від планок, кладе руки на коліна. «Я сам скажу, коли захочу доторкнутись». Варек сідає між ним і Рутою, переносить першу планку до її ніг і питає, що тепер виправила б вона.",
+      "events": [
+        {
+          "type": "knowledge",
+          "topic": "sleeve",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Просить поправити рукав без обіцянки працювати."
+        },
+        {
+          "type": "knowledge",
+          "topic": "surface",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Варек хоче рівну поверхню для планок і пропонує свободу рук."
+        },
+        {
+          "type": "knowledge",
+          "topic": "slots",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "CH-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "sight",
+          "fact": "Дошка на відкритих пазах, є виступи для спільного підйому."
+        },
+        {
+          "type": "knowledge",
+          "topic": "no_order",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Хоче пити сам, відмовляється назвати порядок планок."
+        },
+        {
+          "type": "knowledge",
+          "topic": "no_answer",
+          "day": 11,
+          "observer": "ANT-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Чує відмову Ореста назвати порядок позначок."
+        },
+        {
+          "type": "knowledge",
+          "topic": "terms",
+          "day": 11,
+          "observer": "ANT-01",
+          "source": "CH-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Рута показала обидва краї й вимагає спершу зняти мотузку."
+        },
+        {
+          "type": "act",
+          "topic": "unbind",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "OP-WARDEN-01"
+          ],
+          "changes": {
+            "restraint": {
+              "NPC-11": "free_hands_guarded"
+            },
+            "resources": {
+              "rope": "belt_Varek"
+            },
+            "consent": "lift_only",
+            "orest": "captive_free_hands_W"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "drinks",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Орест сам бере кухоль вільними руками і п’є."
+        },
+        {
+          "type": "act",
+          "topic": "lift",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "ANT-01",
+            "CH-01"
+          ],
+          "changes": {
+            "work": "board_flat_floor_unloaded"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "stable",
+          "day": 11,
+          "observer": "ANT-01",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "touch",
+          "fact": "Під долонею середина дошки на трьох виступах не хитається."
+        },
+        {
+          "type": "act",
+          "topic": "sort",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "ANT-01",
+            "NPC-11"
+          ],
+          "changes": {
+            "work": "slats_on_board_one_turned"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "declines",
+          "day": 11,
+          "observer": "ANT-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Руки на колінах, виправляти не став, рішення залишив за собою."
+        },
+        {
+          "type": "knowledge",
+          "topic": "refuses_sort",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Орест сам залишив за собою рішення, чи торкатися планок."
+        },
+        {
+          "type": "act",
+          "topic": "separate",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "ANT-01",
+            "NPC-11",
+            "CH-01"
+          ],
+          "changes": {
+            "work": "one_slat_at_Ruta_others_on_board",
+            "alert": "tests_Ruta_between_them",
+            "cup": "beside_Orest_away_from_slats",
+            "support": "separated_by_Varek"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "test",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Варек поклав одну планку біля ніг і тепер запитує її."
+        }
+      ],
+      "entry": "ST-EX004",
+      "day": 11,
+      "focus": "CH-01",
+      "price": "Орест напився без чужої руки. Варек дістав придатну площину й тепер може випробовувати їх нарізно навіть у спільній кімнаті. Пута в нього під рукою, вихід перекритий.",
+      "terminal": false
+    },
+    {
+      "id": "ST-RE004",
+      "from": "ST-R002",
+      "to": "ST-RX004",
+      "label": "Залишити лаву в спокої і підкласти рукав під пута",
+      "action": "Рута відмовляється готувати місце для допиту. Просить дозволу торкнутися лише тканини. Варек велить покласти щуп до його ніг, перш ніж наблизитися до вузла. Рута знімає щуп з пояса, кладе, чекає, доки Варек підбере його. Варек дозволяє підправити рукав. Рута стає навколішки біля Ореста. Хоче просунути палець під мотузку. «Боляче». Відразу забирає руку. Орест сам повертає кисті й показує, де під витком лишився край манжети. За його кивком Рута розправляє складку, вузол не рушає. «Так легше». Орест пробує підняти кухоль. Цього разу просить підтримати дно.\n\n«Підбити клин глибше, та й годі». Варек присідає збоку лави й тисне кінцем щупа на скошений край клина. Клин зсувається, підпора хилиться вбік. Один кінець дошки падає на підлогу у вільний проміжок між лавою та стіною. Орест здригається, Рута втримує кухоль. Варек залишає щуп у себе. Вказує на похилену дошку й наказує Руті перетягти її до світла в дверях. Вартовий не відступив.",
+      "events": [
+        {
+          "type": "knowledge",
+          "topic": "sleeve",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Просить поправити рукав без обіцянки працювати."
+        },
+        {
+          "type": "knowledge",
+          "topic": "surface",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Варек хоче рівну поверхню для планок і пропонує свободу рук."
+        },
+        {
+          "type": "knowledge",
+          "topic": "slots",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "CH-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "sight",
+          "fact": "Дошка на відкритих пазах, є виступи для спільного підйому."
+        },
+        {
+          "type": "knowledge",
+          "topic": "no_order",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Хоче пити сам, відмовляється назвати порядок планок."
+        },
+        {
+          "type": "knowledge",
+          "topic": "no_answer",
+          "day": 11,
+          "observer": "ANT-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Чує відмову Ореста назвати порядок позначок."
+        },
+        {
+          "type": "knowledge",
+          "topic": "decline_bench",
+          "day": 11,
+          "observer": "ANT-01",
+          "source": "CH-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Рута відмовилася готувати місце для допиту, просить поправити тканину."
+        },
+        {
+          "type": "act",
+          "topic": "take_probe",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "CH-01",
+            "ANT-01"
+          ],
+          "changes": {
+            "resources": {
+              "probe": {
+                "holder": "ANT-01",
+                "condition": "basic_probe"
+              }
+            },
+            "kit": "archive_copy_only",
+            "alert": "probe_seized_allows_cuff"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "pain",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Орест зупинив першу спробу й показав край рукава."
+        },
+        {
+          "type": "act",
+          "topic": "cuff",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "CH-01",
+            "NPC-11"
+          ],
+          "changes": {
+            "consent": "cuff_and_cup_only",
+            "orest": "captive_bound_sleeve_smoothed_W"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "hold_cup",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "NPC-11",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Орест каже, що легше, і просить підтримати кухоль знизу."
+        },
+        {
+          "type": "act",
+          "topic": "aid",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "CH-01",
+            "NPC-11"
+          ],
+          "changes": {
+            "cup": "held_by_Orest_supported_by_Ruta",
+            "support": "cuff_smoothed_cup_supported"
+          }
+        },
+        {
+          "type": "act",
+          "topic": "slip",
+          "site": "ST-W",
+          "day": 11,
+          "actors": [
+            "ANT-01"
+          ],
+          "changes": {
+            "resources": {
+              "wedge": "shifted_under_bench"
+            },
+            "work": "board_one_end_down_unsafe"
+          }
+        },
+        {
+          "type": "knowledge",
+          "topic": "drop",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Бачить зсув клина від щупа й падіння краю дошки."
+        },
+        {
+          "type": "knowledge",
+          "topic": "carry",
+          "day": 11,
+          "observer": "CH-01",
+          "source": "ANT-01",
+          "site": "ST-W",
+          "source_site": "ST-W",
+          "channel": "direct",
+          "fact": "Варек вимагає перетягти дошку до дверей, прохід перекритий."
+        }
+      ],
+      "entry": "ST-EX004",
+      "day": 11,
+      "focus": "CH-01",
+      "price": "Оресту менше тисне складка, але руки досі зв’язані. Рута лишилася без щупа. Тепер один кінець дошки на підлозі, другий може зісковзнути з паза. Щоб тягти дошку до дверей, доведеться пройти повз Ореста.",
+      "terminal": false
+    }
+  ],
+  "exits": [
+    {
+      "id": "ST-RX001",
+      "entry": "ST-BX003",
+      "day": 5,
+      "focus": "CH-02",
+      "price": "Орест зміг зупинитись і зберіг підтримку. Посеред кімнати без спинки лави йому важче підвестися. Варек тримає обидва зап’ястя на короткій прив’язі й уже готується розділити друзів.",
+      "terminal": false,
+      "title": "Підставити плече й дати Орестові обрати мить зупинки",
+      "objective": "Терен має встигнути підтримати друга на шляху до бічної стіни. Перевірити, чи вистачить довжини мотузки й чи Варек відпустить її під загрозою падіння. Не вважати поріг досяжним без руху повз варту.",
+      "development_target": "reach_side_wall",
+      "remaining_requirements": [
+        "Довжина прив’язі",
+        "Згода на підтримку",
+        "Рух варти та прохід"
+      ],
+      "kind": "interface",
+      "status": "pending_review",
+      "candidate_ending": null,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.6",
+      "state": {
+        "day": 5,
+        "positions": {
+          "CH-02": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "condition": {
+          "NPC-11": "limp_T4_difficulty_rising_T5"
+        },
+        "offstage_last_seen": {},
+        "focus": "CH-02",
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "ordinary_road_kit",
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "source_knowledge_inherited": [
+          "власне свідчення T0; MSG-02 лише відправлено",
+          "Орися показала безпечну стежку від Рудної Брами",
+          "особисто бачили Ореста живим T4, форма зайшла W; доступ усередину невідомий"
+        ],
+        "knowledge_events": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "fact": "Варек свідомо допустив Терена до W, щоб схилити Ореста до співпраці; зброя залишена у W в недоступному місці."
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "fact": "Терен утримується в W окремо від Ореста; Варек використовує дружбу для тиску. Про прибуття Орисі Терен не знає."
+          },
+          {
+            "topic": "offer",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Після першого прочитаного знака обіцяє випустити Терена. Інакше варта на O."
+          },
+          {
+            "topic": "stop_or_relay",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить плече й зупинку на перше слово або засвідчити вже висловлену відмову."
+          },
+          {
+            "topic": "heard_terms",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест боїться піддатися, якщо друг доведе його до стіни."
+          },
+          {
+            "topic": "stop",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "На третьому кроці Орест прямо просить зупинитися."
+          },
+          {
+            "topic": "leg",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Побачив, як в Ореста підгинається нога, коли Терен стає на коліно."
+          },
+          {
+            "topic": "respect_stop",
+            "day": 5,
+            "observer": "NPC-11",
+            "source": "CH-02",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Терен зупинився на перше прохання і допоміг сісти."
+          },
+          {
+            "topic": "side_wall",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Сидячи просить допомогти пересісти під бічну стіну."
+          }
+        ],
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "source": "not_found",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "orest": "seated_midroom_supported",
+        "teren": "kneeling_disarmed",
+        "ruta": "free_if_present",
+        "seyra": "free_if_present",
+        "guide": "LOC01_author_only",
+        "arms": "weapon_left_in_W",
+        "alert": "orders_separation",
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "last_seen_positions": {},
+        "next": "reach_side_wall",
+        "orest_observations": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "inherited_direct_identified_observation"
+          },
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "direct_live_captive"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "kind": "direct_live_captive_in_W"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "stop_or_relay"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "stop"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "side_wall"
+          }
+        ],
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "guard": "between_bench_and_pair",
+        "door": "open",
+        "work": "wall_marks",
+        "cup": "absent_from_scene",
+        "request": "shoulder_stop_or_relay_refusal",
+        "restraint": {
+          "CH-02": "detained_disarmed",
+          "NPC-11": "wrists_bound_lead"
+        },
+        "resources": {
+          "weapon": "shelf_W_out_of_reach",
+          "rope": "short_lead_held_by_Varek"
+        },
+        "consent": "support_only",
+        "enemy_progress": [
+          "lead",
+          "divide"
+        ],
+        "support": "shoulder_until_separated"
+      }
+    },
+    {
+      "id": "ST-RX002",
+      "entry": "ST-BX003",
+      "day": 5,
+      "focus": "CH-02",
+      "price": "Терена почули. Тепер він не може ні подати другові руку, ні засвідчити, що станеться далі. Терен без клинка, затиснутий між дверима та Вартовим. Звідси він не бачить нікого, кого міг би покликати на допомогу.",
+      "terminal": false,
+      "title": "Повторити відмову друга й вийти під варту",
+      "objective": "Терен хоче дістатися вздовж стіни до краю, щоб роздивитися перший поворот стежки. Перевірити, чи Вартовий відріже і цей бік та чи є кому гукнути. Останній голос Ореста перед зачиненням дверей не свідчить про подальші події у W.",
+      "development_target": "look_for_witness",
+      "remaining_requirements": [
+        "Бічний огляд O",
+        "Перекритий спуск",
+        "Реальний адресат"
+      ],
+      "kind": "interface",
+      "status": "pending_review",
+      "candidate_ending": null,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.6",
+      "state": {
+        "day": 5,
+        "positions": {
+          "CH-02": "ST-O",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-O"
+        },
+        "condition": {
+          "NPC-11": "limp_T4_difficulty_rising_T5"
+        },
+        "offstage_last_seen": {},
+        "focus": "CH-02",
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "ordinary_road_kit",
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "source_knowledge_inherited": [
+          "власне свідчення T0; MSG-02 лише відправлено",
+          "Орися показала безпечну стежку від Рудної Брами",
+          "особисто бачили Ореста живим T4, форма зайшла W; доступ усередину невідомий"
+        ],
+        "knowledge_events": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "fact": "Варек свідомо допустив Терена до W, щоб схилити Ореста до співпраці; зброя залишена у W в недоступному місці."
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "fact": "Терен утримується в W окремо від Ореста; Варек використовує дружбу для тиску. Про прибуття Орисі Терен не знає."
+          },
+          {
+            "topic": "offer",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Після першого прочитаного знака обіцяє випустити Терена. Інакше варта на O."
+          },
+          {
+            "topic": "stop_or_relay",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить плече й зупинку на перше слово або засвідчити вже висловлену відмову."
+          },
+          {
+            "topic": "heard_terms",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест боїться піддатися, якщо друг доведе його до стіни."
+          },
+          {
+            "topic": "relay",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "CH-02",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Терен відмовився вести друга і повторив його відмову."
+          },
+          {
+            "topic": "last_sight",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест знову сів біля лави прив’язаний, до виходу Терена."
+          },
+          {
+            "topic": "repeat_offer",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "ANT-01",
+            "site": "ST-O",
+            "source_site": "ST-W",
+            "channel": "voice_only",
+            "fact": "Із дверей Варек ще раз обіцяє волю за один знак."
+          },
+          {
+            "topic": "wait",
+            "day": 5,
+            "observer": "NPC-11",
+            "source": "CH-02",
+            "site": "ST-W",
+            "source_site": "ST-O",
+            "channel": "voice_only",
+            "fact": "З майданчика крізь двері чує готовність друга чекати."
+          },
+          {
+            "topic": "heard",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-O",
+            "source_site": "ST-W",
+            "channel": "voice_only",
+            "fact": "Лише голос у відповідь із W перед зачиненням дверей."
+          },
+          {
+            "topic": "no_contact",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "CH-02",
+            "site": "ST-O",
+            "source_site": "ST-O",
+            "channel": "sight",
+            "fact": "З місця між дверима та Вартовим не видно, кого гукнути."
+          }
+        ],
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "source": "not_found",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "orest": "tethered_bench_W",
+        "teren": "detained_disarmed_O",
+        "ruta": "free_if_present",
+        "seyra": "free_if_present",
+        "guide": "LOC01_author_only",
+        "arms": "weapon_left_in_W",
+        "alert": "isolates_Orest",
+        "access": {
+          "W": "outside_under_guard",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "last_seen_positions": {},
+        "next": "look_for_witness",
+        "orest_observations": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "inherited_direct_identified_observation"
+          },
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "direct_live_captive"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "kind": "direct_live_captive_in_W"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "stop_or_relay"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "last_sight"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "heard"
+          }
+        ],
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "guard": "blocks_descent_O",
+        "door": "closed_by_Varek",
+        "work": "wall_marks",
+        "cup": "absent_from_scene",
+        "request": "shoulder_stop_or_relay_refusal",
+        "restraint": {
+          "CH-02": "detained_disarmed",
+          "NPC-11": "wrists_bound_bench"
+        },
+        "resources": {
+          "weapon": "shelf_W_out_of_reach",
+          "rope": "wrists_to_bench"
+        },
+        "consent": "relay_only",
+        "enemy_progress": [
+          "escort",
+          "shut"
+        ],
+        "support": "last_voice_before_shut"
+      }
+    },
+    {
+      "id": "ST-RX003",
+      "entry": "ST-EX004",
+      "day": 11,
+      "focus": "CH-01",
+      "price": "Орест напився без чужої руки. Варек дістав придатну площину й тепер може випробовувати їх нарізно навіть у спільній кімнаті. Пута в нього під рукою, вихід перекритий.",
+      "terminal": false,
+      "title": "Вимагати вільних рук наперед і зняти дошку разом із Вареком",
+      "objective": "Рута має повернути Варекові планку або залишити її біля себе під його наглядом. Перевірити, чи зможе Орест дістатися до Рути, коли Варек знову потягнеться до мотузки. Фах майстрині не дає знання порядку знаків.",
+      "development_target": "return_slat",
+      "remaining_requirements": [
+        "Доступ до Ореста",
+        "Нагляд над руками",
+        "Планка й мотузка"
+      ],
+      "kind": "interface",
+      "status": "pending_review",
+      "candidate_ending": null,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.6",
+      "state": {
+        "day": 11,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-01": 11,
+          "ST-PER-01": 11,
+          "ANT-01": 11,
+          "NPC-11": 11,
+          "OP-WARDEN-01": 11
+        },
+        "offstage_last_seen": {
+          "CH-05": {
+            "site": "LOC-05",
+            "last_seen": 2
+          }
+        },
+        "condition": {
+          "ST-PER-01": "minor_knee_injury_able_to_walk_slowly"
+        },
+        "source_knowledge_inherited": [
+          "SRC-01 як отримана від Сейри копія, не додатковий розбір",
+          "не отримано MSG-01; остання зустріч із Сейрою T2",
+          "бачила форму T10; не знає імен Варека й Ореста, Сейра в Олвірі лише за старим свідченням"
+        ],
+        "known_orest_inherited": {
+          "day": null,
+          "kind": "not_identified"
+        },
+        "knowledge_events": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-O",
+            "fact": "Орест сам назвався й прямо сказав, що його утримують силою; Варек потребує його навички, просить оглянути підпору.",
+            "source": "пряма розмова та видимі зв’язані зап’ястя"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "fact": "W — звичайна майстерня; небезпечна підпора лави не магічна опора. Варта контролює вихід; Орест живий і отримав воду.",
+            "source": "спостереження та дія з кухлем"
+          },
+          {
+            "topic": "sleeve",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить поправити рукав без обіцянки працювати."
+          },
+          {
+            "topic": "surface",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек хоче рівну поверхню для планок і пропонує свободу рук."
+          },
+          {
+            "topic": "slots",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "sight",
+            "fact": "Дошка на відкритих пазах, є виступи для спільного підйому."
+          },
+          {
+            "topic": "no_order",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Хоче пити сам, відмовляється назвати порядок планок."
+          },
+          {
+            "topic": "no_answer",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Чує відмову Ореста назвати порядок позначок."
+          },
+          {
+            "topic": "terms",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Рута показала обидва краї й вимагає спершу зняти мотузку."
+          },
+          {
+            "topic": "drinks",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест сам бере кухоль вільними руками і п’є."
+          },
+          {
+            "topic": "stable",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "touch",
+            "fact": "Під долонею середина дошки на трьох виступах не хитається."
+          },
+          {
+            "topic": "declines",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Руки на колінах, виправляти не став, рішення залишив за собою."
+          },
+          {
+            "topic": "refuses_sort",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест сам залишив за собою рішення, чи торкатися планок."
+          },
+          {
+            "topic": "test",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек поклав одну планку біля ніг і тепер запитує її."
+          }
+        ],
+        "orest_observations": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_bound_captive_O",
+            "site": "ST-O"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_captive_W",
+            "site": "ST-W"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "sleeve"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "no_order"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "drinks"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "refuses_sort"
+          }
+        ],
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "archive_copy_and_basic_probe",
+        "resources": {
+          "archive_copy": {
+            "holder": "CH-01",
+            "condition": "intact_working_copy_not_plate"
+          },
+          "probe": {
+            "holder": "CH-01",
+            "condition": "basic_probe"
+          },
+          "rope": "belt_Varek",
+          "stone": "floor_W",
+          "wedge": "loose_under_bench"
+        },
+        "resource_events": [],
+        "access": {
+          "W": "admitted_under_supervision_exit_not_free",
+          "G": "unverified",
+          "P": "not_established",
+          "C": "not_established"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "throat": "unverified",
+        "orest": "captive_free_hands_W",
+        "ruta": "under_supervised_admission_exit_not_free",
+        "seyra": "offstage_last_seen_only",
+        "guide": "declined_underground",
+        "alert": "tests_Ruta_between_them",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "guard": "door_W",
+        "door": "open",
+        "work": "one_slat_at_Ruta_others_on_board",
+        "cup": "beside_Orest_away_from_slats",
+        "request": "ease_sleeve_no_work",
+        "restraint": {
+          "CH-01": "exit_guarded",
+          "NPC-11": "free_hands_guarded"
+        },
+        "consent": "lift_only",
+        "enemy_progress": [
+          "unbind",
+          "lift",
+          "sort",
+          "separate"
+        ],
+        "support": "separated_by_Varek",
+        "next": "return_slat"
+      }
+    },
+    {
+      "id": "ST-RX004",
+      "entry": "ST-EX004",
+      "day": 11,
+      "focus": "CH-01",
+      "price": "Оресту менше тисне складка, але руки досі зв’язані. Рута лишилася без щупа. Тепер один кінець дошки на підлозі, другий може зісковзнути з паза. Щоб тягти дошку до дверей, доведеться пройти повз Ореста.",
+      "terminal": false,
+      "title": "Залишити лаву в спокої і підкласти рукав під пута",
+      "objective": "Рута хоче спершу відвести Ореста з дороги. Перевірити, кому Варек доручить вільний кінець і чи поступиться Вартовий місцем біля дверей. На O ніхто ще не вийшов.",
+      "development_target": "clear_carry_path",
+      "remaining_requirements": [
+        "Згода на переміщення",
+        "Нестійкий край",
+        "Вартовий у дверях"
+      ],
+      "kind": "interface",
+      "status": "pending_review",
+      "candidate_ending": null,
+      "active_ending": null,
+      "active_crossing": null,
+      "next": "8.4а.2б.5к.6",
+      "state": {
+        "day": 11,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-01": 11,
+          "ST-PER-01": 11,
+          "ANT-01": 11,
+          "NPC-11": 11,
+          "OP-WARDEN-01": 11
+        },
+        "offstage_last_seen": {
+          "CH-05": {
+            "site": "LOC-05",
+            "last_seen": 2
+          }
+        },
+        "condition": {
+          "ST-PER-01": "minor_knee_injury_able_to_walk_slowly"
+        },
+        "source_knowledge_inherited": [
+          "SRC-01 як отримана від Сейри копія, не додатковий розбір",
+          "не отримано MSG-01; остання зустріч із Сейрою T2",
+          "бачила форму T10; не знає імен Варека й Ореста, Сейра в Олвірі лише за старим свідченням"
+        ],
+        "known_orest_inherited": {
+          "day": null,
+          "kind": "not_identified"
+        },
+        "knowledge_events": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-O",
+            "fact": "Орест сам назвався й прямо сказав, що його утримують силою; Варек потребує його навички, просить оглянути підпору.",
+            "source": "пряма розмова та видимі зв’язані зап’ястя"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "fact": "W — звичайна майстерня; небезпечна підпора лави не магічна опора. Варта контролює вихід; Орест живий і отримав воду.",
+            "source": "спостереження та дія з кухлем"
+          },
+          {
+            "topic": "sleeve",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить поправити рукав без обіцянки працювати."
+          },
+          {
+            "topic": "surface",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек хоче рівну поверхню для планок і пропонує свободу рук."
+          },
+          {
+            "topic": "slots",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "sight",
+            "fact": "Дошка на відкритих пазах, є виступи для спільного підйому."
+          },
+          {
+            "topic": "no_order",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Хоче пити сам, відмовляється назвати порядок планок."
+          },
+          {
+            "topic": "no_answer",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Чує відмову Ореста назвати порядок позначок."
+          },
+          {
+            "topic": "decline_bench",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Рута відмовилася готувати місце для допиту, просить поправити тканину."
+          },
+          {
+            "topic": "pain",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест зупинив першу спробу й показав край рукава."
+          },
+          {
+            "topic": "hold_cup",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест каже, що легше, і просить підтримати кухоль знизу."
+          },
+          {
+            "topic": "drop",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Бачить зсув клина від щупа й падіння краю дошки."
+          },
+          {
+            "topic": "carry",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек вимагає перетягти дошку до дверей, прохід перекритий."
+          }
+        ],
+        "orest_observations": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_bound_captive_O",
+            "site": "ST-O"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_captive_W",
+            "site": "ST-W"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "sleeve"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "no_order"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "pain"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "hold_cup"
+          }
+        ],
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "archive_copy_only",
+        "resources": {
+          "archive_copy": {
+            "holder": "CH-01",
+            "condition": "intact_working_copy_not_plate"
+          },
+          "probe": {
+            "holder": "ANT-01",
+            "condition": "basic_probe"
+          },
+          "rope": "wrists_Orest",
+          "stone": "floor_W",
+          "wedge": "shifted_under_bench"
+        },
+        "resource_events": [
+          {
+            "resource": "probe",
+            "from": "CH-01",
+            "to": "ANT-01",
+            "condition": "basic_probe",
+            "day": 11,
+            "site": "ST-W",
+            "reason": "умова доступу до рукава",
+            "after_moves": 0
+          }
+        ],
+        "access": {
+          "W": "admitted_under_supervision_exit_not_free",
+          "G": "unverified",
+          "P": "not_established",
+          "C": "not_established"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "throat": "unverified",
+        "orest": "captive_bound_sleeve_smoothed_W",
+        "ruta": "under_supervised_admission_exit_not_free",
+        "seyra": "offstage_last_seen_only",
+        "guide": "declined_underground",
+        "alert": "probe_seized_allows_cuff",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "guard": "door_W",
+        "door": "open",
+        "work": "board_one_end_down_unsafe",
+        "cup": "held_by_Orest_supported_by_Ruta",
+        "request": "ease_sleeve_no_work",
+        "restraint": {
+          "CH-01": "exit_guarded",
+          "NPC-11": "wrists_bound_front"
+        },
+        "consent": "cuff_and_cup_only",
+        "enemy_progress": [
+          "take_probe",
+          "slip"
+        ],
+        "support": "cuff_smoothed_cup_supported",
+        "next": "clear_carry_path"
+      }
+    }
+  ],
+  "route_manifest": [
+    {
+      "route": "ST-RX001",
+      "entry": "ST-BX003",
+      "origin_manifest_sha256": "fcf7905ef561d89e0aad49fbf8ab5c270b919bfc961ab4a8ad2bf8e5d0e7d0bd",
+      "origin_state_sha256": "8bff13286630aa663a6d91fbb7070813fda1f1d46b5adc149e8f1d33d70de517",
+      "node_path": [
+        "ST-R001"
+      ],
+      "edge_path": [
+        "ST-RE001"
+      ],
+      "day": 5,
+      "state": {
+        "day": 5,
+        "positions": {
+          "CH-02": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "condition": {
+          "NPC-11": "limp_T4_difficulty_rising_T5"
+        },
+        "offstage_last_seen": {},
+        "focus": "CH-02",
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "ordinary_road_kit",
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "source_knowledge_inherited": [
+          "власне свідчення T0; MSG-02 лише відправлено",
+          "Орися показала безпечну стежку від Рудної Брами",
+          "особисто бачили Ореста живим T4, форма зайшла W; доступ усередину невідомий"
+        ],
+        "knowledge_events": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "fact": "Варек свідомо допустив Терена до W, щоб схилити Ореста до співпраці; зброя залишена у W в недоступному місці."
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "fact": "Терен утримується в W окремо від Ореста; Варек використовує дружбу для тиску. Про прибуття Орисі Терен не знає."
+          },
+          {
+            "topic": "offer",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Після першого прочитаного знака обіцяє випустити Терена. Інакше варта на O."
+          },
+          {
+            "topic": "stop_or_relay",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить плече й зупинку на перше слово або засвідчити вже висловлену відмову."
+          },
+          {
+            "topic": "heard_terms",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест боїться піддатися, якщо друг доведе його до стіни."
+          },
+          {
+            "topic": "stop",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "На третьому кроці Орест прямо просить зупинитися."
+          },
+          {
+            "topic": "leg",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Побачив, як в Ореста підгинається нога, коли Терен стає на коліно."
+          },
+          {
+            "topic": "respect_stop",
+            "day": 5,
+            "observer": "NPC-11",
+            "source": "CH-02",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Терен зупинився на перше прохання і допоміг сісти."
+          },
+          {
+            "topic": "side_wall",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Сидячи просить допомогти пересісти під бічну стіну."
+          }
+        ],
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "source": "not_found",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "orest": "seated_midroom_supported",
+        "teren": "kneeling_disarmed",
+        "ruta": "free_if_present",
+        "seyra": "free_if_present",
+        "guide": "LOC01_author_only",
+        "arms": "weapon_left_in_W",
+        "alert": "orders_separation",
+        "access": {
+          "W": "detained",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "last_seen_positions": {},
+        "next": "reach_side_wall",
+        "orest_observations": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "inherited_direct_identified_observation"
+          },
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "direct_live_captive"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "kind": "direct_live_captive_in_W"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "stop_or_relay"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "stop"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "side_wall"
+          }
+        ],
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "guard": "between_bench_and_pair",
+        "door": "open",
+        "work": "wall_marks",
+        "cup": "absent_from_scene",
+        "request": "shoulder_stop_or_relay_refusal",
+        "restraint": {
+          "CH-02": "detained_disarmed",
+          "NPC-11": "wrists_bound_lead"
+        },
+        "resources": {
+          "weapon": "shelf_W_out_of_reach",
+          "rope": "short_lead_held_by_Varek"
+        },
+        "consent": "support_only",
+        "enemy_progress": [
+          "lead",
+          "divide"
+        ],
+        "support": "shoulder_until_separated"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-RX002",
+      "entry": "ST-BX003",
+      "origin_manifest_sha256": "fcf7905ef561d89e0aad49fbf8ab5c270b919bfc961ab4a8ad2bf8e5d0e7d0bd",
+      "origin_state_sha256": "8bff13286630aa663a6d91fbb7070813fda1f1d46b5adc149e8f1d33d70de517",
+      "node_path": [
+        "ST-R001"
+      ],
+      "edge_path": [
+        "ST-RE002"
+      ],
+      "day": 5,
+      "state": {
+        "day": 5,
+        "positions": {
+          "CH-02": "ST-O",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-O"
+        },
+        "condition": {
+          "NPC-11": "limp_T4_difficulty_rising_T5"
+        },
+        "offstage_last_seen": {},
+        "focus": "CH-02",
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "ordinary_road_kit",
+        "known_orest_inherited": {
+          "day": 4,
+          "kind": "direct_identified_observation"
+        },
+        "source_knowledge_inherited": [
+          "власне свідчення T0; MSG-02 лише відправлено",
+          "Орися показала безпечну стежку від Рудної Брами",
+          "особисто бачили Ореста живим T4, форма зайшла W; доступ усередину невідомий"
+        ],
+        "knowledge_events": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "fact": "Варек свідомо допустив Терена до W, щоб схилити Ореста до співпраці; зброя залишена у W в недоступному місці."
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "fact": "Терен утримується в W окремо від Ореста; Варек використовує дружбу для тиску. Про прибуття Орисі Терен не знає."
+          },
+          {
+            "topic": "offer",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Після першого прочитаного знака обіцяє випустити Терена. Інакше варта на O."
+          },
+          {
+            "topic": "stop_or_relay",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить плече й зупинку на перше слово або засвідчити вже висловлену відмову."
+          },
+          {
+            "topic": "heard_terms",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест боїться піддатися, якщо друг доведе його до стіни."
+          },
+          {
+            "topic": "relay",
+            "day": 5,
+            "observer": "ANT-01",
+            "source": "CH-02",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Терен відмовився вести друга і повторив його відмову."
+          },
+          {
+            "topic": "last_sight",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест знову сів біля лави прив’язаний, до виходу Терена."
+          },
+          {
+            "topic": "repeat_offer",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "ANT-01",
+            "site": "ST-O",
+            "source_site": "ST-W",
+            "channel": "voice_only",
+            "fact": "Із дверей Варек ще раз обіцяє волю за один знак."
+          },
+          {
+            "topic": "wait",
+            "day": 5,
+            "observer": "NPC-11",
+            "source": "CH-02",
+            "site": "ST-W",
+            "source_site": "ST-O",
+            "channel": "voice_only",
+            "fact": "З майданчика крізь двері чує готовність друга чекати."
+          },
+          {
+            "topic": "heard",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "NPC-11",
+            "site": "ST-O",
+            "source_site": "ST-W",
+            "channel": "voice_only",
+            "fact": "Лише голос у відповідь із W перед зачиненням дверей."
+          },
+          {
+            "topic": "no_contact",
+            "day": 5,
+            "observer": "CH-02",
+            "source": "CH-02",
+            "site": "ST-O",
+            "source_site": "ST-O",
+            "channel": "sight",
+            "fact": "З місця між дверима та Вартовим не видно, кого гукнути."
+          }
+        ],
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "C_access": "not_established",
+        "source": "not_found",
+        "outer_anchor": "unverified",
+        "throat": "unverified",
+        "orest": "tethered_bench_W",
+        "teren": "detained_disarmed_O",
+        "ruta": "free_if_present",
+        "seyra": "free_if_present",
+        "guide": "LOC01_author_only",
+        "arms": "weapon_left_in_W",
+        "alert": "isolates_Orest",
+        "access": {
+          "W": "outside_under_guard",
+          "G": "unverified",
+          "P": "unverified"
+        },
+        "last_seen_positions": {},
+        "next": "look_for_witness",
+        "orest_observations": [
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "inherited_direct_identified_observation"
+          },
+          {
+            "observer": "CH-02",
+            "day": 4,
+            "kind": "direct_live_captive"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "kind": "direct_live_captive_in_W"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "stop_or_relay"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "last_sight"
+          },
+          {
+            "observer": "CH-02",
+            "day": 5,
+            "site": "ST-W",
+            "kind": "heard"
+          }
+        ],
+        "positionDays": {
+          "CH-02": 5,
+          "ST-PER-01": 5,
+          "ANT-01": 5,
+          "NPC-11": 5,
+          "OP-WARDEN-01": 5
+        },
+        "guard": "blocks_descent_O",
+        "door": "closed_by_Varek",
+        "work": "wall_marks",
+        "cup": "absent_from_scene",
+        "request": "shoulder_stop_or_relay_refusal",
+        "restraint": {
+          "CH-02": "detained_disarmed",
+          "NPC-11": "wrists_bound_bench"
+        },
+        "resources": {
+          "weapon": "shelf_W_out_of_reach",
+          "rope": "wrists_to_bench"
+        },
+        "consent": "relay_only",
+        "enemy_progress": [
+          "escort",
+          "shut"
+        ],
+        "support": "last_voice_before_shut"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-RX003",
+      "entry": "ST-EX004",
+      "origin_manifest_sha256": "de93ee2cebb5160894d6efeb95444dbe8277e5f48073355332e840464d9fb7b5",
+      "origin_state_sha256": "713aaba558da7b196cc37b32be3e57c5aa5888d1ef545d2307fd756b18d25a6b",
+      "node_path": [
+        "ST-R002"
+      ],
+      "edge_path": [
+        "ST-RE003"
+      ],
+      "day": 11,
+      "state": {
+        "day": 11,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-01": 11,
+          "ST-PER-01": 11,
+          "ANT-01": 11,
+          "NPC-11": 11,
+          "OP-WARDEN-01": 11
+        },
+        "offstage_last_seen": {
+          "CH-05": {
+            "site": "LOC-05",
+            "last_seen": 2
+          }
+        },
+        "condition": {
+          "ST-PER-01": "minor_knee_injury_able_to_walk_slowly"
+        },
+        "source_knowledge_inherited": [
+          "SRC-01 як отримана від Сейри копія, не додатковий розбір",
+          "не отримано MSG-01; остання зустріч із Сейрою T2",
+          "бачила форму T10; не знає імен Варека й Ореста, Сейра в Олвірі лише за старим свідченням"
+        ],
+        "known_orest_inherited": {
+          "day": null,
+          "kind": "not_identified"
+        },
+        "knowledge_events": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-O",
+            "fact": "Орест сам назвався й прямо сказав, що його утримують силою; Варек потребує його навички, просить оглянути підпору.",
+            "source": "пряма розмова та видимі зв’язані зап’ястя"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "fact": "W — звичайна майстерня; небезпечна підпора лави не магічна опора. Варта контролює вихід; Орест живий і отримав воду.",
+            "source": "спостереження та дія з кухлем"
+          },
+          {
+            "topic": "sleeve",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить поправити рукав без обіцянки працювати."
+          },
+          {
+            "topic": "surface",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек хоче рівну поверхню для планок і пропонує свободу рук."
+          },
+          {
+            "topic": "slots",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "sight",
+            "fact": "Дошка на відкритих пазах, є виступи для спільного підйому."
+          },
+          {
+            "topic": "no_order",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Хоче пити сам, відмовляється назвати порядок планок."
+          },
+          {
+            "topic": "no_answer",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Чує відмову Ореста назвати порядок позначок."
+          },
+          {
+            "topic": "terms",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Рута показала обидва краї й вимагає спершу зняти мотузку."
+          },
+          {
+            "topic": "drinks",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест сам бере кухоль вільними руками і п’є."
+          },
+          {
+            "topic": "stable",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "touch",
+            "fact": "Під долонею середина дошки на трьох виступах не хитається."
+          },
+          {
+            "topic": "declines",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Руки на колінах, виправляти не став, рішення залишив за собою."
+          },
+          {
+            "topic": "refuses_sort",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест сам залишив за собою рішення, чи торкатися планок."
+          },
+          {
+            "topic": "test",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек поклав одну планку біля ніг і тепер запитує її."
+          }
+        ],
+        "orest_observations": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_bound_captive_O",
+            "site": "ST-O"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_captive_W",
+            "site": "ST-W"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "sleeve"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "no_order"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "drinks"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "refuses_sort"
+          }
+        ],
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "archive_copy_and_basic_probe",
+        "resources": {
+          "archive_copy": {
+            "holder": "CH-01",
+            "condition": "intact_working_copy_not_plate"
+          },
+          "probe": {
+            "holder": "CH-01",
+            "condition": "basic_probe"
+          },
+          "rope": "belt_Varek",
+          "stone": "floor_W",
+          "wedge": "loose_under_bench"
+        },
+        "resource_events": [],
+        "access": {
+          "W": "admitted_under_supervision_exit_not_free",
+          "G": "unverified",
+          "P": "not_established",
+          "C": "not_established"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "throat": "unverified",
+        "orest": "captive_free_hands_W",
+        "ruta": "under_supervised_admission_exit_not_free",
+        "seyra": "offstage_last_seen_only",
+        "guide": "declined_underground",
+        "alert": "tests_Ruta_between_them",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "guard": "door_W",
+        "door": "open",
+        "work": "one_slat_at_Ruta_others_on_board",
+        "cup": "beside_Orest_away_from_slats",
+        "request": "ease_sleeve_no_work",
+        "restraint": {
+          "CH-01": "exit_guarded",
+          "NPC-11": "free_hands_guarded"
+        },
+        "consent": "lift_only",
+        "enemy_progress": [
+          "unbind",
+          "lift",
+          "sort",
+          "separate"
+        ],
+        "support": "separated_by_Varek",
+        "next": "return_slat"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    },
+    {
+      "route": "ST-RX004",
+      "entry": "ST-EX004",
+      "origin_manifest_sha256": "de93ee2cebb5160894d6efeb95444dbe8277e5f48073355332e840464d9fb7b5",
+      "origin_state_sha256": "713aaba558da7b196cc37b32be3e57c5aa5888d1ef545d2307fd756b18d25a6b",
+      "node_path": [
+        "ST-R002"
+      ],
+      "edge_path": [
+        "ST-RE004"
+      ],
+      "day": 11,
+      "state": {
+        "day": 11,
+        "focus": "CH-01",
+        "positions": {
+          "CH-01": "ST-W",
+          "ST-PER-01": "LOC-01",
+          "ANT-01": "ST-W",
+          "NPC-11": "ST-W",
+          "OP-WARDEN-01": "ST-W"
+        },
+        "positionDays": {
+          "CH-01": 11,
+          "ST-PER-01": 11,
+          "ANT-01": 11,
+          "NPC-11": 11,
+          "OP-WARDEN-01": 11
+        },
+        "offstage_last_seen": {
+          "CH-05": {
+            "site": "LOC-05",
+            "last_seen": 2
+          }
+        },
+        "condition": {
+          "ST-PER-01": "minor_knee_injury_able_to_walk_slowly"
+        },
+        "source_knowledge_inherited": [
+          "SRC-01 як отримана від Сейри копія, не додатковий розбір",
+          "не отримано MSG-01; остання зустріч із Сейрою T2",
+          "бачила форму T10; не знає імен Варека й Ореста, Сейра в Олвірі лише за старим свідченням"
+        ],
+        "known_orest_inherited": {
+          "day": null,
+          "kind": "not_identified"
+        },
+        "knowledge_events": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-O",
+            "fact": "Орест сам назвався й прямо сказав, що його утримують силою; Варек потребує його навички, просить оглянути підпору.",
+            "source": "пряма розмова та видимі зв’язані зап’ястя"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "fact": "W — звичайна майстерня; небезпечна підпора лави не магічна опора. Варта контролює вихід; Орест живий і отримав воду.",
+            "source": "спостереження та дія з кухлем"
+          },
+          {
+            "topic": "sleeve",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Просить поправити рукав без обіцянки працювати."
+          },
+          {
+            "topic": "surface",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек хоче рівну поверхню для планок і пропонує свободу рук."
+          },
+          {
+            "topic": "slots",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "sight",
+            "fact": "Дошка на відкритих пазах, є виступи для спільного підйому."
+          },
+          {
+            "topic": "no_order",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Хоче пити сам, відмовляється назвати порядок планок."
+          },
+          {
+            "topic": "no_answer",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Чує відмову Ореста назвати порядок позначок."
+          },
+          {
+            "topic": "decline_bench",
+            "day": 11,
+            "observer": "ANT-01",
+            "source": "CH-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Рута відмовилася готувати місце для допиту, просить поправити тканину."
+          },
+          {
+            "topic": "pain",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест зупинив першу спробу й показав край рукава."
+          },
+          {
+            "topic": "hold_cup",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "NPC-11",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Орест каже, що легше, і просить підтримати кухоль знизу."
+          },
+          {
+            "topic": "drop",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Бачить зсув клина від щупа й падіння краю дошки."
+          },
+          {
+            "topic": "carry",
+            "day": 11,
+            "observer": "CH-01",
+            "source": "ANT-01",
+            "site": "ST-W",
+            "source_site": "ST-W",
+            "channel": "direct",
+            "fact": "Варек вимагає перетягти дошку до дверей, прохід перекритий."
+          }
+        ],
+        "orest_observations": [
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_bound_captive_O",
+            "site": "ST-O"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "kind": "self_identified_live_captive_W",
+            "site": "ST-W"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "sleeve"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "no_order"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "pain"
+          },
+          {
+            "observer": "CH-01",
+            "day": 11,
+            "site": "ST-W",
+            "kind": "hold_cup"
+          }
+        ],
+        "plate": {
+          "holder": "unverified",
+          "site": "unverified",
+          "verified": false,
+          "permission": "none",
+          "scope": "unverified"
+        },
+        "kit": "archive_copy_only",
+        "resources": {
+          "archive_copy": {
+            "holder": "CH-01",
+            "condition": "intact_working_copy_not_plate"
+          },
+          "probe": {
+            "holder": "ANT-01",
+            "condition": "basic_probe"
+          },
+          "rope": "wrists_Orest",
+          "stone": "floor_W",
+          "wedge": "shifted_under_bench"
+        },
+        "resource_events": [
+          {
+            "resource": "probe",
+            "from": "CH-01",
+            "to": "ANT-01",
+            "condition": "basic_probe",
+            "day": 11,
+            "site": "ST-W",
+            "reason": "умова доступу до рукава",
+            "after_moves": 0
+          }
+        ],
+        "access": {
+          "W": "admitted_under_supervision_exit_not_free",
+          "G": "unverified",
+          "P": "not_established",
+          "C": "not_established"
+        },
+        "gate": "not_opened",
+        "inner_anchor": "unverified",
+        "outer_anchor": "unverified",
+        "practice": "not_demonstrated",
+        "throat": "unverified",
+        "orest": "captive_bound_sleeve_smoothed_W",
+        "ruta": "under_supervised_admission_exit_not_free",
+        "seyra": "offstage_last_seen_only",
+        "guide": "declined_underground",
+        "alert": "probe_seized_allows_cuff",
+        "author_unknown": {
+          "isara": "not_established_after_T0",
+          "master_workers": "not_established_after_T0",
+          "other_forms": "not_established_after_T0"
+        },
+        "guard": "door_W",
+        "door": "open",
+        "work": "board_one_end_down_unsafe",
+        "cup": "held_by_Orest_supported_by_Ruta",
+        "request": "ease_sleeve_no_work",
+        "restraint": {
+          "CH-01": "exit_guarded",
+          "NPC-11": "wrists_bound_front"
+        },
+        "consent": "cuff_and_cup_only",
+        "enemy_progress": [
+          "take_probe",
+          "slip"
+        ],
+        "support": "cuff_smoothed_cup_supported",
+        "next": "clear_carry_path"
+      },
+      "terminal": false,
+      "candidate_ending": null
+    }
+  ],
+  "stats": {
+    "entries": 2,
+    "nodes": 2,
+    "edges": 4,
+    "exits": 4,
+    "open_interfaces": 4,
+    "conditional_local": 0,
+    "activated_endings": 0,
+    "activated_crossings": 0,
+    "canon_facts": 61
+  }
+}
