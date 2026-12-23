@@ -1,0 +1,670 @@
+{
+ "status": "доказ кроку 1 DEC-056, не канон і не каркас; літери — знеособлені факти",
+ "strict_four_exits": {
+  "entry": "n01",
+  "nodes": [
+   "n01",
+   "n02",
+   "n03",
+   "n04",
+   "n05",
+   "n06",
+   "n07",
+   "n08",
+   "n09",
+   "n10",
+   "n11",
+   "n12",
+   "n13",
+   "n14",
+   "n15",
+   "n16",
+   "n17",
+   "n18",
+   "n19",
+   "n20",
+   "n21",
+   "n22",
+   "n23",
+   "n24",
+   "n25",
+   "n26",
+   "n27",
+   "n28",
+   "n29",
+   "n30",
+   "n31",
+   "n32"
+  ],
+  "exits": [
+   "n29",
+   "n30",
+   "n31",
+   "n32"
+  ],
+  "edges": [
+   {
+    "from": "n01",
+    "to": "n02",
+    "gain": "f"
+   },
+   {
+    "from": "n01",
+    "to": "n03",
+    "gain": "b"
+   },
+   {
+    "from": "n02",
+    "to": "n04",
+    "gain": "b"
+   },
+   {
+    "from": "n02",
+    "to": "n05",
+    "gain": "c"
+   },
+   {
+    "from": "n03",
+    "to": "n04",
+    "gain": "f"
+   },
+   {
+    "from": "n03",
+    "to": "n06",
+    "gain": "c"
+   },
+   {
+    "from": "n04",
+    "to": "n07",
+    "gain": "e"
+   },
+   {
+    "from": "n04",
+    "to": "n08",
+    "gain": "c"
+   },
+   {
+    "from": "n05",
+    "to": "n08",
+    "gain": "b"
+   },
+   {
+    "from": "n05",
+    "to": "n09",
+    "gain": "a"
+   },
+   {
+    "from": "n06",
+    "to": "n08",
+    "gain": "f"
+   },
+   {
+    "from": "n06",
+    "to": "n10",
+    "gain": "a"
+   },
+   {
+    "from": "n07",
+    "to": "n11",
+    "gain": "c"
+   },
+   {
+    "from": "n07",
+    "to": "n12",
+    "gain": "a"
+   },
+   {
+    "from": "n08",
+    "to": "n11",
+    "gain": "e"
+   },
+   {
+    "from": "n08",
+    "to": "n13",
+    "gain": "a"
+   },
+   {
+    "from": "n09",
+    "to": "n13",
+    "gain": "b"
+   },
+   {
+    "from": "n09",
+    "to": "n14",
+    "gain": "d"
+   },
+   {
+    "from": "n10",
+    "to": "n13",
+    "gain": "f"
+   },
+   {
+    "from": "n10",
+    "to": "n15",
+    "gain": "e"
+   },
+   {
+    "from": "n11",
+    "to": "n16",
+    "gain": "a"
+   },
+   {
+    "from": "n11",
+    "to": "n17",
+    "gain": "d"
+   },
+   {
+    "from": "n12",
+    "to": "n16",
+    "gain": "c"
+   },
+   {
+    "from": "n12",
+    "to": "n18",
+    "gain": "d"
+   },
+   {
+    "from": "n13",
+    "to": "n16",
+    "gain": "e"
+   },
+   {
+    "from": "n13",
+    "to": "n19",
+    "gain": "d"
+   },
+   {
+    "from": "n14",
+    "to": "n19",
+    "gain": "b"
+   },
+   {
+    "from": "n14",
+    "to": "n20",
+    "gain": "e"
+   },
+   {
+    "from": "n15",
+    "to": "n16",
+    "gain": "f"
+   },
+   {
+    "from": "n15",
+    "to": "n21",
+    "lose": "b"
+   },
+   {
+    "from": "n16",
+    "to": "n22",
+    "gain": "d"
+   },
+   {
+    "from": "n16",
+    "to": "n23",
+    "lose": "b"
+   },
+   {
+    "from": "n17",
+    "to": "n22",
+    "gain": "a"
+   },
+   {
+    "from": "n17",
+    "to": "n24",
+    "lose": "c"
+   },
+   {
+    "from": "n18",
+    "to": "n25",
+    "lose": "b"
+   },
+   {
+    "from": "n18",
+    "to": "n24",
+    "lose": "a"
+   },
+   {
+    "from": "n19",
+    "to": "n22",
+    "gain": "e"
+   },
+   {
+    "from": "n19",
+    "to": "n26",
+    "lose": "c"
+   },
+   {
+    "from": "n20",
+    "to": "n25",
+    "lose": "c"
+   },
+   {
+    "from": "n20",
+    "to": "n27",
+    "lose": "a"
+   },
+   {
+    "from": "n21",
+    "to": "n23",
+    "gain": "f"
+   },
+   {
+    "from": "n21",
+    "to": "n28",
+    "gain": "d"
+   },
+   {
+    "from": "n22",
+    "to": "n20",
+    "lose": "b"
+   },
+   {
+    "from": "n22",
+    "to": "n18",
+    "lose": "c"
+   },
+   {
+    "from": "n23",
+    "to": "n20",
+    "gain": "d"
+   },
+   {
+    "from": "n23",
+    "to": "n29",
+    "lose": "a"
+   },
+   {
+    "from": "n24",
+    "to": "n30",
+    "lose": "b"
+   },
+   {
+    "from": "n24",
+    "to": "n31",
+    "lose": "e"
+   },
+   {
+    "from": "n25",
+    "to": "n32",
+    "lose": "f"
+   },
+   {
+    "from": "n25",
+    "to": "n30",
+    "lose": "a"
+   },
+   {
+    "from": "n26",
+    "to": "n18",
+    "gain": "e"
+   },
+   {
+    "from": "n26",
+    "to": "n31",
+    "lose": "a"
+   },
+   {
+    "from": "n27",
+    "to": "n30",
+    "lose": "c"
+   },
+   {
+    "from": "n27",
+    "to": "n29",
+    "lose": "d"
+   },
+   {
+    "from": "n28",
+    "to": "n32",
+    "lose": "c"
+   },
+   {
+    "from": "n28",
+    "to": "n20",
+    "gain": "f"
+   }
+  ]
+ },
+ "with_exchange_two_exits": {
+  "entry": "n01",
+  "nodes": [
+   "n01",
+   "n02",
+   "n03",
+   "n04",
+   "n05",
+   "n06",
+   "n07",
+   "n08",
+   "n09",
+   "n10",
+   "n11",
+   "n12",
+   "n13",
+   "n14",
+   "n15",
+   "n16",
+   "n17",
+   "n18",
+   "n19",
+   "n20",
+   "n21",
+   "n22",
+   "n23",
+   "n24",
+   "n25",
+   "n26",
+   "n27",
+   "n28",
+   "n29",
+   "P",
+   "Q"
+  ],
+  "exits": [
+   "P",
+   "Q"
+  ],
+  "edges": [
+   {
+    "from": "n01",
+    "to": "n02",
+    "gain": "d"
+   },
+   {
+    "from": "n01",
+    "to": "n03",
+    "gain": "e"
+   },
+   {
+    "from": "n02",
+    "to": "n04",
+    "gain": "e"
+   },
+   {
+    "from": "n02",
+    "to": "n05",
+    "gain": "b"
+   },
+   {
+    "from": "n03",
+    "to": "n04",
+    "gain": "d"
+   },
+   {
+    "from": "n03",
+    "to": "n06",
+    "gain": "b"
+   },
+   {
+    "from": "n04",
+    "to": "n07",
+    "gain": "b"
+   },
+   {
+    "from": "n04",
+    "to": "n08",
+    "gain": "a"
+   },
+   {
+    "from": "n05",
+    "to": "n07",
+    "gain": "e"
+   },
+   {
+    "from": "n05",
+    "to": "n09",
+    "gain": "c"
+   },
+   {
+    "from": "n06",
+    "to": "n07",
+    "gain": "d"
+   },
+   {
+    "from": "n06",
+    "to": "n10",
+    "gain": "c"
+   },
+   {
+    "from": "n07",
+    "to": "n11",
+    "gain": "c"
+   },
+   {
+    "from": "n07",
+    "to": "n12",
+    "gain": "a"
+   },
+   {
+    "from": "n08",
+    "to": "n12",
+    "gain": "b"
+   },
+   {
+    "from": "n08",
+    "to": "n13",
+    "gain": "c"
+   },
+   {
+    "from": "n09",
+    "to": "n14",
+    "gain": "a"
+   },
+   {
+    "from": "n09",
+    "to": "n11",
+    "gain": "e"
+   },
+   {
+    "from": "n10",
+    "to": "n11",
+    "gain": "d"
+   },
+   {
+    "from": "n10",
+    "to": "n15",
+    "gain": "a"
+   },
+   {
+    "from": "n11",
+    "to": "n16",
+    "lose": "b"
+   },
+   {
+    "from": "n11",
+    "to": "n17",
+    "gain": "a"
+   },
+   {
+    "from": "n12",
+    "to": "n17",
+    "gain": "c"
+   },
+   {
+    "from": "n12",
+    "to": "n18",
+    "lose": "e"
+   },
+   {
+    "from": "n13",
+    "to": "n19",
+    "lose": "e"
+   },
+   {
+    "from": "n13",
+    "to": "n20",
+    "lose": "d"
+   },
+   {
+    "from": "n14",
+    "to": "n19",
+    "lose": "b"
+   },
+   {
+    "from": "n14",
+    "to": "n18",
+    "lose": "c"
+   },
+   {
+    "from": "n15",
+    "to": "n17",
+    "gain": "d"
+   },
+   {
+    "from": "n15",
+    "to": "n20",
+    "lose": "b"
+   },
+   {
+    "from": "n16",
+    "to": "n21",
+    "lose": "d"
+   },
+   {
+    "from": "n16",
+    "to": "n13",
+    "gain": "a"
+   },
+   {
+    "from": "n17",
+    "to": "n13",
+    "lose": "b"
+   },
+   {
+    "from": "n17",
+    "to": "n14",
+    "lose": "e"
+   },
+   {
+    "from": "n18",
+    "to": "n22",
+    "lose": "b"
+   },
+   {
+    "from": "n18",
+    "to": "n23",
+    "lose": "d"
+   },
+   {
+    "from": "n19",
+    "to": "n22",
+    "lose": "c"
+   },
+   {
+    "from": "n19",
+    "to": "n24",
+    "lose": "d"
+   },
+   {
+    "from": "n20",
+    "to": "n21",
+    "lose": "a"
+   },
+   {
+    "from": "n20",
+    "to": "n24",
+    "lose": "e"
+   },
+   {
+    "from": "n21",
+    "to": "n25",
+    "lose": "e"
+   },
+   {
+    "from": "n21",
+    "to": "n26",
+    "lose": "c"
+   },
+   {
+    "from": "n22",
+    "to": "n27",
+    "lose": "a"
+   },
+   {
+    "from": "n22",
+    "to": "n28",
+    "lose": "d"
+   },
+   {
+    "from": "n23",
+    "to": "n28",
+    "lose": "b"
+   },
+   {
+    "from": "n23",
+    "to": "n29",
+    "lose": "a"
+   },
+   {
+    "from": "n24",
+    "to": "n28",
+    "lose": "c"
+   },
+   {
+    "from": "n24",
+    "to": "n25",
+    "lose": "a"
+   },
+   {
+    "from": "n25",
+    "to": "P",
+    "gain": "P",
+    "lose": "c"
+   },
+   {
+    "from": "n25",
+    "to": "Q",
+    "gain": "Q",
+    "lose": "c"
+   },
+   {
+    "from": "n26",
+    "to": "P",
+    "gain": "P",
+    "lose": "e"
+   },
+   {
+    "from": "n26",
+    "to": "Q",
+    "gain": "Q",
+    "lose": "e"
+   },
+   {
+    "from": "n27",
+    "to": "P",
+    "gain": "P",
+    "lose": "d"
+   },
+   {
+    "from": "n27",
+    "to": "Q",
+    "gain": "Q",
+    "lose": "d"
+   },
+   {
+    "from": "n28",
+    "to": "P",
+    "gain": "P",
+    "lose": "a"
+   },
+   {
+    "from": "n28",
+    "to": "Q",
+    "gain": "Q",
+    "lose": "a"
+   },
+   {
+    "from": "n29",
+    "to": "P",
+    "gain": "P",
+    "lose": "b"
+   },
+   {
+    "from": "n29",
+    "to": "Q",
+    "gain": "Q",
+    "lose": "b"
+   }
+  ]
+ }
+}
