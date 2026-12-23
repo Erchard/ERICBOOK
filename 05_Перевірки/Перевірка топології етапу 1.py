@@ -5,7 +5,7 @@ from collections import defaultdict, deque
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-PATH = ROOT / "07_Пропозиції" / "topology-stage1.json"
+PATH = ROOT / "07_Пропозиції" / "topology-stage1b.json"
 TREE = ROOT / "07_Пропозиції" / "three-branches.json"
 
 
@@ -103,6 +103,21 @@ def main():
     if any(len(finales_of(nid, nodes, outs, memo)) == len(finales) for nid in nodes if nid != "001"):
         raise SystemExit("спільна труба після кореня")
 
+    for nid, node in nodes.items():
+        if node["finale"]:
+            continue
+        if len(outs[nid]) != 2 or len(set(outs[nid])) != 2:
+            raise SystemExit(f"вузол без двох різних виходів {nid}")
+
+    diamonds = 0
+    ids = sorted(nodes)
+    for i, left in enumerate(ids):
+        for right in ids[i + 1 :]:
+            if set(ins[left]) & set(ins[right]) and sorted(outs[left]) == sorted(outs[right]) and len(outs[left]) == 2:
+                diamonds += 1
+    if diamonds:
+        raise SystemExit(f"ромби зі спільним батьком і двома спільними виходами: {diamonds}")
+
     crossings = sum(1 for nid in nodes if nid != "001" and len(ins[nid]) > 1)
     if crossings == 0:
         raise SystemExit("немає перетинів гілок")
@@ -114,7 +129,7 @@ def main():
         "PASS: топологія етапу 1; "
         f"вузлів {len(nodes)}, ребер {len(data['edges'])}, фіналів {len(finales)}, "
         f"перетинів {crossings}, pending 0, циклів 0, "
-        f"медіана {median}, діапазон {finale_depths[0]}–{finale_depths[-1]}."
+        f"медіана {median}, діапазон {finale_depths[0]}–{finale_depths[-1]}, ромбів 0."
     )
 
 
